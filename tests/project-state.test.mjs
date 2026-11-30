@@ -76,6 +76,21 @@ test("sanitizes restored projects and repairs malformed kit rows", () => {
   });
 });
 
+test("restores a kit display name while retaining its catalog identity", () => {
+  const [project] = sanitizeProjectRecords([{
+    id: "project-alias", form: defaultForm, kit: [
+      { id: "cam-a", qty: 2, nameOverride: "  A 机 · SONY  " },
+      { id: "lens-a", qty: 1, nameOverride: "  " },
+    ],
+  }], options);
+
+  assert.equal(project.kit[0].id, "cam-a");
+  assert.equal(project.kit[0].nameOverride, "A 机 · SONY");
+  assert.equal(project.kit[1].nameOverride, undefined);
+  const generated = [{ id: "cam-a", qty: 1, note: "", reason: "新配套" }];
+  assert.equal(mergeGeneratedKit(project.kit, generated).rows[0].nameOverride, "A 机 · SONY");
+});
+
 test("repairs duplicate project ids and ignores non-project values", () => {
   const projects = sanitizeProjectRecords([
     { id: "same", form: { name: "A" }, kit: [] },

@@ -1,16 +1,16 @@
 <p align="center"><img src="public/brand/cinebox-logo-v2-128.png" width="96" height="96" alt="CineBox" /></p>
 
-# CineBox V6.6
+# CineBox V6.6.1
 
 **A camera equipment and production planning workspace.**
 
 CineBox helps camera teams define shooting requirements, reuse past project configurations, select equipment, and export kit lists. Project dates, shooting specifications, and equipment choices stay together for review during preparation.
 
-[Live site](https://utiwaaaaaien.github.io/CineBox/) · [简体中文](README.md) · [Latest release](https://github.com/utiwaaaaaien/CineBox/releases/latest) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [MIT License](LICENSE)
+[Codex site](https://cinebox.utiwaaien.chatgpt.site) · [GitHub Pages](https://utiwaaaaaien.github.io/CineBox/) · [简体中文](README.md) · [Latest release](https://github.com/utiwaaaaaien/CineBox/releases/latest) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [MIT License](LICENSE)
 
-![Version V6.6](https://img.shields.io/badge/version-V6.6-176b5b) ![License MIT](https://img.shields.io/badge/license-MIT-blue)
+![Version V6.6.1](https://img.shields.io/badge/version-V6.6.1-176b5b) ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
-V6.6 unifies catalog browsing and project selection, streamlines equipment checks to 11 rules, and aligns kit fields across item types. See the [release notes](docs/releases/v6.6.0.md).
+V6.6.1 makes kit rows more compact and gives names, confirmation status, quantities, units, and notes dedicated positions. Click a kit item name to edit it. Adjust quantities with the up and down buttons, or clear the field and type a new value. Custom equipment suggestions scroll, and a kit with a lens can add one generic wireless follow focus when none is present. See the [V6.6.1 release notes](docs/releases/v6.6.1.md).
 
 ## Get started
 
@@ -23,7 +23,7 @@ V6.6 unifies catalog browsing and project selection, streamlines equipment check
 - **Project planning:** record dates, shooting days, camera count, resolution, aspect ratio, and frame rates, including custom values.
 - **Project reuse:** preview and reuse included real project configurations, or import Excel and text PDFs to create historical project cards after reviewing the parsed list.
 - **Equipment selection:** browse categories, brands, and series; search Chinese names, English models, and aliases; view documented technical specifications on equipment cards.
-- **Kit editing:** adjust quantities and notes, add equipment outside the catalog, review and complete supporting items, and undo or redo edits.
+- **Kit editing:** edit kit item names, quantities, and notes, add equipment outside the catalog, review and complete supporting items, and undo or redo edits.
 - **Export and backup:** export kit lists as PDF, DOCX, PNG, or XLSX. Export a single project as a JSON backup from its kit list, or back up all projects and custom historical data from project management.
 - **Responsive interface:** desktop and mobile layouts with light and dark themes.
 
@@ -40,6 +40,8 @@ Entries identified at the series level may display series reference specificatio
 **User-created projects and imported or edited historical projects are saved in the current browser's `localStorage`.** Cloud database bindings are disabled. There is no automatic account or cross-device synchronization, and using the app does not automatically commit project content to GitHub.
 
 Browser storage is isolated by origin: changing the protocol, domain, or port makes the previous origin's data inaccessible to the new site. Changing browsers or devices, clearing site data, or using a temporary browsing session can also make saved projects unavailable. Export a **JSON project backup** before migrating or clearing data, then import it in the new environment. Excel exports are intended for kit handoff and do not replace a full project backup.
+
+To move projects between the Codex site and GitHub Pages, export a JSON project backup from the original site and import it on the destination site.
 
 This public repository includes the equipment catalog and curated **real historical project data**, which visitors can inspect and download. Original Excel/PDF files and local source-material directories are not included. Check issues, pull requests, and sample backups for contact details and unpublished project information before sharing them.
 

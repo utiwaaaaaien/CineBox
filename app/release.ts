@@ -1,7 +1,16 @@
-export const appVersion = "V6.6";
+export const appVersion = "V6.6.1";
 
 // Add each new release to the beginning of this list, keeping earlier entries.
 export const releaseNotes = [{
+  version: "V6.6.1",
+  date: "2026-11-30",
+  items: [
+    "各类器材采用紧凑行距，名称列只显示器材名和改名入口，确认状态独立成列，长型号可换行。",
+    "数量可用上下按钮或方向键调整，也可清空后重输。自定义器材的联想候选可上下滚动。",
+    "点击器材名称即可编辑，预览和导出使用新名称，目录器材保留原有编号。",
+    "清单有镜头且缺少跟焦器时，可补齐一套通用无线跟焦器。",
+  ],
+}, {
   version: "V6.6",
   date: "2026-11-21",
   items: [

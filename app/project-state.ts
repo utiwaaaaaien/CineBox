@@ -51,6 +51,7 @@ export type ProjectKitItem<Category extends string = string> = {
   reason: string;
   status?: ProjectKitStatus;
   custom?: ProjectCustomEquipment<Category>;
+  nameOverride?: string;
   userAdjusted?: boolean;
   draft?: boolean;
 };
@@ -211,6 +212,7 @@ export function sanitizeKitItems<Category extends string>(
     const status = typeof candidate.status === "string" && kitStatuses.has(candidate.status as ProjectKitStatus)
       ? candidate.status as ProjectKitStatus
       : undefined;
+    const nameOverride = nonEmptyString(candidate.nameOverride, "").slice(0, 240);
 
     result.push({
       id,
@@ -221,6 +223,7 @@ export function sanitizeKitItems<Category extends string>(
       reason: optionalString(candidate.reason, custom ? "恢复的自定义器材" : "恢复的器材").slice(0, 1_000),
       status,
       custom,
+      ...(nameOverride ? { nameOverride } : {}),
       userAdjusted: candidate.userAdjusted === true || undefined,
       ...(custom && !custom.name.trim() ? { draft: true } : {}),
     });
@@ -282,6 +285,7 @@ function isUserOwnedRow<Category extends string>(row: ProjectKitItem<Category>) 
     row.status === "manual" ||
     row.status === "confirmed" ||
     row.status === "pending" ||
+    Boolean(row.nameOverride) ||
     row.note.trim().length > 0
   );
 }
@@ -304,6 +308,7 @@ export function mergeGeneratedKit<Category extends string>(
       reason: previous.status === "manual" ? previous.reason : row.reason,
       status: previous.status ?? row.status,
       userAdjusted: previous.userAdjusted,
+      ...(previous.nameOverride ? { nameOverride: previous.nameOverride } : {}),
       ...(previous.status === "manual" && previous.custom ? { custom: previous.custom } : {}),
     };
   });

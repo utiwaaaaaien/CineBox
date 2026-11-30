@@ -21,7 +21,7 @@ test('suggestions stay in the current category, exclude unpublished rows, and re
   assert.deepEqual(suggestEquipment(input, '录音器材', 'FX3'), []);
 });
 
-test('exact matches precede prefixes and substrings with stable directory order and a five-item limit', () => {
+test('exact matches precede prefixes and substrings with stable directory order and room to scroll', () => {
   const input = [
     record('contains', '专业 FX3 机身'),
     record('prefix-first', 'FX3 Pro'),
@@ -30,9 +30,13 @@ test('exact matches precede prefixes and substrings with stable directory order 
     record('exact-alias', '索尼相机', { aliases: ['FX3'] }),
     record('sixth', 'FX3 Bundle'),
     record('seventh', 'FX3 Package'),
+    ...Array.from({ length: 18 }, (_, index) => record(`variant-${index}`, `FX3 Variant ${index}`)),
   ];
   const before = input.map(item => item.id);
-  assert.deepEqual(suggestEquipment(input, '摄影机', 'FX3').map(item => item.id), ['exact-name', 'exact-alias', 'prefix-first', 'prefix-second', 'sixth']);
+  const ids = suggestEquipment(input, '摄影机', 'FX3').map(item => item.id);
+  assert.deepEqual(ids.slice(0, 6), ['exact-name', 'exact-alias', 'prefix-first', 'prefix-second', 'sixth', 'seventh']);
+  assert.equal(ids.length, 20);
+  assert.equal(ids.at(-1), 'variant-13');
   assert.deepEqual(input.map(item => item.id), before);
 });
 
@@ -59,7 +63,7 @@ test('model generations keep distinct identities and the explicit generation ran
 
 test('real published catalogue suggestions resolve a common microphone spelling without changing identity', () => {
   const results = suggestEquipment(publishedEquipment, '录音器材', 'rode');
-  assert.ok(results.length > 0 && results.length <= 5);
+  assert.ok(results.length > 0 && results.length <= 20);
   assert.ok(results.every(item => item.category === '录音器材' && publishedEquipment.includes(item)));
 });
 

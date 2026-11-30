@@ -71,6 +71,7 @@ export function applyEquipmentSuggestion<Category extends string>(
     };
     delete selected.custom;
     delete selected.draft;
+    delete selected.nameOverride;
     return selected;
   });
 }

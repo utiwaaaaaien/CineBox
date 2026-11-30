@@ -1,16 +1,16 @@
 <p align="center"><img src="public/brand/cinebox-logo-v2-128.png" width="96" height="96" alt="CineBox" /></p>
 
-# CineBox V6.6
+# CineBox V6.6.1
 
 **摄影器材 · 项目工作台**
 
 CineBox 帮助摄影团队整理拍摄需求、复用历史项目、挑选器材并导出清单。把项目排期、拍摄规格和器材配置放在同一个工作台，方便筹备时逐项核对。
 
-[在线使用](https://utiwaaaaaien.github.io/CineBox/) · [English](README.en.md) · [最新发行版](https://github.com/utiwaaaaaien/CineBox/releases/latest) · [版本记录](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
+[Codex 站点](https://cinebox.utiwaaien.chatgpt.site) · [GitHub Pages](https://utiwaaaaaien.github.io/CineBox/) · [English](README.en.md) · [最新发行版](https://github.com/utiwaaaaaien/CineBox/releases/latest) · [版本记录](CHANGELOG.md) · [参与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
 
-![Version V6.6](https://img.shields.io/badge/version-V6.6-176b5b) ![License MIT](https://img.shields.io/badge/license-MIT-blue)
+![Version V6.6.1](https://img.shields.io/badge/version-V6.6.1-176b5b) ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
-V6.6 统一总器材库与项目选材，将配套规则精简为 11 条，并统一各类器材的字段位置。详见[本次发布说明](docs/releases/v6.6.0.md)。
+V6.6.1 收紧器材单行距，名称、确认状态、数量、单位与备注各有固定位置。点击器材名可改名，数量可用上下按钮调整或清空后重输。新增自定义器材时可滚动浏览联想候选，缺少跟焦器的镜头清单可补齐一套通用无线跟焦器。详见 [V6.6.1 更新说明](docs/releases/v6.6.1.md)。
 
 ## 开始使用
 
@@ -23,7 +23,7 @@ V6.6 统一总器材库与项目选材，将配套规则精简为 11 条，并�
 - **项目管理**：记录项目名称、排期、拍摄天数、机位、分辨率、画幅比和帧率，支持自定义拍摄规格。
 - **历史项目复用**：预览内置真实项目的配置，复用为新项目；也可导入 Excel 或文字 PDF，经预览确认后生成历史项目。
 - **器材选材**：按品类、品牌和系列浏览，支持中文名称、英文型号及别名搜索；已确认的技术指标显示在卡片中。
-- **清单调整**：修改数量与备注，添加库外器材，检查配套项目并补齐，支持撤销与重做。
+- **清单调整**：编辑清单内的器材名、数量与备注，添加库外器材，检查并补齐配套，支持撤销与重做。
 - **导出与备份**：将器材单导出为 PDF、DOCX、PNG 或 XLSX。器材单底部可导出单个项目的 JSON 备份，项目管理可备份全部项目和自定义历史资料。
 - **桌面与手机**：适配不同屏幕，提供浅色与深色主题。
 
@@ -40,6 +40,8 @@ V6 重新整理了历史项目卡片的信息顺序与操作入口，器材卡�
 **新建项目和用户导入、修改的历史项目保存在当前浏览器的 `localStorage` 中。** 当前没有启用云端数据库，也没有账号间或设备间自动同步。项目内容不会因使用本应用而自动提交到 GitHub 仓库。
 
 浏览器存储按来源隔离：协议、域名或端口变化后，网站不能直接读取原地址下的数据。换浏览器、换设备、清除网站数据或在临时浏览环境中使用，都可能无法找回原有项目。迁移或清理前请先导出 **JSON 项目备份**，在新环境中导入；Excel 导出用于交付清单，不能代替完整项目备份。
+
+在 Codex 站点与 GitHub Pages 之间迁移项目时，从原站点导出 JSON 项目备份，再到目标站点导入。
 
 公开仓库包含器材目录及经过整理的**真实历史项目资料**，访问者可以查看和下载这些内容。原始 Excel、PDF 及本地源资料目录不包含在本仓库中。请在提交 Issue、PR 或备份示例前检查其中的联系人、联系方式和未公开项目信息。
 

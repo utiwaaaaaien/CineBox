@@ -16,6 +16,6 @@ export function suggestEquipment<T extends SuggestionEquipment>(catalog: readonl
     .map((item, index) => ({ item, rank: rank(item), index }))
     .filter((match) => Number.isFinite(match.rank))
     .sort((left, right) => left.rank - right.rank || left.index - right.index)
-    .slice(0, 5)
+    .slice(0, 20)
     .map((match) => match.item);
 }

@@ -2307,16 +2307,6 @@ button:disabled {
   min-width: 0;
 }
 
-.kit-name-line {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.kit-name-line > strong {
-  min-width: 0;
-}
-
 .kit-status {
   min-height: 24px;
   flex: 0 0 auto;
@@ -3594,12 +3584,6 @@ button:disabled {
     padding-block: 12px;
   }
 
-  .kit-name-line {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 5px;
-  }
-
   .kit-row > input:nth-of-type(2) {
     grid-column: 1 / -1;
     grid-row: 2;
@@ -4065,7 +4049,6 @@ input[type="checkbox"] { accent-color: var(--accent); }
   .kit-row { grid-template-columns: minmax(0,1fr) 56px 30px; gap: 10px; padding: 16px; }
   .kit-row > input:nth-of-type(2) { grid-column: 1/-1; grid-row: 2; }
   .kit-row-actions { grid-column: 1/-1; grid-row: 3; justify-content: flex-end; }
-  .kit-name-line { min-width: 0; }
   .kit-item-name strong { overflow-wrap: anywhere; }
   .kit-metrics > div { min-width: 0; }
   .swap-dialog, .history-preview-dialog { max-height: calc(100dvh - 24px); border-radius: 20px; }
@@ -4099,7 +4082,6 @@ input[type="checkbox"] { accent-color: var(--accent); }
 .guided-equipment strong { overflow-wrap: anywhere; }
 .guided-summary .button { width: 100%; }
 .kit-table-head, .kit-row { grid-template-columns: minmax(0,1.3fr) 76px 44px minmax(0,.9fr) 100px; }
-.kit-name-line { flex-wrap: wrap; }
 .kit-item-name strong { white-space: normal; }
 .kit-status { min-height: 44px; }
 .choice-card span { font-size: .8125rem; }

@@ -20,6 +20,7 @@ import { brandMenuLabels } from "./catalog-brands";
 import { categoryBrands, filterCatalog, copyHistoricalKit, basicSystemProject } from "./direct-selection";
 import { createCustomKitRow, updateCustomKitRow, isBlankCustomKitItem, applyEquipmentSuggestion } from "./custom-equipment";
 import { EquipmentNameInput } from "./equipment-name-input";
+import { KitNameField, KitQuantityInput } from "./kit-fields";
 import { createEquipmentMatcher } from "./equipment-search";
 import { formatShootRange, safeExcelFileName, type ExcelExportGroup } from "./excel-export";
 import type { KitDocumentFormat } from "./kit-document-export";
@@ -575,10 +576,8 @@ function equipmentById(id: string) {
 }
 
 function resolveKitEquipment(row: KitItem): Pick<Equipment, "id" | "name" | "brand" | "category" | "subcategory" | "unit" | "costTier"> | undefined {
-  const item = equipmentById(row.id);
-  if (item) return item;
-  if (!row.custom) return undefined;
-  return { id: row.id, ...row.custom, costTier: 1 };
+  const item = equipmentById(row.id) ?? (row.custom ? { id: row.id, ...row.custom, costTier: 1 } : undefined);
+  return item && row.nameOverride ? { ...item, name: row.nameOverride } : item;
 }
 
 function ruleAdditionToKit(addition: RuleAddition, reason: string): KitItem {
@@ -1163,7 +1162,7 @@ export default function Home() {
     if (!swapTarget || !swapCustom?.name.trim()) return;
     const custom = { ...swapCustom, name: swapCustom.name.trim(), brand: swapCustom.brand.trim() || "通用", unit: swapCustom.unit.trim() || "件" };
     setKit((current) => current.map((row) => row.id === swapTarget.id ? {
-      ...row, id: createId("custom"), custom, status: "pending", userAdjusted: true,
+      ...row, id: createId("custom"), custom, nameOverride: undefined, status: "pending", userAdjusted: true,
       reason: `自定义替换：${swapTargetItem?.name} → ${custom.name}`,
     } : row));
     setSwapTargetId(null);
@@ -1180,6 +1179,7 @@ export default function Home() {
           ...row,
           id: replacement.id,
           custom: undefined,
+          nameOverride: undefined,
           status: "pending" as const,
           userAdjusted: true,
           reason: `联动替换：${swapTargetItem.name} → ${replacement.name}`,
@@ -1191,6 +1191,7 @@ export default function Home() {
         ...row,
         id: replacement.id,
         custom: undefined,
+        nameOverride: undefined,
         status: "pending",
         userAdjusted: true,
         reason: `只替换此项：${swapTargetItem.name} → ${replacement.name}`,
@@ -1464,6 +1465,15 @@ export default function Home() {
     setKit((current) => current.map((item) => item.id === row.id ? { ...updateCustomKitRow(item, patch), userAdjusted: true, status: "manual" as const } : item), "编辑自定义器材", `${row.id}:custom:${Object.keys(patch).join(",")}`);
   }
 
+  function renameKitRow(row: KitItem, name: string) {
+    if (row.custom && !row.id.startsWith("rule-")) {
+      updateCustomRow(row, { name });
+      return;
+    }
+    const originalName = row.custom?.name ?? equipmentById(row.id)?.name;
+    updateKit(row.id, { nameOverride: name && name !== originalName ? name : undefined });
+  }
+
   function restoreAutosave() {
     const snapshot = readProjectAutosave();
     if (!snapshot) { setToast("当前设备暂无可恢复的自动存档"); return; }
@@ -1484,7 +1494,7 @@ export default function Home() {
         <label><span>器材名</span><EquipmentNameInput key={targetCategory} label="库外器材名称" value={customDraft.name} category={targetCategory} catalog={equipment} required
           onChange={(name) => { setCustomDraft({ ...customDraft, name, brand: "通用" }); setCustomSuggestionId(null); }}
           onSelect={(item) => { setCustomDraft({ ...customDraft, name: item.name, brand: item.brand, unit: item.unit }); setCustomSuggestionId(item.id); }} /></label>
-        <label><span>数量</span><input aria-label="库外器材数量" required type="number" min={1} max={999} value={customQuantity} onChange={(event) => setCustomQuantity(clampInteger(Number(event.target.value), 1, 999))} /></label>
+        <div className="custom-quantity-field"><span>数量</span><KitQuantityInput label="库外器材数量" value={customQuantity} onChange={setCustomQuantity} /></div>
         <label><span>单位</span><input required maxLength={20} aria-label="库外器材单位" value={customDraft.unit} onChange={(event) => { setCustomDraft({ ...customDraft, unit: event.target.value }); setCustomSuggestionId(null); }} placeholder="件" /></label>
         <label><span>备注</span><input aria-label="库外器材备注" maxLength={maxKitNoteInputLength} value={customNote} onChange={(event) => setCustomNote(event.target.value)} placeholder="添加备注" /></label>
         <button type="submit" className="button primary">加入当前项目</button>
@@ -1910,33 +1920,33 @@ export default function Home() {
                 {groupedKit.map((group) => (
                   <section className="kit-group" key={group.name} data-category={group.name}>
                     <header><h3>{group.name}</h3><div className="kit-group-actions"><small>{group.rows.filter((row) => !isBlankCustomKitItem(row)).length} 项</small><button className="button ghost" aria-label={`在${group.name}下新增自定义器材`} onClick={() => addBlankCustomRow(group.name)}>新增器材</button></div></header>
-                    <div className="kit-table-head"><span>设备名称</span><span>数量</span><span>单位</span><span>备注</span><span>操作</span></div>
-                    {group.rows.map((row, rowIndex) => {
+                    <div className="kit-table-head">
+                      <span>设备名称</span><span className="kit-state-heading">状态</span>
+                      <span className="kit-field-heading">数量</span><span className="kit-field-heading">单位</span>
+                      <span className="kit-field-heading">备注</span><span className="kit-actions-heading">操作</span>
+                    </div>
+                    {group.rows.map((row) => {
                       const item = resolveKitEquipment(row)!;
                       const custom = row.custom;
-                      const name = custom ? `${group.name}自定义器材${rowIndex + 1}` : item.name;
+                      const blank = isBlankCustomKitItem(row);
+                      const name = item.name || `${group.name}自定义器材`;
                       return (
-                        <div className={custom ? "kit-row custom-kit-row" : "kit-row"} key={row.id}>
+                        <div className="kit-row" key={row.id}>
                           <div className="kit-item-name">
-                            {custom ? (
-                              <div className="custom-kit-identity">
-                                <EquipmentNameInput id={`custom-name-${row.id}`} label={`${name}名称`} value={custom.name} category={group.name} catalog={equipment}
-                                  onChange={(value) => updateCustomRow(row, { name: value })}
-                                  onSelect={(candidate) => { setKit((current) => applyEquipmentSuggestion(current, row.id, candidate), `选择 ${candidate.name}`); setToast("已选择器材，数量与备注保留；重复项自动合并"); }} />
-                                {!isBlankCustomKitItem(row) && renderKitConfirmation(row, item.name)}
-                              </div>
-                            ) : <>
-                              <div className="kit-name-line">
-                                <strong>{item.name}</strong>
-                                {renderKitConfirmation(row, item.name)}
-                              </div>
-                              <small>{item.brand} · {item.subcategory}</small>
-                            </>}
+                            <KitNameField key={`${activeProjectId}:${row.id}`} id={`custom-name-${row.id}`}
+                              name={item.name} category={group.name} catalog={equipment}
+                              onRename={(value) => renameKitRow(row, value)}
+                              onSelect={custom ? (candidate) => {
+                                if (setKit((current) => applyEquipmentSuggestion(current, row.id, candidate), `选择 ${candidate.name}`)) {
+                                  setToast("已选择器材，数量与备注保留；重复项自动合并");
+                                }
+                              } : undefined} />
                           </div>
-                          <label className="kit-field kit-quantity">
+                          <div className="kit-state">{!blank && renderKitConfirmation(row, name)}</div>
+                          <div className="kit-field kit-quantity">
                             <span className="kit-field-label">数量</span>
-                            <input aria-label={`${name}数量`} type="number" min={1} max={999} value={row.qty} onChange={(event) => updateKit(row.id, { qty: clampInteger(Number(event.target.value), 1, 999) })} />
-                          </label>
+                            <KitQuantityInput key={`${activeProjectId}:${row.id}`} label={`${name}数量`} value={row.qty} onChange={(qty) => updateKit(row.id, { qty })} />
+                          </div>
                           {custom ? (
                             <label className="kit-field kit-unit">
                               <span className="kit-field-label">单位</span>
@@ -1950,7 +1960,7 @@ export default function Home() {
                             <input aria-label={`${name}备注`} maxLength={Math.max(maxKitNoteInputLength, row.note.length)} value={row.note} onChange={(event) => updateKit(row.id, { note: event.target.value })} placeholder="添加备注" />
                           </label>
                           <div className="kit-row-actions">
-                            {!custom && <button className="swap-button" onClick={(event) => openSwap(row.id, event.currentTarget)}>更换</button>}
+                            {!blank && <button className="swap-button" aria-label={`更换 ${name}`} onClick={(event) => openSwap(row.id, event.currentTarget)}>更换</button>}
                             <button className="remove-button" aria-label={`删除${name}`} onClick={() => {
                               setKit((current) => current.filter((itemRow) => itemRow.id !== row.id), custom ? "删除自定义器材行" : `移除 ${item.name}`);
                               if (!custom) setToast(`已移除 ${item.name}，可撤销`);

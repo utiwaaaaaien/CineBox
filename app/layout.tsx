@@ -4,11 +4,12 @@ import "./macos.css";
 import { publicAsset, siteUrl } from "./site-config";
 import { UmamiAnalytics } from "./umami-analytics";
 
+const description = "面向摄影团队的拍摄筹备工作台。管理拍摄项目，复用历史配置，查找器材并核对配套，导出 PDF、Word、PNG 或 Excel 器材单。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "CineBox",
-  description: "摄影器材 · 项目工作台。管理拍摄项目，复用历史配置、直接选材、核对配套并导出专业器材单。",
+  description,
   manifest: publicAsset("/site-v2.webmanifest"),
   icons: {
     icon: [
@@ -21,13 +22,13 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "CineBox",
-    description: "管理项目、复用历史器材单，按品类与品牌快速选材。",
+    description,
     images: [{ url: publicAsset("/brand/icon-v2-1024.png"), width: 1024, height: 1024, alt: "CineBox Logo · 摄影器材与项目工作台" }],
   },
   twitter: {
     card: "summary",
     title: "CineBox",
-    description: "项目管理、历史配置复用、按品类与品牌选材，支持 PDF、DOCX、PNG 和 XLSX 导出。",
+    description,
     images: [publicAsset("/brand/icon-v2-1024.png")],
   },
 };

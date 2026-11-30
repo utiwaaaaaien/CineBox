@@ -31,6 +31,58 @@ test("filter checks follow the selected scene conditions", () => {
   assert.deepEqual(reflectiveRisk?.missing.map((item) => item.id).sort(), ["eq-通用-4-5-65-filter-clear-滤镜", "filter-cpl"]);
 });
 
+test("a lens alone suggests one generic wireless follow focus", () => {
+  const lens = { id: "lens-sony-50", qty: 2 };
+  const checks = buildCameraSystemChecks({ ...project, manualSelection: true, cameraCount: 3 }, [lens], canonicalEquipment);
+  assert.deepEqual(checks.map(({ id }) => id), ["lens-follow-focus"]);
+
+  const result = checks.find(({ id }) => id === "lens-follow-focus");
+  assert.equal(result.autoAdd, true);
+  assert.equal(result.missing.length, 1);
+  const [addition] = result.missing;
+  assert.equal(addition.id, "rule-wireless-follow-focus");
+  assert.equal(addition.qty, 1);
+  assert.deepEqual(addition.custom, {
+    name: "无线跟焦器",
+    brand: "按机型匹配",
+    category: "摄影机附件",
+    subcategory: "无线跟焦",
+    unit: "套",
+  });
+  assert.deepEqual(check("lens-follow-focus", [lens, addition]).missing, []);
+  assert.equal(check("lens-follow-focus", [{ ...lens, qty: 0 }]), undefined);
+});
+
+test("existing catalog and custom follow focus rows satisfy a selected lens", () => {
+  const lens = { id: "lens-zeiss-supreme", qty: 1 };
+  const existing = [
+    { id: "accessory-wcu4", qty: 1 },
+    { id: "accessory-focus-pro", qty: 1 },
+    { id: "eq-arri-arri-wireless-follow-focus-hi-5-摄影机附件", qty: 1 },
+    { id: "eq-arri-arri-studio-follow-focus-ff-5-摄影机附件", qty: 1 },
+    { id: "custom-focus", qty: 1, custom: { name: "手动跟焦", category: "其他" } },
+  ];
+  for (const focus of existing) {
+    assert.deepEqual(check("lens-follow-focus", [lens, focus]).missing, [], focus.id);
+  }
+
+  const motor = { id: "custom-motor", qty: 1, custom: { name: "DJI Focus Pro Motor", category: "摄影机附件" } };
+  assert.equal(check("lens-follow-focus", [lens, motor]).missing.length, 1);
+  assert.equal(check("lens-follow-focus", [lens, { ...existing[0], qty: 0 }]).missing.length, 1);
+});
+
+test("cinema cameras retain their shade check and never add a specific follow focus", () => {
+  const camera = { id: "cam-alexa-mini", qty: 1 };
+  const lens = { id: "lens-zeiss-supreme", qty: 1 };
+  for (const rows of [[camera], [camera, lens]]) {
+    const checks = buildCameraSystemChecks(project, rows, canonicalEquipment);
+    assert.deepEqual(checks.find(({ id }) => id === "cinema-lens-control").missing.map(({ id }) => id), ["accessory-lmb25"]);
+    const suggestedIds = checks.flatMap(({ missing }) => missing.map(({ id }) => id));
+    assert.ok(!suggestedIds.includes("accessory-wcu4"));
+    assert.ok(!suggestedIds.includes("eq-arri-arri-ff-4-ff-5-follow-focus-kit-摄影机附件"));
+  }
+  assert.equal(check("lens-follow-focus", [camera]), undefined);
+});
 test("a dolly prompts for its track, then passes when the track is present", () => {
   const missing = check("dolly-track", [
     { id: "cam-alexa-mini", qty: 1 },

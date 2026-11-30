@@ -25,6 +25,7 @@ export function migrateCatalogKit(value: unknown): unknown {
       previous.note = [...new Set([previous.note, row.note].filter(v => typeof v === "string" && v))].join("；");
       if (total > 999) previous.note = `${previous.note || ""}；迁移前合计 ${total}，超过单行上限，请核对数量`;
       previous.reason = [...new Set([previous.reason, row.reason].filter(v => typeof v === "string" && v))].join("；");
+      if (!previous.nameOverride && typeof row.nameOverride === "string") previous.nameOverride = row.nameOverride;
       if (previous.status !== row.status) previous.status = "pending";
       previous.userAdjusted = Boolean(previous.userAdjusted || row.userAdjusted);
     } else {

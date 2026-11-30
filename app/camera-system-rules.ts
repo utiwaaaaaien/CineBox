@@ -103,8 +103,9 @@ export function buildCameraSystemChecks(
   const hasArri = /arri|alexa/i.test(cameraRows.map((entry) => entry.text).join(" "));
   const hasRed = /\bred\b|v-?raptor|komodo/i.test(cameraRows.map((entry) => entry.text).join(" "));
   const hasCinemaBody = hasArri || hasRed || /venice|burano/i.test(cameraRows.map((entry) => entry.text).join(" "));
+  const lensRows = rows.filter((entry) => entry.item?.category === "镜头");
   const hasCinemaLens = /atlas|mercury|zeiss|cooke|angenieux|安琴|laowa|gnosis|x-?tract|prime\b|t\d(?:\.\d)?/i.test(
-    rows.filter((entry) => entry.item?.category === "镜头").map((entry) => entry.text).join(" "),
+    lensRows.map((entry) => entry.text).join(" "),
   );
   const cinemaSystem = hasCinemaBody || hasCinemaLens || /matte\s*box|lmb-?25|遮光斗/i.test(allText);
   const hasDolly = /dolly|轨道车|摄影车/i.test(allText);
@@ -232,21 +233,15 @@ export function buildCameraSystemChecks(
     }
 
     if (cinemaSystem) {
-      const focusSpecs: AdditionSpec[] = [
-        { id: "accessory-lmb25", qty: Math.max(1, Math.min(cameraUnits, 2)), minimum: Math.max(1, Math.min(cameraUnits, 2)), note: "确认滤镜槽和镜头转接环", label: "ARRI LMB-25 轻型遮光斗", match: /lmb\s*-?\s*25|matte\s*box|遮光斗/i },
-        { id: "accessory-wcu4", qty: Math.max(1, Math.min(cameraUnits, 2)), minimum: Math.max(1, Math.min(cameraUnits, 2)), note: "确认马达、底板、齿圈与对焦标记", label: "ARRI WCU-4 无线跟焦器", match: /wcu\s*-?\s*4|无线跟焦|wireless\s*focus/i },
-      ];
-      if (!project.manualSelection && (project.scale === "完整" || ["剧情片", "TVC"].includes(project.type))) {
-        focusSpecs.push({ id: "eq-arri-arri-ff-4-ff-5-follow-focus-kit-摄影机附件", qty: Math.max(1, Math.min(cameraUnits, 2)), note: "保留手动跟焦备份", label: "ARRI FF-5 手动跟焦器", match: /ff\s*-?\s*5|studio\s*follow|手动跟焦/i });
-      }
+      const matteBoxUnits = Math.min(cameraUnits, 2);
       addRule(
         "cinema-lens-control",
-        "电影镜头的遮光与焦点控制",
-        "使用电影镜头时，遮光斗、滤镜槽、无线跟焦和手动备份应作为一个系统考虑。",
-        "两份清单均同时使用 LMB-25、FF-5 和 WCU-4。",
+        "电影镜头的遮光与滤镜槽",
+        "确认遮光斗与滤镜尺寸、镜头转接环相配。",
+        "历史器材清单使用 LMB-25 遮光斗。",
         "warning",
         true,
-        focusSpecs,
+        [{ id: "accessory-lmb25", qty: matteBoxUnits, note: "确认滤镜槽和镜头转接环", label: "ARRI LMB-25 轻型遮光斗", match: /lmb\s*-?\s*25|matte\s*box|遮光斗/i }],
       );
     }
 
@@ -305,6 +300,34 @@ export function buildCameraSystemChecks(
       "warning",
       true,
       [customAddition("rule-video-cables", "SDI/HDMI 线材、监视器电池、充电器、支架与扎带", "摄影机附件", "线材与供电", 1, "发射端、接收端和监视器逐一对应", /sdi.*hdmi|hdmi.*sdi|监视器电池.*充电器/i)],
+    );
+  }
+
+  if (lensRows.some(({ row }) => row.qty > 0)) {
+    const followFocus = /无线跟焦|手动跟焦|跟焦(?:器|(?=\s|$))|follow[\s-]*focus|wireless\s+(?:focus|lens\s+control)|\b(?:wcu\s*-?\s*4|hi\s*-?\s*5|sxu\s*-?\s*1|ff\s*-?\s*[45]|focus\s*pro|nucleus)\b/i;
+    const hasFollowFocus = rows.some(({ row, item, text }) => {
+      if (row.qty <= 0 || (!row.custom && item?.category !== "摄影机附件")) return false;
+      if (/\bmotor\b|跟焦马达|跟焦电机/i.test(item?.name ?? "")) return false;
+      const aliases = catalogMap.get(row.id)?.aliases ?? [];
+      return followFocus.test([text, ...aliases].join(" "));
+    });
+    const wirelessFocus = customAddition(
+      "rule-wireless-follow-focus",
+      "无线跟焦器",
+      "摄影机附件",
+      "无线跟焦",
+      1,
+      "确认镜头齿圈、马达与安装方式",
+      followFocus,
+    );
+    addRule(
+      "lens-follow-focus",
+      "镜头与跟焦器配套",
+      "清单有镜头时，需要确认跟焦器及安装方式。",
+      "可按镜头和机身配置选择合适的无线跟焦器。",
+      "warning",
+      true,
+      [{ ...wirelessFocus, availableQuantity: Number(hasFollowFocus) }],
     );
   }
 

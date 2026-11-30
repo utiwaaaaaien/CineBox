@@ -4,6 +4,17 @@
 
 User-facing release notes. `app/release.ts` defines the application version; the underlying catalog keeps its own version and identity compatibility rules.
 
+## V6.6.1 — 2026-11-30
+
+- 目录器材、自定义器材和补齐器材共用紧凑行样式。名称列只显示器材名和改名入口。确认状态独立成列，数量、单位、备注与操作对齐，长型号可换行。
+- 数量可用上下按钮或方向键调整，也可清空后重输。自定义器材的联想候选可纵向滚动。
+- 点击器材名称可改名。预览和导出的器材单使用新名称，目录器材保留原 ID。
+- 当清单有镜头且缺少跟焦器时，补齐功能提供一套通用无线跟焦器。ARRI WCU-4 仍可手动选择。
+- Catalog, custom, and supplemental items use the same compact layout. The name column holds the item name and its edit control. Confirmation status has a dedicated column, and long names wrap.
+- Adjust quantities with the up and down buttons or arrow keys, or clear the field and type a new value. Custom equipment suggestions scroll vertically.
+- Click an item name to rename it. Previews and exports use the edited name, while catalog items keep their original IDs.
+- When a kit has a lens and no follow focus, completion offers one generic wireless follow focus. The ARRI WCU-4 remains available for manual selection.
+
 ## V6.6 — 2026-11-21
 
 - 总器材库和项目选材共用搜索、品类、品牌、系列和选材操作，切换时保留筛选条件。
