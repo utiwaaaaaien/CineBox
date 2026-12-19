@@ -51,7 +51,7 @@ Import files are parsed in the browser. PDF import requires extractable text; sc
 
 The V6.3 catalog offers **2,306 selectable equipment entries**. The canonical catalog retains **2,321 equipment identity records** for old project recovery and ID compatibility. These counts serve different purposes.
 
-The release records 4,572 card specifications. There are 1,346 entries with three specifications and **804 entries with fewer than three confirmed specifications**. A total of 240 entries use series references with an explicit scope; this count overlaps with the completeness counts. Unconfirmed specifications remain blank in the UI. Sources and gap explanations are retained in `data/catalog/card-specs-v6-*.json` and the audit files.
+The [equipment card audit](data/catalog/card-specs-v6-audit.json) counts 5,031 specifications across 2,306 selectable entries. Of these, 1,489 list all three specifications and **817 list fewer than three**. These counts include 240 entries with series references that state which models they cover. Unconfirmed values stay blank in the app. The audit lists the reasons for each gap.
 
 The catalog combines manufacturer documentation, documented inventory configurations, and generic items with an identifiable purpose. Publication status and manufacturer verification status are tracked separately. It does not provide live stock, pricing, or rental availability. Series references do not establish the capabilities of an unspecified model or generation. Confirm the exact configuration, recording mode, and supplier availability before a shoot.
 
@@ -83,7 +83,7 @@ pnpm start
 | `pnpm lint` | Run ESLint |
 | `pnpm run catalog:check` | Check generated canonical data against its maintained inputs |
 | `pnpm run catalog:cards:check` | Check V6 specification output and research status, allowing documented gaps |
-| `pnpm run catalog:cards:complete` | Require three specifications for every selectable entry; currently reports 804 gaps |
+| `pnpm run catalog:cards:complete` | Require three specifications for every selectable entry; currently fails because 817 entries have fewer than three |
 | `pnpm run catalog:build` | Regenerate canonical catalog and audit records after editing maintained inputs |
 
 Do not edit generated catalog files directly. Equipment identity changes must preserve old ID mappings and verify project restoration, quantities, notes, and export. See [AGENTS.md](AGENTS.md) for repository-specific rules.
