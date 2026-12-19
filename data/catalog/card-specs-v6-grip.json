@@ -7911,7 +7911,7 @@
         },
         {
           "label": "遥控载荷",
-          "value": "最高 50 kg；按组装长度核对",
+          "value": "最高 50 kg（取决于组装长度）",
           "source": "https://www.gripfactory.com/products/cranes/gf-8",
           "provenance": "manufacturer",
           "scope": "model"
@@ -8606,7 +8606,7 @@
       "technicalSpecs": [
         {
           "label": "额定载荷",
-          "value": "最高400 kg（按安装配置核对）",
+          "value": "最高 400 kg（取决于安装配置）",
           "source": "https://www.gripfactory.com/products/accessories/gf-9200",
           "provenance": "manufacturer",
           "scope": "model"

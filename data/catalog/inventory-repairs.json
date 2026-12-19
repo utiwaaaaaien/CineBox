@@ -133,6 +133,62 @@
         ]
       },
       "removeAliases": []
+    },
+    {
+      "id": "eq-通用-4-5-65-filter-classic-soft-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Filter Classic Soft 1/4 经典柔"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B608，移出的别名对应APM 器材清单-2023.xls#摄影器材!B606"
+    },
+    {
+      "id": "eq-通用-4-5-65-filter-black-pro-mist-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Filter Black Pro-mist 1/4 黑柔"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B612，移出的别名对应APM 器材清单-2023.xls#摄影器材!B610"
+    },
+    {
+      "id": "eq-通用-4-5-65-filter-pro-mist-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Filter Pro-mist 1/4 白柔"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B616，移出的别名对应APM 器材清单-2023.xls#摄影器材!B614"
+    },
+    {
+      "id": "eq-通用-4-5-65-hollywood-black-magic-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Hollywood Black Magic 1/4 好莱坞黑魔法"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B621，移出的别名对应APM 器材清单-2023.xls#摄影器材!B619"
+    },
+    {
+      "id": "eq-通用-4-5-65-black-diffusion-fx-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Black Diffusion FX 1/4 黑柔焦"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B628，移出的别名对应APM 器材清单-2023.xls#摄影器材!B626"
+    },
+    {
+      "id": "eq-通用-4-5-65-digital-diffusion-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Digital Diffusion 1/4 数码柔"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B649，移出的别名对应APM 器材清单-2023.xls#摄影器材!B647"
+    },
+    {
+      "id": "eq-通用-4-5-65-fog-1-滤镜",
+      "removeAliases": [
+        "4*5.65 Fog 1/4 雾镜"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#摄影器材!B667，移出的别名对应APM 器材清单-2023.xls#摄影器材!B665"
+    },
+    {
+      "id": "eq-kino-flo-kino-flo-2-4-bank-2-灯光器材",
+      "removeAliases": [
+        "Kino Flo 4’2 Bank 4尺2排(配高低色温管)"
+      ],
+      "reason": "分开库存规格。原 ID 对应APM 器材清单-2023.xls#灯光器材!B143，移出的别名对应APM 器材清单-2023.xls#灯光器材!B141"
     }
   ],
   "additions": [
@@ -569,6 +625,118 @@
       ],
       "verified": false,
       "recoveredFrom": "other-applebox"
+    },
+    {
+      "id": "apm-4565-filter-classic-soft-quarter",
+      "name": "4*5.65 Filter Classic Soft 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Filter Classic Soft 1/4 经典柔"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-filter-classic-soft-1-滤镜"
+    },
+    {
+      "id": "apm-4565-filter-black-pro-mist-quarter",
+      "name": "4*5.65 Filter Black Pro-mist 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Filter Black Pro-mist 1/4 黑柔"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-filter-black-pro-mist-1-滤镜"
+    },
+    {
+      "id": "apm-4565-filter-pro-mist-quarter",
+      "name": "4*5.65 Filter Pro-mist 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Filter Pro-mist 1/4 白柔"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-filter-pro-mist-1-滤镜"
+    },
+    {
+      "id": "apm-4565-hollywood-black-magic-quarter",
+      "name": "4*5.65 Hollywood Black Magic 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Hollywood Black Magic 1/4 好莱坞黑魔法"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-hollywood-black-magic-1-滤镜"
+    },
+    {
+      "id": "apm-4565-black-diffusion-fx-quarter",
+      "name": "4*5.65 Black Diffusion FX 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Black Diffusion FX 1/4 黑柔焦"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-black-diffusion-fx-1-滤镜"
+    },
+    {
+      "id": "apm-4565-digital-diffusion-quarter",
+      "name": "4*5.65 Digital Diffusion 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Digital Diffusion 1/4 数码柔"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-digital-diffusion-1-滤镜"
+    },
+    {
+      "id": "apm-4565-fog-quarter",
+      "name": "4*5.65 Fog 1/4",
+      "brand": "通用",
+      "category": "滤镜",
+      "subcategory": "柔化滤镜",
+      "unit": "颗",
+      "costTier": 2,
+      "aliases": [
+        "4*5.65 Fog 1/4 雾镜"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-通用-4-5-65-fog-1-滤镜"
+    },
+    {
+      "id": "apm-kino-flo-4ft-2bank",
+      "name": "Kino Flo 4’2 Bank 4",
+      "brand": "Kino Flo",
+      "category": "灯光器材",
+      "subcategory": "荧光灯",
+      "unit": "套",
+      "costTier": 2,
+      "aliases": [
+        "Kino Flo 4’2 Bank 4尺2排(配高低色温管)"
+      ],
+      "verified": false,
+      "recoveredFrom": "eq-kino-flo-kino-flo-2-4-bank-2-灯光器材"
     }
   ]
 }

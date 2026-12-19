@@ -4,7 +4,7 @@ import "./macos.css";
 import { publicAsset, siteUrl } from "./site-config";
 import { UmamiAnalytics } from "./umami-analytics";
 
-const description = "面向摄影团队的拍摄筹备工作台。管理拍摄项目，复用历史配置，查找器材并核对配套，导出 PDF、Word、PNG 或 Excel 器材单。";
+const description = "CineBox 是摄影团队的器材筹备工作台。用项目模板复用配置，按品牌、用途和规格筛选器材，核对配套后导出 Excel、Word、PDF 或 PNG 器材单。";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

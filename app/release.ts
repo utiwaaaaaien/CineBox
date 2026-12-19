@@ -1,7 +1,17 @@
-export const appVersion = "V6.6.1";
+export const appVersion = "V6.7";
 
 // Add each new release to the beginning of this list, keeping earlier entries.
 export const releaseNotes = [{
+  version: appVersion,
+  date: "2026-12-19",
+  items: [
+    "器材库现有 2,330 项可选器材。支持用旧称搜索，按用途、焦距、卡口等条件筛选，展开同组器材可比较具体规格。",
+    "同款器材合并后，旧编号自动对应到保留的记录。滤镜可按档位逐片加入，旧单中混用的规格会提示核对。",
+    "“历史项目”更名为“项目模板”。可预览和复用配置，也可上传 Excel 或文字版 PDF 保存为模板。",
+    "Word、PDF 和 PNG 沿用 Excel 的项目资料、分类、五列表格和备注区。长清单分页导出，多张 PNG 打包为 ZIP。",
+    "调整小屏导航、筛选和替换窗口。下拉菜单、选中项和日期控件跟随页面配色。",
+  ],
+}, {
   version: "V6.6.1",
   date: "2026-11-30",
   items: [

@@ -170,7 +170,8 @@ function equipmentMatches(text: string, catalog: readonly HistoryEquipmentRecord
       if (variant && !new RegExp(`\\b${variant}\\b`, "i").test(name)) return [];
       return candidateVariants(name).map((variant) => ({
         id: item.id, value: normalizedSearchText(variant), primary: index === 0,
-      })).filter((candidate) => isUsableEquipmentCandidate(candidate.value));
+      })).filter(candidate => isUsableEquipmentCandidate(candidate.value)
+        || (item.category === "录音器材" && candidate.value === "h6n"));
     });
   });
   const whole = normalizedSearchText(text);
@@ -402,7 +403,7 @@ export function sanitizeHistoryOverrides(
       ...(projectName ? { projectName } : {}),
       ...(customName ? { customName } : {}),
       type,
-      subtitle: typeof raw.subtitle === "string" ? raw.subtitle.slice(0, 240) : "用户导入的历史项目",
+      subtitle: typeof raw.subtitle === "string" ? raw.subtitle.slice(0, 240) : "用户导入的项目模板",
       scale: ["轻量", "标准", "完整"].includes(String(raw.scale)) ? String(raw.scale) : "标准",
       cameraCount: typeof raw.cameraCount === "number" && Number.isFinite(raw.cameraCount) ? Math.min(8, Math.max(1, Math.round(raw.cameraCount))) : 1,
       styles: Array.isArray(raw.styles) ? raw.styles.filter((item): item is string => typeof item === "string").slice(0, 12).map((item) => item.slice(0, 80)) : [],

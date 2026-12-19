@@ -3,6 +3,7 @@ import test from "node:test";
 import { catalogCardName, buildCatalogCards } from "../scripts/catalog-card-specs.mjs";
 import { canonicalEquipment, canonicalEquipmentRedirects, publishedEquipment } from "../app/equipment-catalog.canonical.ts";
 import { equipmentCardData } from "../app/equipment-card-data.generated.ts";
+import { resolveCatalogId } from "../app/catalog-identity.ts";
 
 test("card display data covers every selectable identity without changing project identities", () => {
   assert.deepEqual(Object.keys(equipmentCardData).sort(), publishedEquipment.map(row => row.id).sort());
@@ -43,7 +44,8 @@ test("the strict completeness gate reports remaining specification gaps", () => 
 test("model numbers cannot become power or weight measurements", () => {
   const aja = equipmentCardData["eq-通用-video-emhancer-aja-3g-hd-监看"];
   const lm = equipmentCardData["eq-通用-zunzheng-lm-0750w-7-monitor-监看"];
-  const tvlogic = equipmentCardData["eq-tvlogic-tvlogic058-监看"];
+  const tvlogic = equipmentCardData[resolveCatalogId("eq-tvlogic-tvlogic058-监看")];
+  assert.match(tvlogic.name, /VFM-058W 5.5″/);
   assert.ok(!aja.technicalSpecs.some(spec => spec.label === "重量"));
   assert.ok(!lm.technicalSpecs.some(spec => spec.label === "功率"));
   assert.ok(!tvlogic.technicalSpecs.some(spec => spec.value === "058 W（库存名称明示）"));

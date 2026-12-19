@@ -346,7 +346,7 @@ test("ambiguous full names block shorter aliases instead of guessing a category"
   const { publishedEquipment } = await import("../app/equipment-catalog.canonical.ts");
   const ambiguousNames = ["通用 铝管", "通用 移动脚手架"];
   for (const name of ambiguousNames) {
-    const identities = publishedEquipment.filter(item => item.name === name);
+    const identities = publishedEquipment.filter(item => item.name === name || item.aliases.includes(name));
     assert.equal(identities.length, 2);
     assert.equal(new Set(identities.map(item => item.category)).size, 2);
     const analysis = analyzeHistoryProjectText(`${name},2`, "test.csv", "CSV", publishedEquipment);

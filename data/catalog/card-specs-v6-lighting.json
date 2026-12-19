@@ -1303,23 +1303,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-fog-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B667",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B667",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Fog",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-fog-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B667",
           "provenance": "inventory",
           "scope": "model"
         }
       ],
-      "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。"
-      ],
-      "checkedAt": "2026-10-17",
-      "reviewStatus": "identity-required"
+      "missing": [],
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-5-65-fog-1-2-滤镜",
@@ -3624,29 +3628,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-filter-classic-soft-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B608",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B608",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Classic Soft",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-filter-classic-soft-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B608",
           "provenance": "inventory",
           "scope": "model"
-        },
-        {
-          "label": "系列光学作用",
-          "value": "以微透镜折射形成柔化叠加，保持对比度并柔化高光。",
-          "source": "https://schneiderkreuznach.com/application/files/9716/8024/4537/Fact_Sheet_Classic_Soft_Schneider-Kreuznach.pdf",
-          "provenance": "manufacturer",
-          "scope": "series",
-          "seriesLabel": "Schneider Classic Soft 系列"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-10-17",
-      "seriesLabel": "Schneider Classic Soft 系列"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-5-65-filter-classic-soft-1-2-滤镜",
@@ -3852,29 +3854,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-hollywood-black-magic-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B621",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B621",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Hollywood Black Magic",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-hollywood-black-magic-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B621",
           "provenance": "inventory",
           "scope": "model"
-        },
-        {
-          "label": "系列光学作用",
-          "value": "持续柔和晕光，兼具柔化与降低反差并保留黑位和色彩。",
-          "source": "https://schneiderkreuznach.com/en/cine-optics/filters/cine-filters/diffusion-and-mist",
-          "provenance": "manufacturer",
-          "scope": "series",
-          "seriesLabel": "Schneider Hollywood Black Magic 系列"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-10-17",
-      "seriesLabel": "Schneider Hollywood Black Magic 系列"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-5-65-hollywood-black-magic-1-2-滤镜",
@@ -4642,29 +4642,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-black-diffusion-fx-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B628",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B628",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Black Diffusion/FX",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-black-diffusion-fx-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B628",
           "provenance": "inventory",
           "scope": "model"
-        },
-        {
-          "label": "系列光学作用",
-          "value": "扩散强光并产生轻柔光晕，减弱细小锐利细节且尽量保留重要细节。",
-          "source": "https://tiffen.com/products/4-x-5-65-black-diffusion-fx-filter",
-          "provenance": "manufacturer",
-          "scope": "series",
-          "seriesLabel": "Black Diffusion/FX 系列"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-10-17",
-      "seriesLabel": "Tiffen Black Diffusion/FX 系列"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-5-65-black-diffusion-fx-1-2-滤镜",
@@ -4986,29 +4984,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-filter-black-pro-mist-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B612",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B612",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Black Pro-Mist",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-filter-black-pro-mist-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B612",
           "provenance": "inventory",
           "scope": "model"
-        },
-        {
-          "label": "系列光学作用",
-          "value": "降低反差并柔化高光，同时减少阴影提亮，形成柔和光晕。",
-          "source": "https://tiffen.com/products/4-x-5-65-black-pro-mist-filter",
-          "provenance": "manufacturer",
-          "scope": "series",
-          "seriesLabel": "Black Pro-Mist 系列"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-10-17",
-      "seriesLabel": "Tiffen Black Pro-Mist 系列"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-5-65-filter-black-pro-mist-1-2-滤镜",
@@ -5427,29 +5423,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-digital-diffusion-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B649",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B649",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Digital Diffusion/FX",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-digital-diffusion-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B649",
           "provenance": "inventory",
           "scope": "model"
-        },
-        {
-          "label": "系列光学作用",
-          "value": "柔化细节且尽量避免额外眩光或明显反差损失。",
-          "source": "https://tiffen.com/products/digital-diffusion-fx-screw-in-filter",
-          "provenance": "manufacturer",
-          "scope": "series",
-          "seriesLabel": "Digital Diffusion/FX 系列"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-10-17",
-      "seriesLabel": "Tiffen Digital Diffusion/FX 系列"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-tiffen-tiffen-4x5-6-digital-diffusion-1-1-4-1-2-滤镜",
@@ -6036,29 +6030,27 @@
         {
           "label": "滤镜尺寸",
           "value": "4×5.65",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-filter-pro-mist-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B616",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1",
+          "source": "APM 器材清单-2023.xls#摄影器材!B616",
           "provenance": "inventory",
           "scope": "model"
         },
         {
           "label": "滤镜类型",
           "value": "Pro-Mist",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-4-5-65-filter-pro-mist-1-滤镜",
+          "source": "APM 器材清单-2023.xls#摄影器材!B616",
           "provenance": "inventory",
           "scope": "model"
-        },
-        {
-          "label": "系列光学作用",
-          "value": "降低反差并柔化高光，形成柔和光晕。",
-          "source": "https://tiffen.com/pages/unlock-your-creativity-with-tiffen-filters",
-          "provenance": "manufacturer",
-          "scope": "series",
-          "seriesLabel": "Pro-Mist 系列"
         }
       ],
       "missing": [],
-      "checkedAt": "2026-10-17",
-      "seriesLabel": "Tiffen Pro-Mist 系列"
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-5-65-filter-pro-mist-1-2-滤镜",
@@ -9675,19 +9667,29 @@
       "id": "eq-通用-16a-to-16ax2-pigtail-16a-灯光器材",
       "technicalSpecs": [
         {
-          "label": "额定电流",
-          "value": "16A",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-16a-to-16ax2-pigtail-16a-灯光器材",
+          "label": "输入标记",
+          "value": "16A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B324",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "输出标记",
+          "value": "16A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B324",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "分支",
+          "value": "1 分 2",
+          "source": "APM 器材清单-2023.xls#灯光器材!B324",
           "provenance": "inventory",
           "scope": "model"
         }
       ],
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ],
-      "checkedAt": "2026-10-17",
-      "reviewStatus": "identity-required"
+      "missing": [],
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-16a-to-16ax3-pigtail-16a-灯光器材",
@@ -10290,37 +10292,57 @@
       "id": "eq-通用-32a-to-16ax2-pigtail-32a-灯光器材",
       "technicalSpecs": [
         {
-          "label": "额定电流",
-          "value": "32A",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-32a-to-16ax2-pigtail-32a-灯光器材",
+          "label": "输入标记",
+          "value": "32A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B323",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "输出标记",
+          "value": "16A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B323",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "分支",
+          "value": "1 分 2",
+          "source": "APM 器材清单-2023.xls#灯光器材!B323",
           "provenance": "inventory",
           "scope": "model"
         }
       ],
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ],
-      "checkedAt": "2026-10-17",
-      "reviewStatus": "identity-required"
+      "missing": [],
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-32a-to-32ax2-pigtail-32a-灯光器材",
       "technicalSpecs": [
         {
-          "label": "额定电流",
-          "value": "32A",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-32a-to-32ax2-pigtail-32a-灯光器材",
+          "label": "输入标记",
+          "value": "32A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B322",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "输出标记",
+          "value": "32A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B322",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "分支",
+          "value": "1 分 2",
+          "source": "APM 器材清单-2023.xls#灯光器材!B322",
           "provenance": "inventory",
           "scope": "model"
         }
       ],
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ],
-      "checkedAt": "2026-10-17",
-      "reviewStatus": "identity-required"
+      "missing": [],
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-4-phase-firewire-cable-4-灯光器材",
@@ -10951,19 +10973,29 @@
       "id": "eq-通用-63a-to-32ax2-pigtail-63a-灯光器材",
       "technicalSpecs": [
         {
-          "label": "额定电流",
-          "value": "63A",
-          "source": "CineBox/data/catalog/published.v5.json#eq-通用-63a-to-32ax2-pigtail-63a-灯光器材",
+          "label": "输入标记",
+          "value": "63A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B321",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "输出标记",
+          "value": "32A（蓝）",
+          "source": "APM 器材清单-2023.xls#灯光器材!B321",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "分支",
+          "value": "1 分 2",
+          "source": "APM 器材清单-2023.xls#灯光器材!B321",
           "provenance": "inventory",
           "scope": "model"
         }
       ],
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ],
-      "checkedAt": "2026-10-17",
-      "reviewStatus": "identity-required"
+      "missing": [],
+      "checkedAt": "2026-12-19"
     },
     {
       "id": "eq-通用-6k-hmi-par-6k-灯光器材",
@@ -12884,29 +12916,74 @@
     },
     {
       "id": "eq-astera-astera-titan-2ft-tube-灯光器材",
-      "technicalSpecs": [],
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+      "technicalSpecs": [
+        {
+          "label": "灯管长度",
+          "value": "2 ft",
+          "source": "APM 器材清单-2023.xls#灯光器材!B70",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "套装数量",
+          "value": "8 支",
+          "source": "APM 器材清单-2023.xls#灯光器材!B70",
+          "provenance": "inventory",
+          "scope": "model"
+        }
       ],
-      "checkedAt": "2026-10-17",
+      "missing": [
+        "灯管具体型号未指定，不补造功率。"
+      ],
+      "checkedAt": "2026-12-19",
       "reviewStatus": "identity-required"
     },
     {
       "id": "eq-astera-astera-titan-4ft-tube-灯光器材",
-      "technicalSpecs": [],
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+      "technicalSpecs": [
+        {
+          "label": "灯管长度",
+          "value": "4 ft",
+          "source": "APM 器材清单-2023.xls#灯光器材!B69",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "套装数量",
+          "value": "8 支",
+          "source": "APM 器材清单-2023.xls#灯光器材!B69",
+          "provenance": "inventory",
+          "scope": "model"
+        }
       ],
-      "checkedAt": "2026-10-17",
+      "missing": [
+        "灯管具体型号未指定，不补造功率。"
+      ],
+      "checkedAt": "2026-12-19",
       "reviewStatus": "identity-required"
     },
     {
       "id": "eq-astera-astera-titan-8ft-tube-灯光器材",
-      "technicalSpecs": [],
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+      "technicalSpecs": [
+        {
+          "label": "灯管长度",
+          "value": "8 ft",
+          "source": "APM 器材清单-2023.xls#灯光器材!B68",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "套装数量",
+          "value": "4 支",
+          "source": "APM 器材清单-2023.xls#灯光器材!B68",
+          "provenance": "inventory",
+          "scope": "model"
+        }
       ],
-      "checkedAt": "2026-10-17",
+      "missing": [
+        "灯管具体型号未指定，不补造功率。"
+      ],
+      "checkedAt": "2026-12-19",
       "reviewStatus": "identity-required"
     },
     {
@@ -14802,6 +14879,230 @@
       ],
       "missing": [],
       "checkedAt": "2026-10-17"
+    },
+    {
+      "id": "apm-4565-filter-classic-soft-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B606",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B606",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Classic Soft",
+          "source": "APM 器材清单-2023.xls#摄影器材!B606",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-4565-filter-black-pro-mist-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B610",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B610",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Black Pro-Mist",
+          "source": "APM 器材清单-2023.xls#摄影器材!B610",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-4565-filter-pro-mist-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B614",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B614",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Pro-Mist",
+          "source": "APM 器材清单-2023.xls#摄影器材!B614",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-4565-hollywood-black-magic-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B619",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B619",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Hollywood Black Magic",
+          "source": "APM 器材清单-2023.xls#摄影器材!B619",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-4565-black-diffusion-fx-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B626",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B626",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Black Diffusion/FX",
+          "source": "APM 器材清单-2023.xls#摄影器材!B626",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-4565-digital-diffusion-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B647",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B647",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Digital Diffusion/FX",
+          "source": "APM 器材清单-2023.xls#摄影器材!B647",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-4565-fog-quarter",
+      "technicalSpecs": [
+        {
+          "label": "滤镜尺寸",
+          "value": "4×5.65",
+          "source": "APM 器材清单-2023.xls#摄影器材!B665",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "密度/等级",
+          "value": "1/4",
+          "source": "APM 器材清单-2023.xls#摄影器材!B665",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "滤镜类型",
+          "value": "Fog",
+          "source": "APM 器材清单-2023.xls#摄影器材!B665",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
+    },
+    {
+      "id": "apm-kino-flo-4ft-2bank",
+      "technicalSpecs": [
+        {
+          "label": "灯管长度",
+          "value": "4 ft",
+          "source": "APM 器材清单-2023.xls#灯光器材!B141",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "灯管配置",
+          "value": "2 排",
+          "source": "APM 器材清单-2023.xls#灯光器材!B141",
+          "provenance": "inventory",
+          "scope": "model"
+        },
+        {
+          "label": "配管",
+          "value": "高低色温管",
+          "source": "APM 器材清单-2023.xls#灯光器材!B141",
+          "provenance": "inventory",
+          "scope": "model"
+        }
+      ],
+      "checkedAt": "2026-12-19",
+      "missing": []
     }
   ],
   "sources": [

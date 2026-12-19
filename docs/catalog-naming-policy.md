@@ -67,3 +67,15 @@ V6 卡片显示顺序为“中文品牌名（有据时）+ 英文品牌名 + 产
 `data/catalog/catalog-additions.v5.1.json` 保存本轮新增型号和尺寸项，`data/catalog/review.v5.1.json` 保存逐品牌结论、名称补丁、官方来源、昵称和上市判定。品牌级资料仅支持品牌，不升级型号核验；第三方改装和历史库存配置不得仅凭现代系列页改成原厂规格。`data/catalog/v5-baseline-identities.json` 是V5稳定身份及旧名快照，用于验证恢复与搜索兼容性。
 
 未上市产品不进入规范目录或发布目录，只在审核报告说明。官网Backorder需结合上市资料判断，不等同未上市。新增具体型号的`inventoryAvailability`为`unconfirmed`，不虚构租赁库存。原生卡口有依据时显式记录；厂商提供多卡口版本但库存配置未知时保持`unknown`，不得按品牌推断PL。版本由`data/catalog/release-metadata.json`统一用于生成数据、界面和分享元数据。
+
+## V6.7 选材复核
+
+`data/catalog/selection-review.json` 按 A01 至 F80 的复核编号保存人工决定、原始 ID、依据及修正。`scripts/catalog-selection-review.mjs` 在分类复核后应用变更。合并列表首项是保留 ID，随后各项写入旧编号映射。跨品类入口使用 `alsoIn` 指向同一记录。错误品牌、端别和规格等需要停止检索的别名记录在 `exclude` 中，保留原始证据。
+
+`groups` 只影响浏览时的分组与顺序。每个可选规格仍有独立 ID。`split` 保留多档原单用于项目恢复，列出允许替换的单档 ID。已确认的整车计量修正由 `legacyUnits` 记录。旧项目恢复时保留原数量备注，遇到不同单位不直接相加。
+
+更新后运行 `pnpm run catalog:build`、`pnpm run catalog:check`、`pnpm run catalog:cards:check` 和 `pnpm test`。测试覆盖复核编号、同款合并、旧单恢复、多档替换、品牌与规格搜索。预览显示的浏览行数按筛选结果折叠，原始可选项数按独立 ID 统计。
+
+复核记录中的 `confirmedBy: "user"` 表示用户在确认单中指定了合并范围。`merges` 中的每对 ID 单独生效，同组其他焦段及版本保持独立。F13 的 PL 口 2× 增倍镜按个计，原单位“颗”与“个”一一对应。
+
+`app/catalog-label.ts` 清理器材名称、型号、旧别名与搜索词中的占位文字。选材数据只展示有用的规格与用途，历史审核说明、修正原因和旧名称保存在 `data-quality-audit.json` 的 `reviewHistory` 中。核验状态仍以结构化字段为准。需逐片选择的滤镜使用 `individualSelectionOnly` 限制批量加入。项目的手写备注和自定义名称独立保存。

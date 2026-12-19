@@ -1,5 +1,6 @@
 import type { ProjectCustomEquipment, ProjectKitItem } from "./project-state.ts";
 import { mergeKitNotes } from "./project-state.ts";
+import { explicitVariant } from "./catalog-variants.ts";
 
 /** Unnamed custom rows remain editable drafts and never represent equipment. */
 export function isBlankCustomKitItem(row: Pick<ProjectKitItem, "custom">) {
@@ -66,7 +67,7 @@ export function applyEquipmentSuggestion<Category extends string>(
   return rows.map((row, index) => {
     if (index !== draftIndex) return row;
     const selected = {
-      ...source, id: suggestion.id, reason: `从联想选择：${suggestion.name}`,
+      ...source, id: suggestion.id, ...explicitVariant(suggestion.id), reason: `从联想选择：${suggestion.name}`,
       status: "manual" as const, userAdjusted: true,
     };
     delete selected.custom;

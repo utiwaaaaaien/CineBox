@@ -6,7 +6,7 @@
       "brand": "DJI",
       "name": "DJI Mavic 4 Pro",
       "category": "摄影机",
-      "subcategory": "",
+      "subcategory": "航拍无人机",
       "unit": "台",
       "costTier": 2,
       "aliases": [
@@ -26,7 +26,7 @@
       "brand": "DJI",
       "name": "DJI Osmo Action 6",
       "category": "摄影机",
-      "subcategory": "",
+      "subcategory": "运动相机",
       "unit": "台",
       "costTier": 2,
       "aliases": [
@@ -46,7 +46,7 @@
       "brand": "DJI",
       "name": "DJI Osmo Pocket 4P",
       "category": "摄影机",
-      "subcategory": "",
+      "subcategory": "手持云台相机",
       "unit": "台",
       "costTier": 2,
       "aliases": [
@@ -66,7 +66,7 @@
       "brand": "DJI",
       "name": "DJI RS 5",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "稳定器",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -86,7 +86,7 @@
       "brand": "LAOWA",
       "name": "LAOWA MACRO PROBE ZOOM 15-24mm T8 1.6× Macro",
       "category": "镜头",
-      "subcategory": "",
+      "subcategory": "探针变焦镜头",
       "unit": "颗",
       "costTier": 2,
       "aliases": [
@@ -106,7 +106,7 @@
       "brand": "LAOWA",
       "name": "LAOWA MACRO PROBE ZOOM 15-35mm T12 2.3× Macro",
       "category": "镜头",
-      "subcategory": "",
+      "subcategory": "探针变焦镜头",
       "unit": "颗",
       "costTier": 2,
       "aliases": [
@@ -126,7 +126,7 @@
       "brand": "Aputure",
       "name": "Aputure Accent B7c 8-Light Kit",
       "category": "灯光器材",
-      "subcategory": "",
+      "subcategory": "灯泡套装",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -143,7 +143,7 @@
       "brand": "Aputure",
       "name": "Aputure MC 12-Light Production Kit",
       "category": "灯光器材",
-      "subcategory": "",
+      "subcategory": "迷你灯套装",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -160,7 +160,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN 白拉丝",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "特效滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -173,7 +173,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN 橙色镜",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "色彩滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -186,7 +186,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN稻草",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "色彩滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -199,7 +199,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN放大镜",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "近摄镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -212,7 +212,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN蓝渐变",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "渐变滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -225,7 +225,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN山羊皮",
       "category": "摄影机附件",
-      "subcategory": "",
+      "subcategory": "清洁用品",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -238,7 +238,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN珊瑚镜",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "色彩滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -251,7 +251,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN数码柔",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "柔化滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -264,7 +264,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN星光镜",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "特效滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -277,7 +277,7 @@
       "brand": "Tiffen",
       "name": "TIFFEN烟草",
       "category": "滤镜",
-      "subcategory": "",
+      "subcategory": "色彩滤镜",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -290,7 +290,7 @@
       "brand": "MOVMAX",
       "name": "MOVMAX 滑轨",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "滑轨",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -303,7 +303,7 @@
       "brand": "MOVMAX",
       "name": "MOVMAX 吸盘",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "车拍吸盘",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -316,7 +316,7 @@
       "brand": "Filmotechnic",
       "name": "FILMOTECHNIC 18 Stretch Rocker T6碳纤维伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -329,7 +329,7 @@
       "brand": "Filmotechnic",
       "name": "FILMOTECHNIC 22 Stretch Rocker T8碳纤维伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -342,7 +342,7 @@
       "brand": "MovieBird",
       "name": "MOVIE BIRD 12 Stretch Rocker MB12尺伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -355,7 +355,7 @@
       "brand": "MovieBird",
       "name": "MOVIE BIRD 17 Stretch Rocker MB17尺伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -368,7 +368,7 @@
       "brand": "MovieBird",
       "name": "MOVIE BIRD 24 Stretch Rocker MB24尺伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -381,7 +381,7 @@
       "brand": "MovieBird",
       "name": "MOVIE BIRD 45 Stretch Rocker MB45尺伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [
@@ -394,7 +394,7 @@
       "brand": "MovieBird",
       "name": "MOVIE BIRD 50 Stretch Rocker MB50尺伸缩炮",
       "category": "移动器材",
-      "subcategory": "",
+      "subcategory": "伸缩炮",
       "unit": "套",
       "costTier": 2,
       "aliases": [

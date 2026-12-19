@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
+import { usePanelPosition } from "./use-panel-position";
 
 /** A disclosure for ordinary controls, with keyboard and outside-click dismissal. */
 export function ActionMenu({ label, trigger, children, className = "", chevron = true }: {
@@ -14,6 +15,8 @@ export function ActionMenu({ label, trigger, children, className = "", chevron =
   const details = useRef<HTMLDetailsElement>(null);
   const summary = useRef<HTMLElement>(null);
   const [open, setOpen] = useState(false);
+  const panel = useRef<HTMLDivElement>(null);
+  usePanelPosition(panel, open, "right");
 
   useEffect(() => {
     if (!open) return;
@@ -40,7 +43,7 @@ export function ActionMenu({ label, trigger, children, className = "", chevron =
       {trigger}
       {chevron && <svg className="menu-chevron" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="m4 6 4 4 4-4" /></svg>}
     </summary>
-    <div id={id} className="action-menu-panel" onClick={(event) => {
+    <div ref={panel} id={id} className="action-menu-panel" onClick={(event) => {
       if (event.target instanceof Element && event.target.closest("button") && details.current) {
         details.current.open = false;
         summary.current?.focus();

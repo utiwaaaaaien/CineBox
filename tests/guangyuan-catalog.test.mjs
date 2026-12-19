@@ -33,9 +33,10 @@ test("new generations and supplier corrections preserve exact identities", () =>
   assert.match(byId.get(resolveCatalogId(macro.recordIds[0])).name, /Master Macro 100mm T2/);
   assert.match(byId.get("lens-thypoch-simera-c-16-e").name, /T1.9/);
   const sirui = byId.get("lens-sirui-150-anamorphic-e");
-  assert.match(sirui.name, /150mm 1.6× E口/);
+  assert.match(sirui.name, /150mm 1.6× 变形镜头（E 口）/);
   assert.equal(sirui.verified, false); assert.equal(sirui.published, true);
-  assert.ok(sirui.aliases.some(alias => /系列待确认/.test(alias)));
+  assert.ok(sirui.aliases.includes("SIRUI 150mm 1.6× E口"));
+  assert.ok(sirui.aliases.every(alias => !alias.includes("系列待确认")));
   assert.ok(!byId.get("grip-howmoco").aliases.some((alias) => alias.includes("天蝎")));
 });
 

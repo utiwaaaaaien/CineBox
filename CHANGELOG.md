@@ -4,6 +4,17 @@
 
 User-facing release notes. `app/release.ts` defines the application version; the underlying catalog keeps its own version and identity compatibility rules.
 
+## [V6.7](docs/releases/v6.7.0.md) — 2026-12-19
+
+- 总器材库提供 2,330 项可选器材。按旧称、用途和规格查找，展开同组器材选择具体版本，滤镜可逐片加入。
+- 合并同款器材并保留旧编号映射。旧单中容易混淆的滤镜等级、灯管配置和计量单位会提示核对。
+- 「历史项目」更名为「项目模板」。调整小屏表单、筛选与替换窗口，修复深色下拉选项和日期图标。
+- Word、PDF 和 PNG 采用 Excel 的五列布局。Word 表格可编辑，长清单按页输出，多张 PNG 打包为 ZIP。
+
+The catalog now has 2,330 selectable items. Search by alias, use or specification, expand a group to choose a variant, or add individual filter grades. Older IDs resolve to the retained item. Kits flag ambiguous grades, lamp configurations and units for review.
+
+Historical Projects is now Project Templates. Small screens have revised forms and menus, and native controls follow the selected theme. Word, PDF and PNG use the five-column Excel layout. Word tables are editable and multi-image PNG exports arrive as a ZIP file.
+
 ## V6.6.1 — 2026-11-30
 
 - 目录器材、自定义器材和补齐器材共用紧凑行样式。名称列只显示器材名和改名入口。确认状态独立成列，数量、单位、备注与操作对齐，长型号可换行。

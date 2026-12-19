@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readdir, readFile } from "node:fs/promises";
 import test from "node:test";
 import { canonicalEquipmentStats } from "../app/equipment-catalog.canonical.ts";
 
@@ -23,6 +24,19 @@ async function render() {
   );
 }
 
+test("built form controls follow the selected theme after CSS minification", async () => {
+  const assets = new URL("../dist/client/assets/", import.meta.url);
+  const files = (await readdir(assets)).filter(name => name.endsWith(".css"));
+  const css = (await Promise.all(files.map(name => readFile(new URL(name, assets), "utf8")))).join("\n");
+  const schemes = new Map();
+  for (const [, selectors, scheme] of css.matchAll(/([^{}]+)\{[^{}]*?\bcolor-scheme:\s*([^;}]+)/g)) {
+    for (const selector of selectors.split(",")) schemes.set(selector.trim(), scheme.trim());
+  }
+  for (const control of ["input", "select", "textarea", "select option", "select optgroup"]) {
+    assert.equal(schemes.get(control), "var(--control-scheme)", control);
+  }
+});
+
 test("server-renders the CineBox application shell", async () => {
   const response = await render();
   assert.equal(response.status, 200);
@@ -33,7 +47,8 @@ test("server-renders the CineBox application shell", async () => {
   assert.match(html, /class="release-disclosure"/);
   assert.match(html, /更新内容/);
   assert.match(html, /CineBox/);
-  assert.match(html, /历史项目/);
+  assert.match(html, /<span>项目模板<\/span>/);
+  assert.doesNotMatch(html, /<span>历史项目<\/span>/);
   assert.match(html, /选择器材/);
   assert.match(html, /项目管理/);
   assert.doesNotMatch(html, /分类配置|CATEGORY WALKTHROUGH/);

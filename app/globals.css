@@ -3703,7 +3703,8 @@ button:disabled {
   --page-gutter: clamp(24px, 3.5vw, 48px);
   --font-geist-sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-geist-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  color-scheme: light;
+  --control-scheme: light;
+  color-scheme: var(--control-scheme);
 }
 html[data-theme="dark"] {
   --bg: #161618;
@@ -3726,10 +3727,12 @@ html[data-theme="dark"] {
   --success: #85dba3;
   --success-soft: #23372b;
   --shadow: 0 2px 6px rgba(0,0,0,.08), 0 12px 36px rgba(0,0,0,.12);
-  color-scheme: dark;
+  --control-scheme: dark;
+  color-scheme: var(--control-scheme);
 }
 body { font-size: 1rem; line-height: 1.5; letter-spacing: normal; }
-button, input, select, textarea { color-scheme: inherit; }
+/* The CSS build rewrites color-scheme: inherit to normal, losing the user's theme. */
+button, input, select, textarea, select option, select optgroup { color-scheme: var(--control-scheme); }
 input::placeholder, textarea::placeholder { color: var(--muted); opacity: 1; }
 ::selection { background: var(--accent-soft); color: var(--ink); }
 * { scrollbar-color: var(--line-strong) transparent; }

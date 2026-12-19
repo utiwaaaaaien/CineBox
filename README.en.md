@@ -1,65 +1,63 @@
 <p align="center"><img src="public/brand/cinebox-logo-v2-128.png" width="96" height="96" alt="CineBox" /></p>
 
-# CineBox V6.6.1
+# CineBox V6.7
 
 **A camera equipment and production planning workspace.**
 
-CineBox helps camera teams define shooting requirements, reuse past project configurations, select equipment, and export kit lists. Project dates, shooting specifications, and equipment choices stay together for review during preparation.
+CineBox keeps shooting dates, camera counts, recording specifications, and kit lists together. Camera teams can start from a previous setup, check quantities and accessories, then share a list with production or a rental house.
 
 [Codex site](https://cinebox.utiwaaien.chatgpt.site) · [GitHub Pages](https://utiwaaaaaien.github.io/CineBox/) · [简体中文](README.md) · [Latest release](https://github.com/utiwaaaaaien/CineBox/releases/latest) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [MIT License](LICENSE)
 
-![Version V6.6.1](https://img.shields.io/badge/version-V6.6.1-176b5b) ![License MIT](https://img.shields.io/badge/license-MIT-blue)
+![Version V6.7](https://img.shields.io/badge/version-V6.7-176b5b) ![License MIT](https://img.shields.io/badge/license-MIT-blue)
 
-V6.6.1 makes kit rows more compact and gives names, confirmation status, quantities, units, and notes dedicated positions. Click a kit item name to edit it. Adjust quantities with the up and down buttons, or clear the field and type a new value. Custom equipment suggestions scroll, and a kit with a lens can add one generic wireless follow focus when none is present. See the [V6.6.1 release notes](docs/releases/v6.6.1.md).
+V6.7 offers **2,330 selectable items**. Search by an older name, filter by use and specifications, or add individual filter grades. The Historical Projects tab (历史项目) is now called Project Templates (项目模板). Word, PDF, and PNG exports follow the Excel layout. This release also improves small-screen layouts and dark menus. See the [V6.7 release notes](docs/releases/v6.7.0.md).
 
 ## Get started
 
-1. Create a project and enter its schedule and shooting specifications, or reuse a configuration from the historical projects.
-2. Search the catalog or filter by brand and series. Add custom equipment as needed.
-3. Open the kit list, review quantities, notes, and supporting equipment, then confirm and export. Choose a JSON backup to transfer a complete project.
+The interface is in Chinese. The labels below match the controls in the app.
 
-## Features
+1. Open Project Management (项目管理) and select New Project (新建项目). Enter dates, camera count, resolution, aspect ratio, and frame rates. For a familiar setup, start from Project Templates (项目模板).
+2. Browse by category, brand, or series. Search Chinese names, English model numbers, or aliases. For example, `H6N` finds the ZOOM H6. Narrow lenses by focal length, mount, and format, or filters by size and grade.
+3. Expand a group to check the exact variant and unit before adding it. Select View Kit (查看器材单) to edit names, quantities, and notes, add custom items, check accessories, and confirm the list. Kit edits support undo and redo.
+4. Choose a format at the bottom of the kit and select Export Project (导出项目). Desktop and mobile layouts support light, dark, and system themes.
 
-- **Project planning:** record dates, shooting days, camera count, resolution, aspect ratio, and frame rates, including custom values.
-- **Project reuse:** preview and reuse included real project configurations, or import Excel and text PDFs to create historical project cards after reviewing the parsed list.
-- **Equipment selection:** browse categories, brands, and series; search Chinese names, English models, and aliases; view documented technical specifications on equipment cards.
-- **Kit editing:** edit kit item names, quantities, and notes, add equipment outside the catalog, review and complete supporting items, and undo or redo edits.
-- **Export and backup:** export kit lists as PDF, DOCX, PNG, or XLSX. Export a single project as a JSON backup from its kit list, or back up all projects and custom historical data from project management.
-- **Responsive interface:** desktop and mobile layouts with light and dark themes.
+## Project templates
 
-The application currently has a **Chinese interface**. This English README does not imply that a complete English UI is available.
+Preview a built-in setup and select Use Template (使用模板) to create a project. Saved projects with kit items also appear here. Choose Reuse Project (复用该项目) to copy a setup, then use Edit Project (编辑项目) to enter the new shoot date and contact details.
 
-## What's new in V6
+To save an existing list as a template, choose Upload Template (上传项目模板), select an Excel file or a PDF with extractable text, review the matched items and quantities, then select Save Template (保存项目模板). The browser parses the file locally. Run OCR on scans first. Upload and Replace (上传替换) updates the selected template or saved project after confirmation.
 
-V6 reorganizes historical project cards and their actions. Equipment cards use consistent brand, series, model, and confirmed industry names, followed by up to three representative technical specifications. The current project area, sidebar, mobile navigation clearance, dialog focus, and CineBox branding also received updates.
+## Exports and backups
 
-Entries identified at the series level may display series reference specifications, with their scope in hover descriptions. Unconfirmed values remain blank. See the [V6 implementation record](docs/V6-implementation.md) and [UI review](docs/V6-ui-review.md), both in Chinese.
+All four kit formats use the Excel layout for project details, category headings, the five-column table, and remarks.
 
-## Storage and public data
+| Format | Best use |
+| --- | --- |
+| Excel (XLSX) | Review and adjust the kit in a spreadsheet |
+| Word (DOCX) | Edit the landscape table and add handoff notes |
+| PDF | Print on landscape A4 pages. Each page is an image, so keep the Excel file for template import |
+| PNG | Share an image in a group chat. Multiple pages download as a ZIP of numbered images |
+| Project backup (JSON) | Keep project data for further editing in CineBox |
 
-**User-created projects and imported or edited historical projects are saved in the current browser's `localStorage`.** Cloud database bindings are disabled. There is no automatic account or cross-device synchronization, and using the app does not automatically commit project content to GitHub.
+**Projects and custom templates are stored in the current browser's `localStorage`.** The Codex site, GitHub Pages, and local previews use separate storage. Projects do not sync automatically across devices. Back up your work before switching sites or devices or clearing browser data.
 
-Browser storage is isolated by origin: changing the protocol, domain, or port makes the previous origin's data inaccessible to the new site. Changing browsers or devices, clearing site data, or using a temporary browsing session can also make saved projects unavailable. Export a **JSON project backup** before migrating or clearing data, then import it in the new environment. Excel exports are intended for kit handoff and do not replace a full project backup.
+Export a single project's JSON file from its kit list. To transfer all projects and custom templates, open Backup (备份) in Project Management and select Export Backup (导出项目备份). On the destination site, select Import and Merge (导入并合并) in the same menu. Imported JSON backups can be up to 10 MB.
 
-To move projects between the Codex site and GitHub Pages, export a JSON project backup from the original site and import it on the destination site.
+When you open an older project, CineBox maps merged catalog IDs to their retained records. If an old entry covered multiple variants, check the original list for filter grades, lamp configurations, or units. For example, you can now select grade 1 and grade 1/4 diffusion filters separately.
 
-This public repository includes the equipment catalog and curated **real historical project data**, which visitors can inspect and download. Original Excel/PDF files and local source-material directories are not included. Check issues, pull requests, and sample backups for contact details and unpublished project information before sharing them.
+## Catalog and public data
 
-Import files are parsed in the browser. PDF import requires extractable text; scanned or image-only PDFs need OCR in another tool first. Review matched equipment, quantities, and notes after importing.
+The [catalog audit](data-quality-audit.json) counts 2,392 records, including 2,330 selectable items and 62 archived records retained for older projects. Items can appear in several categories. The overall count uses unique IDs.
 
-## Catalog scope
+The [card audit](data/catalog/card-specs-v6-audit.json) lists 5,131 technical specifications. Of the selectable items, 1,498 have three specifications and 832 have fewer. Across both groups, 204 items use series references. Hover over a specification to see its scope. Check the exact model, configuration, and recording mode before a shoot. Ask your supplier about stock and pricing.
 
-The V6.3 catalog offers **2,306 selectable equipment entries**. The canonical catalog retains **2,321 equipment identity records** for old project recovery and ID compatibility. These counts serve different purposes.
+For 712 selectable items, the model and listed basic specifications have been checked against manufacturer documentation. The catalog also includes specific inventory configurations and generic items with a known purpose. Eligibility for selection and model verification are tracked separately. See the [naming policy](docs/catalog-naming-policy.md) and [catalog review decisions](data/catalog/selection-review.json), in Chinese.
 
-The [equipment card audit](data/catalog/card-specs-v6-audit.json) counts 5,031 specifications across 2,306 selectable entries. Of these, 1,489 list all three specifications and **817 list fewer than three**. These counts include 240 entries with series references that state which models they cover. Unconfirmed values stay blank in the app. The audit lists the reasons for each gap.
-
-The catalog combines manufacturer documentation, documented inventory configurations, and generic items with an identifiable purpose. Publication status and manufacturer verification status are tracked separately. It does not provide live stock, pricing, or rental availability. Series references do not establish the capabilities of an unspecified model or generation. Confirm the exact configuration, recording mode, and supplier availability before a shoot.
-
-For the maintenance approach, see the [V6.3 catalog review](docs/V6.3-catalog-review.md), [catalog naming policy](docs/catalog-naming-policy.md), [V5.1 review](docs/V5.1-catalog-review.md), and [V6 coverage record](docs/V6-implementation.md), in Chinese.
+The public repository includes the catalog and built-in templates based on real projects. Original Excel and PDF files and local source folders are excluded. Using CineBox does not automatically submit your projects to GitHub. Check backups, issues, and pull requests for private contact details and unpublished project information before sharing.
 
 ## Run locally
 
-Use Node.js **22.13 or later**; Node.js 24 is recommended. The package manager is **pnpm 11.9.0**. Make that pnpm version available before installing dependencies. If you use Corepack, enable it according to your Node.js installation; changing the global environment is not a project requirement.
+Use Node.js **22.13 or later** and **pnpm 11.9.0**. Node.js 24 matches the CI environment.
 
 ```bash
 git clone https://github.com/utiwaaaaaien/CineBox.git
@@ -68,7 +66,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the local address printed in the terminal. To build and preview production output:
+Open the local address printed in the terminal. Run the following commands to preview the production build.
 
 ```bash
 pnpm build
@@ -83,7 +81,7 @@ pnpm start
 | `pnpm lint` | Run ESLint |
 | `pnpm run catalog:check` | Check generated canonical data against its maintained inputs |
 | `pnpm run catalog:cards:check` | Check V6 specification output and research status, allowing documented gaps |
-| `pnpm run catalog:cards:complete` | Require three specifications for every selectable entry; currently fails because 817 entries have fewer than three |
+| `pnpm run catalog:cards:complete` | Require three specifications per selectable item. Currently reports 832 gaps |
 | `pnpm run catalog:build` | Regenerate canonical catalog and audit records after editing maintained inputs |
 
 Do not edit generated catalog files directly. Equipment identity changes must preserve old ID mappings and verify project restoration, quantities, notes, and export. See [AGENTS.md](AGENTS.md) for repository-specific rules.
@@ -92,9 +90,9 @@ Do not edit generated catalog files directly. Equipment identity changes must pr
 
 The app uses TypeScript, React 19, Next.js 16 application APIs, [vinext](https://github.com/cloudflare/vinext), Vite 8, and Tailwind CSS 4, with a Cloudflare Workers entry point and build configuration. SheetJS handles Excel import, `write-excel-file` handles Excel export, and PDF.js extracts PDF text.
 
-The public site is built and published automatically by GitHub Actions to [GitHub Pages](https://utiwaaaaaien.github.io/CineBox/). `pnpm run build:pages` produces static files in `dist/client/` and verifies project paths, assets, the PDF worker, and analytics configuration. The default base path is `/CineBox/`; a custom domain can use an empty `NEXT_PUBLIC_BASE_PATH`. See [deployment and analytics](docs/github-pages.md).
+The public site is built and published automatically by GitHub Actions to [GitHub Pages](https://utiwaaaaaien.github.io/CineBox/). `pnpm run build:pages` produces static files in `dist/client/` and verifies project paths, assets, the PDF worker, and analytics configuration. The default base path is `/CineBox/`. A custom domain can use an empty `NEXT_PUBLIC_BASE_PATH`. See [deployment and analytics](docs/github-pages.md).
 
-D1 and R2 bindings are disabled in `.openai/hosting.json`; the database scaffolding in `db/` does not store project data. GitHub Pages serves static files. Each visitor keeps their projects in browser storage.
+D1 and R2 bindings are disabled in `.openai/hosting.json`. The database scaffolding in `db/` does not store project data. GitHub Pages serves static files.
 
 ```text
 app/             UI, project logic, import/export, generated catalog
@@ -110,4 +108,4 @@ worker/          Cloudflare Workers entry point
 
 Use [Issues](https://github.com/utiwaaaaaien/CineBox/issues) to report problems or suggest sourced equipment corrections, or submit a pull request. Read the [contribution guide](CONTRIBUTING.md) first.
 
-Original project code is licensed under the [MIT License](LICENSE). Third-party dependencies, trademarks, images, and referenced material remain subject to their respective licenses and rights; see [third-party notices](THIRD_PARTY_NOTICES.md). Included real project data does not imply endorsement by the associated brands or project owners.
+Original project code is licensed under the [MIT License](LICENSE). Third-party dependencies, trademarks, images, and referenced material remain subject to their respective licenses and rights. See [third-party notices](THIRD_PARTY_NOTICES.md). Included real project data does not imply endorsement by the associated brands or project owners.

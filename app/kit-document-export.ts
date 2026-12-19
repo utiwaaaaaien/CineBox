@@ -1,4 +1,5 @@
-import { formatShootRange, type ExcelExportGroup, type ExcelExportProject } from "./excel-export.ts";
+import { buildEquipmentWorkbook, equipmentPrint, equipmentFont, type ExcelExportGroup, type ExcelExportProject } from "./excel-export.ts";
+import { wordDocumentFiles } from "./kit-word-export.ts";
 
 export type KitDocumentFormat = "pdf" | "docx" | "png";
 
@@ -14,26 +15,6 @@ type DocumentExport = {
   extension: KitDocumentFormat | "zip";
 };
 
-const title = "摄影器材单";
-const columnLabels = ["设备名称", "数量", "单位", "备注"];
-
-function projectDetails(project: ExcelExportProject) {
-  const specs = [
-    project.resolution,
-    project.aspectRatio,
-    project.baseFps === undefined ? "" : `${project.baseFps}fps`,
-    project.highSpeedFps !== undefined && project.highSpeedFps > (project.baseFps ?? 25)
-      ? `升格 ${project.highSpeedFps}fps`
-      : "",
-  ].filter(Boolean).join(" · ");
-  return [
-    `项目　${project.name || "未命名项目"}${project.type ? `　·　${project.type}` : ""}`,
-    `拍摄时间　${formatShootRange(project.shootDate, project.days)}　·　${Math.max(1, project.days)} 天　·　${Math.max(1, project.cameraCount)} 机位`,
-    `摄影指导　${project.dop || "待定"}${project.contact ? `　·　电话 ${project.contact}` : ""}`,
-    ...(specs ? [`拍摄规格　${specs}`] : []),
-  ];
-}
-
 async function zipFiles(files: ReadonlyArray<readonly [string, Uint8Array]>, compress: boolean, type: string) {
   const { CFB } = await import("xlsx");
   const archive = CFB.utils.cfb_new();
@@ -46,92 +27,29 @@ async function zipFiles(files: ReadonlyArray<readonly [string, Uint8Array]>, com
   return new Blob([bytes], { type });
 }
 
-function escapeXml(text: string) {
-  return Array.from(text, (character) => {
-    const code = character.codePointAt(0)!;
-    if ((code < 0x20 && code !== 9) || (code >= 0xd800 && code <= 0xdfff) || code === 0xfffe || code === 0xffff) return "";
-    return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" } as Record<string, string>)[character] ?? character;
-  }).join("");
+// Dimensions are in points, matching the workbook's font sizes and row heights.
+const pageWidth = Math.round(equipmentPrint.width);
+const pdfPageHeight = Math.round(equipmentPrint.height);
+const { marginX, marginY, columns: columnWidths } = equipmentPrint;
+const padding = 3;
+const scale = 3;
+const maxPngHeight = Math.floor(4096 / scale);
+const tableWidth = columnWidths.reduce((sum, width) => sum + width, 0);
+
+type Workbook = ReturnType<typeof buildEquipmentWorkbook>;
+type Cell = NonNullable<Workbook["rows"][number][number]>;
+type VisualCell = { style: Cell; lines: string[]; width: number; lineHeight: number; continued: boolean };
+type VisualRow = { cells: VisualCell[]; height: number; section: boolean };
+type VisualPage = { rows: VisualRow[]; height: number };
+
+function font(style: Cell) {
+  const weight = style.fontWeight === "bold" ? 700 : 400;
+  return `${weight} ${style.fontSize ?? equipmentFont.fontSize}px ${equipmentFont.fontFamily}, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif`;
 }
 
-const xmlHeader = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
-const packageNamespace = "http://schemas.openxmlformats.org/package/2006";
-const relationshipsNamespace = "http://schemas.openxmlformats.org/officeDocument/2006/relationships";
-const wordNamespace = "http://schemas.openxmlformats.org/wordprocessingml/2006/main";
-
-type WordTextStyle = { size?: number; bold?: boolean; keepNext?: boolean; compact?: boolean; centered?: boolean };
-
-function wordParagraph(text: string, style: WordTextStyle = {}) {
-  const { size = 22, bold, keepNext, compact, centered } = style;
-  const content = text.split(/\r\n?|\n/).map((line) => {
-    return line.split("\t").map((part) => `<w:t xml:space="preserve">${escapeXml(part)}</w:t>`).join("<w:tab/>");
-  }).join("<w:br/>");
-  return `<w:p><w:pPr>${keepNext ? "<w:keepNext/>" : ""}<w:spacing w:after="${compact ? 0 : 120}"/>${centered ? '<w:jc w:val="center"/>' : ""}</w:pPr>
-    <w:r><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="SimSun" w:hint="eastAsia"/>${bold ? "<w:b/>" : ""}<w:sz w:val="${size}"/><w:lang w:val="zh-CN" w:eastAsia="zh-CN"/></w:rPr>${content}</w:r></w:p>`;
-}
-
-function wordTable(group: ExcelExportGroup) {
-  const widths = [3980, 800, 1000, 4686];
-  const row = (values: string[], heading = false) => `<w:tr>${heading ? "<w:trPr><w:tblHeader/></w:trPr>" : ""}${values.map((value, index) => (
-    `<w:tc><w:tcPr><w:tcW w:w="${widths[index]}" w:type="dxa"/>${heading ? '<w:shd w:fill="E8EBEF"/>' : ""}</w:tcPr>${wordParagraph(value, { bold: heading || index === 0, compact: true, centered: index === 1 || index === 2 })}</w:tc>`
-  )).join("")}</w:tr>`;
-  const borders = ["top", "left", "bottom", "right", "insideH", "insideV"].map((side) =>
-    `<w:${side} w:val="single" w:sz="4" w:color="CCD2DA"/>`).join("");
-  return `<w:tbl>
-    <w:tblPr><w:tblW w:w="10466" w:type="dxa"/><w:tblBorders>${borders}</w:tblBorders><w:tblLayout w:type="fixed"/>
-    <w:tblCellMar><w:top w:w="65" w:type="dxa"/><w:left w:w="100" w:type="dxa"/><w:bottom w:w="65" w:type="dxa"/><w:right w:w="100" w:type="dxa"/></w:tblCellMar></w:tblPr>
-    <w:tblGrid>${widths.map((width) => `<w:gridCol w:w="${width}"/>`).join("")}</w:tblGrid>
-    ${row(columnLabels, true)}
-    ${group.rows.map((item) => row([item.name, String(item.qty), item.unit, item.note])).join("")}
-  </w:tbl>`;
-}
-
-function makeWordDocument(details: string[], groups: ExcelExportGroup[], notes: string) {
-  const types = `${xmlHeader}<Types xmlns="${packageNamespace}/content-types">
-    <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
-    <Default Extension="xml" ContentType="application/xml"/>
-    <Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>
-  </Types>`;
-  const relationships = `${xmlHeader}<Relationships xmlns="${packageNamespace}/relationships">
-    <Relationship Id="rId1" Type="${relationshipsNamespace}/officeDocument" Target="word/document.xml"/>
-  </Relationships>`;
-  const document = `${xmlHeader}<w:document xmlns:w="${wordNamespace}"><w:body>
-    ${wordParagraph(title, { size: 40, bold: true, keepNext: true })}
-    ${details.map((line) => wordParagraph(line)).join("")}
-    ${groups.map((group) => wordParagraph(group.name, { size: 26, bold: true, keepNext: true }) + wordTable(group)).join("")}
-    ${notes ? wordParagraph("项目备注", { size: 26, bold: true, keepNext: true }) + wordParagraph(notes) : ""}
-    <w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="720" w:right="720" w:bottom="720" w:left="720" w:header="0" w:footer="0" w:gutter="0"/></w:sectPr>
-  </w:body></w:document>`;
-  const encoder = new TextEncoder();
-  return zipFiles([
-    ["[Content_Types].xml", encoder.encode(types)],
-    ["_rels/.rels", encoder.encode(relationships)],
-    ["word/document.xml", encoder.encode(document)],
-  ], true, KIT_DOCUMENT_MIME.docx);
-}
-
-const pageWidth = 840;
-const pdfPageHeight = 1188;
-const maxPngHeight = 2048; // At 2× this stays within the 4096 px canvas limit on iOS.
-const margin = 40;
-const footerHeight = 52;
-const lineHeight = 24;
-const padding = 10;
-const scale = 2;
-const columnWidths = [315, 65, 80, 300];
 const wordSegmenter = typeof Intl.Segmenter === "function"
   ? new Intl.Segmenter("zh-CN", { granularity: "word" })
   : null;
-
-type RowKind = "detail" | "section" | "header" | "item";
-type VisualCell = { lines: string[]; width: number; centered?: boolean };
-type VisualRow = { kind: RowKind; cells: VisualCell[]; lineCount: number };
-type VisualPage = { rows: VisualRow[]; height: number };
-
-function rowFont(kind: RowKind, column: number) {
-  const weight = kind === "section" || kind === "header" || (kind === "item" && column === 0) ? 600 : 400;
-  return `${weight} 16px system-ui, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif`;
-}
 
 function wrapText(context: CanvasRenderingContext2D, text: string, width: number) {
   const lines: string[] = [];
@@ -161,142 +79,133 @@ function wrapText(context: CanvasRenderingContext2D, text: string, width: number
   return lines;
 }
 
-function visualRow(context: CanvasRenderingContext2D, kind: RowKind, values: string[]): VisualRow {
-  const cells = values.map((value, index) => {
-    const width = values.length === 1 ? pageWidth - 2 * margin : columnWidths[index];
-    context.font = rowFont(kind, index);
-    return {
-      lines: wrapText(context, value, width - 2 * padding),
-      width,
-      centered: values.length > 1 && (index === 1 || index === 2),
-    };
+function layoutRows(context: CanvasRenderingContext2D, workbook: Workbook): VisualRow[] {
+  let merged: Cell | undefined;
+  return workbook.rows.map((row, index) => {
+    const cells: VisualCell[] = [];
+    if (row[0]) merged = row[0].rowSpan ? row[0] : undefined;
+    let height = 0;
+    row.forEach((cell, column) => {
+      // The blank first column is merged vertically within each equipment group.
+      const style = cell ?? (column === 0 ? merged : undefined);
+      if (!style) return;
+      const width = columnWidths.slice(column, column + (style.columnSpan ?? 1)).reduce((a, b) => a + b);
+      context.font = font(style);
+      const lines = wrapText(context, String(cell?.value ?? ""), width - 2 * padding);
+      const lineHeight = (style.fontSize ?? equipmentFont.fontSize) * 1.4;
+      height = Math.max(height, cell?.height ?? 0, lines.length * lineHeight + 4);
+      cells.push({ style, lines, width, lineHeight, continued: !cell });
+    });
+    return { cells, height, section: index > 0 && row[0]?.columnSpan === columnWidths.length };
   });
-  return { kind, cells, lineCount: Math.max(...cells.map((cell) => cell.lines.length)) };
 }
 
-function rowHeight(lines: number) {
-  return lines * lineHeight + padding * 2;
-}
-
-function paginate(
-  context: CanvasRenderingContext2D,
-  details: string[],
-  groups: ExcelExportGroup[],
-  notes: string,
-  maxHeight: number,
-) {
-  const titleEnd = margin + 52;
-  const header = visualRow(context, "header", columnLabels);
+function paginate(workbook: Workbook, context: CanvasRenderingContext2D, maxHeight: number) {
+  const layout = layoutRows(context, workbook);
+  const headerCount = workbook.sheetOptions.stickyRowsCount ?? 0;
+  const header = layout.slice(0, headerCount);
+  const capacity = maxHeight - 2 * marginY;
+  // Very long project details print once, leaving room for items on continuation pages.
+  const heightOf = (rows: VisualRow[]) => rows.reduce((sum, row) => sum + row.height, 0);
+  const repeat = heightOf(header) < capacity / 2
+    ? header : [header[0], header[header.length - 1]];
+  const available = capacity - heightOf(repeat);
   const pages: VisualPage[] = [];
   let rows: VisualRow[] = [];
-  let height = titleEnd;
+  let room = capacity;
+  let section: VisualRow | undefined;
 
   function add(row: VisualRow) {
     rows.push(row);
-    height += rowHeight(row.lineCount);
+    room -= row.height;
   }
-
-  function nextPage() {
-    pages.push({ rows, height: height + footerHeight });
+  function finishPage() {
+    pages.push({ rows, height: Math.ceil(maxHeight - room) });
     rows = [];
-    height = titleEnd;
+    room = capacity;
+  }
+  function nextPage(index: number) {
+    finishPage();
+    if (index >= headerCount) repeat.forEach(add);
+    else add(header[0]);
+    if (section) add(section);
   }
 
-  function room() {
-    return maxHeight - footerHeight - height;
-  }
-
-  function addWrapped(row: VisualRow, pageHeader: VisualRow[] = []) {
-    let firstLine = 0;
-    while (firstLine < row.lineCount) {
-      if (room() < rowHeight(1)) {
-        nextPage();
-        pageHeader.forEach(add);
-      }
-      const lineCount = Math.min(row.lineCount - firstLine, Math.floor((room() - 2 * padding) / lineHeight));
-      if (firstLine === 0 && lineCount === row.lineCount) {
-        add(row);
-      } else {
-        add({
-          kind: row.kind,
-          lineCount,
-          cells: row.cells.map((cell) => ({ ...cell, lines: cell.lines.slice(firstLine, firstLine + lineCount) })),
-        });
-      }
-      firstLine += lineCount;
+  layout.forEach((row, index) => {
+    if (row.section || index === layout.length - 1) section = undefined;
+    // Keep the category with its first item and avoid a final page with just a short remark.
+    const lastItem = layout.length - 2;
+    const end = row.section ? index + 1 : index;
+    let needed = row.height + (row.section ? layout[end].height : 0);
+    const freshRoom = available - (section?.height ?? 0);
+    if (end === lastItem && needed + layout[end + 1].height <= freshRoom) needed += layout[end + 1].height;
+    // If a single item exceeds a whole page, start it in the space still
+    // available here rather than leaving most of this page empty.
+    if (needed > freshRoom) needed = (row.section ? row.height : 0) + 20;
+    if (room < needed && rows.length > 1) nextPage(index);
+    if (row.section) section = row;
+    if (row.height <= room) {
+      add(row);
+      return;
     }
-  }
-
-  for (const line of details) addWrapped(visualRow(context, "detail", [line]));
-  for (const group of groups) {
-    const section = visualRow(context, "section", [group.name]);
-    const headingHeight = rowHeight(section.lineCount) + rowHeight(header.lineCount);
-    const maxItemHeight = maxHeight - titleEnd - footerHeight - headingHeight;
-    const items = group.rows.map((item) => visualRow(context, "item", [item.name, String(item.qty), item.unit, item.note]));
-    const firstItemHeight = rowHeight(items[0].lineCount);
-    if (room() < headingHeight + (firstItemHeight <= maxItemHeight ? firstItemHeight : rowHeight(1))) nextPage();
-    add(section);
-    add(header);
-    for (const row of items) {
-      const itemHeight = rowHeight(row.lineCount);
-      if (itemHeight > room() && itemHeight <= maxItemHeight) {
-        nextPage();
-        add(section);
-        add(header);
-      }
-      addWrapped(row, [section, header]);
+    // Split exceptionally long fields at line boundaries without dropping any text.
+    const lineHeight = Math.max(...row.cells.map(cell => cell.lineHeight));
+    const total = Math.max(...row.cells.map(cell => cell.lines.length));
+    for (let start = 0; start < total;) {
+      const count = Math.min(total - start, Math.floor((room - 4) / lineHeight));
+      if (count < 1) throw new Error("Not enough room for an equipment row");
+      add({ ...row, height: count * lineHeight + 4, cells: row.cells.map(cell => ({
+        ...cell, lines: cell.lines.slice(start, start + count),
+      })) });
+      start += count;
+      if (start < total) nextPage(index);
     }
-  }
-  if (notes) {
-    const section = visualRow(context, "section", ["项目备注"]);
-    if (room() < rowHeight(section.lineCount) + rowHeight(1)) nextPage();
-    add(section);
-    addWrapped(visualRow(context, "detail", [notes]), [section]);
-  }
-  nextPage();
+  });
+  finishPage();
   return pages;
 }
 
-function drawPage(canvas: HTMLCanvasElement, page: VisualPage, height: number, number: number, total: number) {
+function drawPage(canvas: HTMLCanvasElement, page: VisualPage, height: number) {
   canvas.width = pageWidth * scale;
   canvas.height = height * scale;
   const context = canvas.getContext("2d", { alpha: false });
   if (!context) throw new Error("Canvas export is unavailable");
   context.scale(scale, scale);
-  context.fillStyle = "#ffffff";
+  context.fillStyle = "#FFFFFF";
   context.fillRect(0, 0, pageWidth, height);
-  context.textBaseline = "top";
-  context.fillStyle = "#141b24";
-  context.font = '700 32px system-ui, "PingFang SC", "Microsoft YaHei", sans-serif';
-  context.fillText(number === 1 ? title : `${title} · 续`, margin, margin);
-
-  let y = margin + 52;
+  context.textBaseline = "middle";
+  context.lineWidth = 2 / scale;
+  let y = marginY;
   for (const row of page.rows) {
-    const height = rowHeight(row.lineCount);
-    let x = margin;
-    for (const [index, cell] of row.cells.entries()) {
-      context.fillStyle = { section: "#e9edf2", header: "#f4f6f8", detail: "#ffffff", item: "#ffffff" }[row.kind];
-      context.fillRect(x, y, cell.width, height);
-      if (row.kind === "header" || row.kind === "item") {
-        context.strokeStyle = "#d0d5dc";
-        context.strokeRect(x + 0.5, y + 0.5, cell.width, height);
-      }
-      context.textAlign = cell.centered ? "center" : "left";
-      context.font = rowFont(row.kind, index);
-      context.fillStyle = "#141b24";
-      const textX = x + (cell.centered ? cell.width / 2 : padding);
-      cell.lines.forEach((line, index) => context.fillText(line, textX, y + padding + lineHeight * index));
-      x += cell.width;
+    let x = marginX;
+    for (const { style, lines, width, lineHeight, continued } of row.cells) {
+      context.fillStyle = style.backgroundColor ?? "#FFFFFF";
+      context.fillRect(x, y, width, row.height);
+      const centered = style.align === "center";
+      context.textAlign = centered ? "center" : "left";
+      context.font = font(style);
+      context.fillStyle = style.textColor ?? "#000000";
+      const textX = x + (centered ? width / 2 : padding);
+      const textY = y + (row.height - (lines.length - 1) * lineHeight) / 2;
+      lines.forEach((line, i) => context.fillText(line, textX, textY + i * lineHeight));
+      context.strokeStyle = style.borderColor ?? "#000000";
+      context.beginPath();
+      context.moveTo(x, y + row.height);
+      context.lineTo(x, y);
+      if (!continued) context.lineTo(x + width, y);
+      context.stroke();
+      x += width;
     }
-    y += height;
+    context.beginPath();
+    context.moveTo(x, y);
+    context.lineTo(x, y + row.height);
+    context.stroke();
+    y += row.height;
   }
-
-  if (total > 1) {
-    context.textAlign = "right";
-    context.fillStyle = "#455266";
-    context.font = "400 13px system-ui, sans-serif";
-    context.fillText(`${number} / ${total}`, pageWidth - margin, height - 30);
-  }
+  context.beginPath();
+  context.moveTo(marginX, y);
+  context.lineTo(marginX + tableWidth, y);
+  context.stroke();
 }
 
 function canvasBlob(canvas: HTMLCanvasElement, type: string) {
@@ -336,8 +245,8 @@ function pdfFromImages(images: Blob[]) {
     const pageId = pageIds[index];
     const imageId = pageId + 1;
     const contentId = pageId + 2;
-    const draw = "q\n595.28 0 0 841.89 0 0 cm\n/PageImage Do\nQ\n";
-    object(pageId, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /XObject << /PageImage ${imageId} 0 R >> >> /Contents ${contentId} 0 R >>`);
+    const draw = `q\n${equipmentPrint.width} 0 0 ${equipmentPrint.height} 0 0 cm\n/PageImage Do\nQ\n`;
+    object(pageId, `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${equipmentPrint.width} ${equipmentPrint.height}] /Resources << /XObject << /PageImage ${imageId} 0 R >> >> /Contents ${contentId} 0 R >>`);
     object(imageId,
       `<< /Type /XObject /Subtype /Image /Width ${pageWidth * scale} /Height ${pdfPageHeight * scale} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${image.size} >>\nstream\n`,
       image,
@@ -358,26 +267,21 @@ export async function buildKitDocument(
   project: ExcelExportProject,
   groups: ExcelExportGroup[],
 ): Promise<DocumentExport> {
-  const details = projectDetails(project);
-  const populatedGroups = groups.map((group) => ({
-    name: group.name,
-    rows: group.rows.filter((row) => row.name.trim()),
-  })).filter((group) => group.rows.length);
-  const notes = project.notes.trim() ? project.notes : "";
-
+  const workbook = buildEquipmentWorkbook(project, groups);
   if (format === "docx") {
-    return { blob: await makeWordDocument(details, populatedGroups, notes), extension: format };
+    const blob = await zipFiles(wordDocumentFiles(workbook), true, KIT_DOCUMENT_MIME.docx);
+    return { blob, extension: format };
   }
 
   const canvas = document.createElement("canvas");
   const context = canvas.getContext("2d", { alpha: false });
   if (!context) throw new Error("Canvas export is unavailable");
   const isPdf = format === "pdf";
-  const pages = paginate(context, details, populatedGroups, notes, isPdf ? pdfPageHeight : maxPngHeight);
+  const pages = paginate(workbook, context, isPdf ? pdfPageHeight : maxPngHeight);
   const images: Blob[] = [];
   try {
-    for (const [index, page] of pages.entries()) {
-      drawPage(canvas, page, isPdf ? pdfPageHeight : page.height, index + 1, pages.length);
+    for (const page of pages) {
+      drawPage(canvas, page, isPdf ? pdfPageHeight : page.height);
       images.push(await canvasBlob(canvas, isPdf ? "image/jpeg" : KIT_DOCUMENT_MIME.png));
     }
   } finally {

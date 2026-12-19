@@ -156,7 +156,7 @@ test("retired supplement rules produce no checks or additions in formerly matchi
 });
 
 test('system completion preserves old catalog recognition and cannot automatically add archived records', () => {
-  const catalog = canonicalEquipment.map(row => ({...row,published: !/CODEX.*reader/i.test(row.name)}));
+  const catalog = canonicalEquipment.map(row => ({...row,published: row.published && row.id !== 'eq-通用-mini-lf-codex-摄影机附件'}));
   const checks = buildCameraSystemChecks(project, [{id:'cam-alexa-mini-lf',qty:1}], catalog);
   const media = checks.find(check => check.id === 'recording-media');
   assert.ok(media);

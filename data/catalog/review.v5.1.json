@@ -846,17 +846,44 @@
     },
     {
       "id": "eq-通用-阿童木小监-监看",
-      "set": {},
-      "englishName": "Small Monitor",
-      "reason": "英文行重复 Monitor（Monitor Monitor）；名称“阿童木小监”属于需要保留的现场昵称。仅修正功能翻译。",
-      "functionalTranslationOnly": true
+      "set": {
+        "brand": "ATOMOS",
+        "brandZh": "",
+        "brandEn": "ATOMOS",
+        "model": "机顶监视器（型号未指定）",
+        "subcategory": "机头监视器",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "englishName": "ATOMOS On-camera Monitor",
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "evidence": {
+        "url": "https://www.atomos.com/get-prepped-for-post-with-atomos/",
+        "language": "en",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      },
+      "addAliases": [
+        "ATOMOS 机顶监视器（阿童木小监）"
+      ]
     },
     {
       "id": "eq-通用-尊正大监视器-监看",
-      "set": {},
-      "englishName": "Large Monitor",
-      "reason": "英文行重复 Monitor；保留“尊正大监视器”库存描述，不补系列型号。仅修正功能翻译。",
-      "functionalTranslationOnly": true
+      "set": {
+        "brand": "Zunzheng",
+        "brandZh": "尊正",
+        "brandEn": "Zunzheng",
+        "model": "大监视器（型号未指定）",
+        "subcategory": "大监",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "englishName": "Zunzheng Large Monitor",
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "evidence": {
+        "url": "https://zunzheng.com/contact-us/",
+        "language": "zh-CN",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
     },
     {
       "id": "eq-vaxis-威固无线小监视-监看",
@@ -881,15 +908,28 @@
     },
     {
       "id": "eq-通用-锐鹰18td小布灯-灯光器材",
-      "set": {},
-      "englishName": "18TD Flexible LED Panel Light",
-      "reason": "英文行重复 Lighting Equipment；保留 18TD 和“小布灯”描述，不将该具体条目与笼统 LED 布灯排除项合并。仅修正功能翻译。",
-      "functionalTranslationOnly": true
+      "set": {
+        "brand": "Falcon Eyes",
+        "brandZh": "锐鹰",
+        "brandEn": "Falcon Eyes",
+        "model": "18TD 小布灯",
+        "subcategory": "灯光设备",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "englishName": "Falcon Eyes 18TD Flexible Panel Light",
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "evidence": {
+        "url": "https://www.falconeyeshk.com/falconeyes-flexlight",
+        "language": "en",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
     },
     {
       "id": "eq-arri-arri-matte-box-smb-1-arri-摄影机附件",
       "set": {
-        "model": "Matte Box SMB-1"
+        "model": "Matte Box SMB-1",
+        "subcategory": "遮光斗"
       },
       "englishName": "ARRI Matte Box SMB-1",
       "reason": "末尾 ARRI 与品牌字段重复；保留 SMB-1 型号，删除重复厂商词。名称清理不代表官方型号全字段已核验。",
@@ -939,8 +979,9 @@
         "brandZh": "通用",
         "brandEn": "",
         "series": "",
-        "model": "索尼 / 罗德机头麦"
+        "model": "机头麦克风（原单标注索尼 / 罗德）"
       },
+      "addAliases": ["通用 索尼 / 罗德机头麦", "索尼 / 罗德机头麦"],
       "reason": "来源同时写“索尼/罗德机头麦”，无法判定库存有两种品牌、其中一个是相机品牌，或这是一个组合；暂以通用库存名称保留两个品牌线索，不拆库存、不确认具体麦克风型号。RØDE官网用语“机上麦克风”。",
       "functionalTranslationOnly": true,
       "englishName": "Sony / RØDE On-camera Microphone",
@@ -1647,7 +1688,9 @@
         "brandZh": "",
         "brandEn": "Ready Rig",
         "series": "",
-        "model": "Camera Support Vest"
+        "model": "Camera Support Vest",
+        "subcategory": "辅助减重器",
+        "category": "移动器材"
       },
       "englishName": "Ready Rig Camera Support Vest",
       "evidence": {
@@ -2166,6 +2209,1402 @@
         "checkedAt": "2026-11-04"
       },
       "reason": "用户要求补充国内常用N6/V12；保留记录身份与版本，官方证据不足时可选但不标已核验。"
+    },
+    {
+      "id": "apm-4565-filter-classic-soft-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B606",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-filter-classic-soft-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B608",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-4565-filter-black-pro-mist-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B610",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-filter-black-pro-mist-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B612",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-4565-filter-pro-mist-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B614",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-filter-pro-mist-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B616",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-4565-hollywood-black-magic-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B619",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-hollywood-black-magic-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B621",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-4565-black-diffusion-fx-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B626",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-black-diffusion-fx-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B628",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-4565-digital-diffusion-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B647",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-digital-diffusion-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B649",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-4565-fog-quarter",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B665",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-4-5-65-fog-1-滤镜",
+      "set": {
+        "subcategory": "柔化滤镜"
+      },
+      "reason": "按独立库存行区分滤镜等级，厂商证据仅适用于已确认系列。",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#摄影器材!B667",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-kino-flo-kino-flo-4-4-bank-4-灯光器材",
+      "set": {
+        "model": "荧光灯 4尺4排（配高低色温管）",
+        "subcategory": "荧光灯"
+      },
+      "reason": "按原始库存规格区分灯管长度和排数。",
+      "englishName": "Kino Flo 4 ft 4 Bank",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B140",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "apm-kino-flo-4ft-2bank",
+      "set": {
+        "model": "荧光灯 4尺2排（配高低色温管）",
+        "subcategory": "荧光灯"
+      },
+      "reason": "按原始库存规格区分灯管长度和排数。",
+      "englishName": "Kino Flo 4 ft 2 Bank",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B141",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-kino-flo-kino-flo-4-single-4-灯光器材",
+      "set": {
+        "model": "荧光灯 4尺1排（配高低色温管）",
+        "subcategory": "荧光灯"
+      },
+      "reason": "按原始库存规格区分灯管长度和排数。",
+      "englishName": "Kino Flo 4 ft Single",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B142",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-kino-flo-kino-flo-2-4-bank-2-灯光器材",
+      "set": {
+        "model": "荧光灯 2尺4排（配高低色温管）",
+        "subcategory": "荧光灯"
+      },
+      "reason": "按原始库存规格区分灯管长度和排数。",
+      "englishName": "Kino Flo 2 ft 4 Bank",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B143",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-kino-flo-kino-flo-2-2-bank-2-灯光器材",
+      "set": {
+        "model": "荧光灯 2尺2排（配高低色温管）",
+        "subcategory": "荧光灯"
+      },
+      "reason": "按原始库存规格区分灯管长度和排数。",
+      "englishName": "Kino Flo 2 ft 2 Bank",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B144",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-kino-flo-kino-flo-2-single-2-灯光器材",
+      "set": {
+        "model": "荧光灯 2尺1排（配高低色温管）",
+        "subcategory": "荧光灯"
+      },
+      "reason": "按原始库存规格区分灯管长度和排数。",
+      "englishName": "Kino Flo 2 ft Single",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B145",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-astera-astera-titan-2ft-tube-灯光器材",
+      "set": {
+        "model": "灯管 2 ft（8 支装）",
+        "subcategory": "像素灯管"
+      },
+      "reason": "修复原名截断，保留原始别名。供应商对不同长度均使用 TITAN，具体系列未逐一确认。",
+      "englishName": "Astera 2 ft Tube Kit (8 tubes)",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B70",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-astera-astera-titan-4ft-tube-灯光器材",
+      "set": {
+        "model": "灯管 4 ft（8 支装）",
+        "subcategory": "像素灯管"
+      },
+      "reason": "修复原名截断，保留原始别名。供应商对不同长度均使用 TITAN，具体系列未逐一确认。",
+      "englishName": "Astera 4 ft Tube Kit (8 tubes)",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B69",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-astera-astera-titan-8ft-tube-灯光器材",
+      "set": {
+        "model": "灯管 8 ft（4 支装）",
+        "subcategory": "像素灯管"
+      },
+      "reason": "修复原名截断，保留原始别名。供应商对不同长度均使用 TITAN，具体系列未逐一确认。",
+      "englishName": "Astera 8 ft Tube Kit (4 tubes)",
+      "evidence": {
+        "scope": "inventory",
+        "url": "APM 器材清单-2023.xls#灯光器材!B68",
+        "language": "zh-CN",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-16a-to-16ax2-pigtail-16a-灯光器材",
+      "set": {
+        "model": "分接线 16A（蓝）转 16A（蓝）×2"
+      },
+      "reason": "修复截断的分接线名称，保留接头标记及分支数量。",
+      "englishName": "16A to 2 × 16A Pigtail (Blue)",
+      "addAliases": [
+        "1分2",
+        "一分二"
+      ]
+    },
+    {
+      "id": "eq-通用-32a-to-16ax2-pigtail-32a-灯光器材",
+      "set": {
+        "model": "分接线 32A（蓝）转 16A（蓝）×2"
+      },
+      "reason": "修复截断的分接线名称，保留接头标记及分支数量。",
+      "englishName": "32A to 2 × 16A Pigtail (Blue)",
+      "addAliases": [
+        "1分2",
+        "一分二"
+      ]
+    },
+    {
+      "id": "eq-通用-32a-to-32ax2-pigtail-32a-灯光器材",
+      "set": {
+        "model": "分接线 32A（蓝）转 32A（蓝）×2"
+      },
+      "reason": "修复截断的分接线名称，保留接头标记及分支数量。",
+      "englishName": "32A to 2 × 32A Pigtail (Blue)",
+      "addAliases": [
+        "1分2",
+        "一分二"
+      ]
+    },
+    {
+      "id": "eq-通用-63a-to-32ax2-pigtail-63a-灯光器材",
+      "set": {
+        "model": "分接线 63A（蓝）转 32A（蓝）×2"
+      },
+      "reason": "修复截断的分接线名称，保留接头标记及分支数量。",
+      "englishName": "63A to 2 × 32A Pigtail (Blue)",
+      "addAliases": [
+        "1分2",
+        "一分二"
+      ]
+    },
+    {
+      "id": "eq-rosco-rosco-dmg-maxi-switch-dmg-灯光器材",
+      "set": {
+        "series": "DMG",
+        "model": "Maxi Switch 柔光灯"
+      },
+      "reason": "去掉截断的重复品牌词，保留库存原系列和版本。",
+      "englishName": "Rosco DMG Maxi Switch Soft Light"
+    },
+    {
+      "id": "eq-rosco-rosco-dmg-mini-switch-mix-dmg-灯光器材",
+      "set": {
+        "series": "DMG",
+        "model": "Mini Switch MIX 柔光灯"
+      },
+      "reason": "去掉截断的重复品牌词，保留库存原系列和版本。",
+      "englishName": "Rosco DMG Mini Switch MIX Soft Light"
+    },
+    {
+      "id": "eq-rosco-rosco-dmg-sl1-mix-dmg-灯光器材",
+      "set": {
+        "series": "DMG",
+        "model": "SL1 MIX 柔光灯"
+      },
+      "reason": "去掉截断的重复品牌词，保留库存原系列和版本。",
+      "englishName": "Rosco DMG SL1 MIX Soft Light"
+    },
+    {
+      "id": "eq-通用-铁头无线跟焦-摄影机附件",
+      "set": {
+        "brand": "TILTA",
+        "brandZh": "铁头",
+        "brandEn": "TILTA",
+        "model": "无线跟焦器（型号未指定）",
+        "subcategory": "无线跟焦",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "TILTA Wireless Follow Focus",
+      "evidence": {
+        "url": "https://cdn.tilta.com/wp-content/uploads/2023/01/28191111/TA-LSP8.pdf",
+        "language": "zh-CN",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-led-lite-灯光器材",
+      "set": {
+        "brand": "利帅",
+        "brandZh": "利帅",
+        "brandEn": "",
+        "model": "LED LITE S30-C 荧光板",
+        "subcategory": "灯光设备",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "LED LITE S30-C Panel",
+      "evidence": {
+        "url": "https://www.lishuai.com.cn/",
+        "language": "zh-CN",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-森海塞尔-416话筒-挑杆-录音器材",
+      "set": {
+        "brand": "Sennheiser",
+        "brandZh": "森海塞尔",
+        "brandEn": "Sennheiser",
+        "model": "416 话筒／挑杆",
+        "subcategory": "录音设备",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Sennheiser 416 Microphone / Boom Pole",
+      "evidence": {
+        "url": "https://www.sennheiser.com.cn/zh-cn",
+        "language": "zh-CN",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-莫孚康无线跟焦-摄影机附件",
+      "set": {
+        "brand": "MOVCAM",
+        "brandZh": "",
+        "brandEn": "MOVCAM",
+        "model": "无线跟焦器（型号未指定）",
+        "subcategory": "无线跟焦",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "MOVCAM Wireless Follow Focus"
+    },
+    {
+      "id": "eq-通用-ready-rig-移动器材",
+      "set": {
+        "brand": "Ready Rig",
+        "brandZh": "",
+        "brandEn": "Ready Rig",
+        "model": "承重背心（型号未指定）",
+        "subcategory": "辅助减重器",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Ready Rig Support Vest",
+      "evidence": {
+        "url": "https://www.ready-rig.com/pages/welcome",
+        "language": "en",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-阅流nbox-pro2-其他",
+      "set": {
+        "brand": "阅流",
+        "brandZh": "阅流",
+        "brandEn": "",
+        "model": "NBOX PRO2 云监看",
+        "subcategory": "云监看设备",
+        "category": "监看",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "NBOX PRO2 Cloud Monitoring"
+    },
+    {
+      "id": "eq-通用-of-bassco-block-移动器材",
+      "set": {
+        "brand": "Bassco",
+        "brandZh": "",
+        "brandEn": "Bassco",
+        "model": "垫板组",
+        "subcategory": "移动类附件",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Bassco Block Set"
+    },
+    {
+      "id": "eq-通用-小米对讲机-其他",
+      "set": {
+        "brand": "小米",
+        "brandZh": "小米",
+        "brandEn": "",
+        "model": "对讲机",
+        "subcategory": "现场通话",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Xiaomi Walkie-talkie",
+      "evidence": {
+        "url": "https://www.mi.com/mj-interphone/specs",
+        "language": "zh-CN",
+        "scope": "brand",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-通用-青牛滑轨-移动器材",
+      "set": {
+        "brand": "青牛",
+        "brandZh": "青牛",
+        "brandEn": "",
+        "model": "滑轨",
+        "subcategory": "滑轨",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Slider"
+    },
+    {
+      "id": "eq-通用-青牛地轨-移动器材",
+      "set": {
+        "brand": "青牛",
+        "brandZh": "青牛",
+        "brandEn": "",
+        "model": "地轨",
+        "subcategory": "轨道",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Track"
+    },
+    {
+      "id": "eq-通用-青峰7700小摇臂-移动器材",
+      "set": {
+        "brand": "青峰",
+        "brandZh": "青峰",
+        "brandEn": "",
+        "model": "7700 小摇臂",
+        "subcategory": "摇臂",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "7700 Small Jib"
+    },
+    {
+      "id": "eq-通用-鲨鱼滑轨-移动器材",
+      "set": {
+        "brand": "鲨鱼",
+        "brandZh": "鲨鱼",
+        "brandEn": "",
+        "model": "滑轨",
+        "subcategory": "滑轨",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "Slider"
+    },
+    {
+      "id": "eq-通用-鲨鱼三轴电动轨-移动器材",
+      "set": {
+        "brand": "鲨鱼",
+        "brandZh": "鲨鱼",
+        "brandEn": "",
+        "model": "三轴电动轨",
+        "subcategory": "电动滑轨",
+        "releaseReason": "保留库存品牌与用途，具体版本及实物配置以租赁方确认为准"
+      },
+      "reason": "按明确品牌线索归入同品牌筛选，不根据品牌推断型号或配置。",
+      "englishName": "3-Axis Motorized Slider"
+    },
+    {
+      "id": "eq-leica-徕卡m0-8电影镜头-21mm-24mm-28mm-35mm-50mm-0-95-75mm-90mm-镜头",
+      "set": {
+        "model": "M0.8 电影镜头组 21/24/28/35/50(0.95)/75/90mm",
+        "subcategory": "定焦镜头组"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "Leica M0.8 Lens Set 21/24/28/35/50(0.95)/75/90mm"
+    },
+    {
+      "id": "eq-nikon-movcam-steadicam-摄影机附件",
+      "set": {
+        "model": "Steadicam 稳定器（版本未指定）",
+        "subcategory": "稳定器",
+        "category": "移动器材"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "MOVCAM Steadicam Stabilizer"
+    },
+    {
+      "id": "eq-nikon-movcam-steadicam-d204-摄影机附件",
+      "set": {
+        "model": "Steadicam D204 稳定器",
+        "subcategory": "稳定器",
+        "category": "移动器材"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "MOVCAM Steadicam D204"
+    },
+    {
+      "id": "eq-通用-2-4m-slder-移动器材",
+      "set": {
+        "model": "滑轨 2.4 m",
+        "subcategory": "滑轨"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "2.4 m Slider"
+    },
+    {
+      "id": "eq-通用-138mm-polarizar-138mm-滤镜",
+      "set": {
+        "model": "偏振镜 138 mm",
+        "subcategory": "偏振镜"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "138 mm Polarizer"
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-polarizar-滤镜",
+      "set": {
+        "model": "偏振镜 6.6×6.6",
+        "subcategory": "偏振镜"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "6.6×6.6 Polarizer"
+    },
+    {
+      "id": "eq-通用-easyrig-5-不要凤头-移动器材",
+      "set": {
+        "model": "5（不含凤头）",
+        "subcategory": "辅助减重器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "Easyrig 5 (without Serene)",
+      "addAliases": [
+        "鱼钩"
+      ]
+    },
+    {
+      "id": "eq-cooke-cooke-s4i-镜头",
+      "set": {
+        "model": "基本组",
+        "subcategory": "基本组"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "Cooke S4/i Basic Set"
+    },
+    {
+      "id": "accessory-wcu4",
+      "set": {
+        "model": "WCU-4 无线跟焦器",
+        "subcategory": "无线跟焦"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "ARRI WCU-4 Wireless Follow Focus"
+    },
+    {
+      "id": "eq-arri-arri-wireless-compact-unit-3-axis-wcu-4-摄影机附件",
+      "set": {
+        "model": "WCU-4 无线跟焦器",
+        "subcategory": "无线跟焦"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "ARRI WCU-4 Wireless Follow Focus"
+    },
+    {
+      "id": "eq-arri-arri-wireless-follow-focus-hi-5-摄影机附件",
+      "set": {
+        "model": "Hi-5 无线跟焦器",
+        "subcategory": "无线跟焦"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "ARRI Hi-5 Wireless Follow Focus"
+    },
+    {
+      "id": "eq-arri-arri-studio-follow-focus-ff-4-摄影机附件",
+      "set": {
+        "model": "FF-4 跟焦器",
+        "subcategory": "跟焦器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "ARRI FF-4 Follow Focus"
+    },
+    {
+      "id": "eq-arri-arri-studio-follow-focus-ff-5-摄影机附件",
+      "set": {
+        "model": "FF-5 跟焦器",
+        "subcategory": "跟焦器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "ARRI FF-5 Follow Focus"
+    },
+    {
+      "id": "video-smallhd-unspecified",
+      "set": {
+        "model": "机头监视器（型号未指定）",
+        "subcategory": "机头监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "SmallHD On-camera Monitor"
+    },
+    {
+      "id": "eq-sony-索尼大监视器-监看",
+      "set": {
+        "model": "大监视器（型号未指定）",
+        "subcategory": "大监"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "Sony Large Monitor"
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-监看",
+      "set": {
+        "model": "大监视器（型号未指定）",
+        "subcategory": "大监"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TVLogic Large Monitor"
+    },
+    {
+      "id": "eq-通用-camera-wedge-plate-45-degrees-45-移动器材",
+      "set": {
+        "model": "摄影翘板 45°"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "45 Degree Camera Wedge Plate"
+    },
+    {
+      "id": "eq-sony-sony-17-monitor-stand-监看",
+      "set": {
+        "model": "17″ 监视器支架",
+        "subcategory": "支架与附件"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "Sony 17″ Monitor Stand"
+    },
+    {
+      "id": "eq-通用-video-emhancer-aja-3g-hd-监看",
+      "set": {
+        "model": "AJA 3G HD 视频增强器",
+        "subcategory": "监看附件"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "AJA 3G HD Video Enhancer"
+    },
+    {
+      "id": "eq-transvideo-transvideo-starlite-hd-5-5-监看",
+      "set": {
+        "model": "StarliteHD 5″",
+        "subcategory": "机头监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "Transvideo StarliteHD 5″"
+    },
+    {
+      "id": "eq-通用-tilta-nucleus-m-摄影机附件",
+      "set": {
+        "model": "NUCLEUS-M 无线跟焦器",
+        "subcategory": "无线跟焦"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TILTA NUCLEUS-M Wireless Follow Focus"
+    },
+    {
+      "id": "eq-通用-ko-optics-artiste-16-28mm-zoom-t2-9-镜头",
+      "set": {
+        "model": "ARTISTE 16-28mm T2.9 变焦镜头",
+        "subcategory": "变焦镜头"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "KO Optics ARTISTE 16-28mm T2.9 Zoom"
+    },
+    {
+      "id": "eq-通用-录音机-h6n-录音器材",
+      "set": {
+        "model": "H6N 录音机",
+        "subcategory": "录音机"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "H6N Audio Recorder"
+    },
+    {
+      "id": "eq-sounddevices-sounddevices-摄影机附件",
+      "set": {
+        "brandEn": "Sound Devices",
+        "category": "录音器材",
+        "subcategory": "录音机",
+        "model": "录音机（型号未指定）"
+      },
+      "reason": "厂商拼写按官网，录音机按用途归录音器材。",
+      "englishName": "Sound Devices Audio Recorder",
+      "evidence": {
+        "url": "https://www.sounddevices.com/field-recording/",
+        "scope": "brand",
+        "language": "en",
+        "checkedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "eq-smallhd-small-hd-17-monitor-17-监看",
+      "set": {
+        "model": "17″ 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "SmallHD 17″ Monitor"
+    },
+    {
+      "id": "eq-smallhd-small-hd-503-monitor-5-监看",
+      "set": {
+        "model": "503 5″ 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "SmallHD 503 5″ Monitor"
+    },
+    {
+      "id": "eq-smallhd-small-hd-703-monitor-7-监看",
+      "set": {
+        "model": "703 7″ 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "SmallHD 703 7″ Monitor"
+    },
+    {
+      "id": "eq-smallhd-small-hd-703-bright-daylight-touch-monitor-监看",
+      "set": {
+        "model": "703 Bright Daylight Touch 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "SmallHD 703 Bright Daylight Touch Monitor"
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-17-monitor-17-监看",
+      "set": {
+        "model": "17″ 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TVLogic 17″ Monitor"
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-18-2-monitor-18-监看",
+      "set": {
+        "model": "18.2″ 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TVLogic 18.2″ Monitor"
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-24-6-monitor-25-监看",
+      "set": {
+        "model": "24.6″ 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TVLogic 24.6″ Monitor"
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-5-8-hd-monitor-058a-5-监看",
+      "set": {
+        "model": "058A 5.8″ HD 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TVLogic 058A 5.8″ HD Monitor"
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-7-5-hd-monitor-f-7h-7-监看",
+      "set": {
+        "model": "F-7H 7.5″ HD 监视器",
+        "subcategory": "监视器"
+      },
+      "reason": "依据原始名称及用途整理选材名称与分类，保留旧称和原 ID。",
+      "englishName": "TVLogic F-7H 7.5″ HD Monitor"
+    },
+    {
+      "id": "v51-sony-ilme-fx2",
+      "set": {
+        "subcategory": "紧凑型电影摄影机"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "v51-phantom-tmx-7510",
+      "set": {
+        "subcategory": "超高速工业/科研摄影机"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-monitor-stand-监看",
+      "set": {
+        "subcategory": "支架与附件"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-flat-screen-monitor-mount-监看",
+      "set": {
+        "subcategory": "支架与附件"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-vaxis-威固无线图传-监看",
+      "set": {
+        "subcategory": "无线图传"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-french-flag-w-arm-摄影机附件",
+      "set": {
+        "subcategory": "遮光旗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-atomos-atomos-shogun-inferno-4k-摄影机附件",
+      "set": {
+        "subcategory": "机头监视记录仪",
+        "category": "监看"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "other-nbox-unspecified",
+      "set": {
+        "subcategory": "云监看设备",
+        "category": "监看"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-arri-arri-clamp-on-matte-box-lmb-4a-6-6-x6-6-摄影机附件",
+      "set": {
+        "subcategory": "遮光斗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-arri-arri-matte-box-mb-14-6-6-x6-6-摄影机附件",
+      "set": {
+        "subcategory": "遮光斗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-arri-arri-steadicam-trinity-摄影机附件",
+      "set": {
+        "subcategory": "稳定器",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-arri-arri-studio-matte-box-smb-1-6-6-x6-6-摄影机附件",
+      "set": {
+        "subcategory": "遮光斗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-arri-arri-studio-matte-box-smb-2-4-x5-65-摄影机附件",
+      "set": {
+        "subcategory": "遮光斗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-dji-dji-osmo-摄影机附件",
+      "set": {
+        "subcategory": "稳定器",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-dji-dji-ronin-s-摄影机附件",
+      "set": {
+        "subcategory": "稳定器",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-lexar-lexar-cf-card-256gb-摄影机附件",
+      "set": {
+        "subcategory": "存储",
+        "unit": "张"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。原单位列为数字 4，按存储介质统一计量，不改项目数量。"
+    },
+    {
+      "id": "eq-lexar-lexar-cf-usb-3-0-摄影机附件",
+      "set": {
+        "subcategory": "读卡器"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-lexar-lexar-codex-lf-摄影机附件",
+      "set": {
+        "subcategory": "存储"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-360head-360-摄影机附件",
+      "set": {
+        "subcategory": "云台与脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-4-5-65-matte-box-lmb-25-摄影机附件",
+      "set": {
+        "subcategory": "遮光斗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-6-6-6-6-matte-box-smb-1-摄影机附件",
+      "set": {
+        "subcategory": "遮光斗"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-spreader-摄影机附件",
+      "set": {
+        "subcategory": "脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-mini-lf-codex-摄影机附件",
+      "set": {
+        "subcategory": "读卡器"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cartoni-cartoni-air-cushion-head-摄影机附件",
+      "set": {
+        "subcategory": "云台与脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cartoni-cartoni-c40-dutch-head-摄影机附件",
+      "set": {
+        "subcategory": "云台与脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cartoni-cartoni-c40s-dutch-head-摄影机附件",
+      "set": {
+        "subcategory": "云台与脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cartoni-cartoni-maxima-40kg-摄影机附件",
+      "set": {
+        "subcategory": "云台与脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cmotion-cmotion-cpro-wireless-focus-4-axis-摄影机附件",
+      "set": {
+        "subcategory": "无线跟焦"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-cmotion-cpro-wireless-follow-focus-摄影机附件",
+      "set": {
+        "subcategory": "无线跟焦"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cmotion-cmotion-wireless-focus-1-axis-摄影机附件",
+      "set": {
+        "subcategory": "无线跟焦"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-cmotion-cmotion-wireless-focus-2-axis-摄影机附件",
+      "set": {
+        "subcategory": "无线跟焦"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-codex-codex-960gb-mini-lf-摄影机附件",
+      "set": {
+        "subcategory": "存储",
+        "unit": "块"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。原单位列为数字 3，按存储介质统一计量，不改项目数量。"
+    },
+    {
+      "id": "eq-codex-codex-摄影机附件",
+      "set": {
+        "subcategory": "读卡器"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-codex-codex-cdx-1-2tb-lf-摄影机附件",
+      "set": {
+        "subcategory": "存储",
+        "unit": "块"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。原单位列为数字 3，按存储介质统一计量，不改项目数量。"
+    },
+    {
+      "id": "eq-codex-codex-data-pack-for-highspeed-1tb-摄影机附件",
+      "set": {
+        "subcategory": "存储",
+        "unit": "块"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。原单位列为数字 3，按存储介质统一计量，不改项目数量。"
+    },
+    {
+      "id": "eq-codex-codex-reader-摄影机附件",
+      "set": {
+        "subcategory": "读卡器"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-easyrig-easyrig-3-850n-摄影机附件",
+      "set": {
+        "subcategory": "辅助减重器",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-easyrig-easyrig-5-900n-摄影机附件",
+      "set": {
+        "subcategory": "辅助减重器",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-movcam-movcam-wireless-focus-1-axis-摄影机附件",
+      "set": {
+        "subcategory": "无线跟焦"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-movcam-movcam-wireless-focus-3-axis-摄影机附件",
+      "set": {
+        "subcategory": "无线跟焦"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-oconnor-o-connor-120ex-摄影机附件",
+      "set": {
+        "subcategory": "云台与脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-red-red-dragon-card-reader-摄影机附件",
+      "set": {
+        "subcategory": "读卡器"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-red-red-dragon-ssd-card-480g-摄影机附件",
+      "set": {
+        "subcategory": "存储",
+        "unit": "张"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。原单位列为数字 4，按存储介质统一计量，不改项目数量。"
+    },
+    {
+      "id": "eq-red-red-ssd-card-960gb-摄影机附件",
+      "set": {
+        "subcategory": "存储",
+        "unit": "张"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。原单位列为数字 3，按存储介质统一计量，不改项目数量。"
+    },
+    {
+      "id": "eq-red-red-usb-3-0-摄影机附件",
+      "set": {
+        "subcategory": "读卡器"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-ronford-baker-h-d-short-bowl-base-ronford-摄影机附件",
+      "set": {
+        "subcategory": "脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-ronford-baker-ronford-h-d-short-tripod-摄影机附件",
+      "set": {
+        "subcategory": "脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-ronford-baker-h-d-tall-bowl-base-ronford-摄影机附件",
+      "set": {
+        "subcategory": "脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-ronford-baker-ronford-h-d-tall-tripod-摄影机附件",
+      "set": {
+        "subcategory": "脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-ronford-baker-ronford-roller-spreader-摄影机附件",
+      "set": {
+        "subcategory": "脚架",
+        "category": "移动器材"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-schneider-施耐德分裂镜-摄影机附件",
+      "set": {
+        "subcategory": "分裂镜",
+        "category": "滤镜"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-schneider-施耐德黑魔法柔-摄影机附件",
+      "set": {
+        "subcategory": "柔化滤镜",
+        "category": "滤镜"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-tiffen-tiffen-nd-gd-pol-摄影机附件",
+      "set": {
+        "subcategory": "滤镜",
+        "category": "滤镜"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-4-5-6-lightweight-rain-deflector-监看",
+      "set": {
+        "subcategory": "雨刷装置",
+        "category": "摄影机附件"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-6-6-6-6-rain-deflector-监看",
+      "set": {
+        "subcategory": "雨刷装置",
+        "category": "摄影机附件"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-interphone-监看",
+      "set": {
+        "subcategory": "现场通话",
+        "category": "其他"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-eartec-real-time-walkie-talkie-监看",
+      "set": {
+        "subcategory": "现场通话",
+        "category": "其他"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-hme-real-time-walkie-talkie-监看",
+      "set": {
+        "subcategory": "现场通话",
+        "category": "其他"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-罗兰r44录音机-录音器材",
+      "set": {
+        "subcategory": "录音机"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-f8录音机-录音器材",
+      "set": {
+        "subcategory": "录音机"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-通用-h6录音机-录音器材",
+      "set": {
+        "subcategory": "录音机"
+      },
+      "reason": "按器材用途整理分类，保留原有器材身份。"
+    },
+    {
+      "id": "eq-nikon-尼康8mm鱼眼-镜头",
+      "set": {
+        "model": "8mm 鱼眼"
+      },
+      "reason": "去掉型号中重复出现的品牌，保留原始规格和旧称。"
+    },
+    {
+      "id": "eq-canon-暗夜之神-佳能fd50-0-95-镜头",
+      "set": {
+        "model": "FD50/0.95（暗夜之神）"
+      },
+      "reason": "去掉型号中重复出现的品牌，保留原始规格和旧称。"
+    },
+    {
+      "id": "v5-restored-15",
+      "set": {
+        "model": "柔化滤镜（黑柔 / 白柔，等级未指定）"
+      },
+      "reason": "保留两个库存用词，不推定系列、密度或组合内容。"
+    },
+    {
+      "id": "eq-magliner-magliner-trolley-摄影机附件",
+      "set": {
+        "model": "Trolley 器材车"
+      },
+      "reason": "依据摄影车别名增加中文用途，保留两个部门的独立库存记录。"
+    },
+    {
+      "id": "eq-通用-magliner-trolley-监看",
+      "set": {
+        "model": "Trolley 器材车"
+      },
+      "reason": "依据摄影车别名增加中文用途，保留两个部门的独立库存记录。"
     }
   ],
   "preservedNicknames": [
@@ -3971,8 +5410,8 @@
     "date": "2026-10-07",
     "scope": "Research support only; no repository or catalog files changed.",
     "sourceFilesReviewed": [
-      "/Users/utiwaaien/Desktop/剧组筹备/CineBox/data/catalog/equipment.v5.json",
-      "/Users/utiwaaien/Desktop/剧组筹备/CineBox/data/catalog/v4-inventory.json"
+      "data/catalog/equipment.v5.json",
+      "data/catalog/v4-inventory.json"
     ],
     "splitCases": [
       {

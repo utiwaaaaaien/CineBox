@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { canonicalEquipment, publishedEquipment } from '../app/equipment-catalog.canonical.ts';
 import { equipmentCardData } from '../app/equipment-card-data.generated.ts';
 import { filterCatalog } from '../app/direct-selection.ts';
+import { resolveCatalogId } from '../app/catalog-identity.ts';
 const review=JSON.parse(fs.readFileSync(new URL('../data/catalog/motion-v6.1-review.json',import.meta.url)));
 
 test('new grip models are selectable with dated model evidence and unconfirmed rental inventory',()=>{
@@ -20,7 +21,9 @@ test('Scorpio 23 and 23L, and GFM GF-8 and Xten keep distinct historical identit
  assert.ok(rows.has('eq-scorpio-super-scorpio-crane-23-移动器材'));
  assert.ok(rows.has('v61-scorpio-23l'));
  assert.notEqual(rows.get('v61-scorpio-23l').name,rows.get('eq-scorpio-super-scorpio-crane-23-移动器材').name);
- assert.ok(rows.has('eq-gfm-grip-factory-gf-8-xten-crane-移动器材'));
+ const xten = rows.get(resolveCatalogId('eq-gfm-grip-factory-gf-8-xten-crane-移动器材'));
+ assert.match(xten.name, /GF-8 Xten/);
+ assert.notEqual(xten.id,'v61-gfm-gf-8');
  assert.equal(rows.get('v61-gfm-gf-8').subcategory,'模块化摇臂');
  assert.equal(rows.get('v61-gfm-gf-9').subcategory,'模块化摇臂');
  const result=filterCatalog(publishedEquipment,{category:'移动器材',brand:'全部',query:'天蝎38尺',namingFilter:'全部'});

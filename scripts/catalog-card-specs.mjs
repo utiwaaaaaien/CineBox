@@ -2,6 +2,8 @@ import fs from "node:fs";
 import { pathToFileURL } from "node:url";
 
 import { specialtyCardEvidence } from "./catalog-v63.mjs";
+import { review } from "./catalog-selection-review.mjs";
+import { catalogLabel } from "../app/catalog-label.ts";
 
 const root = new URL("../", import.meta.url);
 const evidenceFiles = ["camera", "lenses", "lighting", "grip", "audio"].map(group => `data/catalog/card-specs-v6-${group}.json`);
@@ -28,8 +30,10 @@ export function catalogCardName(row, reviewed) {
 export function buildCatalogCards(catalog, { check = false, requireComplete = false, requireReviewed = false, redirects = {} } = {}) {
   const ids = new Set(catalog.map(row => row.id));
   const evidence = new Map();
-  for (const batch of [...evidenceFiles.map(file => read(file).rows), specialtyCardEvidence]) {
+  const replacements = new Map(review.cards.map(row => [row.id, row]));
+  for (const batch of [...evidenceFiles.map(file => read(file).rows), specialtyCardEvidence, review.cards]) {
     for (const row of batch) {
+      if (batch !== review.cards && replacements.has(row.id)) continue;
       // Retain the selected identity’s card evidence when a reviewed alias is merged.
       if (Object.hasOwn(redirects, row.id)) continue;
       if (!ids.has(row.id)) throw new Error(`Unknown card evidence ID: ${row.id}`);
@@ -65,9 +69,11 @@ export function buildCatalogCards(catalog, { check = false, requireComplete = fa
   for (const row of published) {
     const reviewed = evidence.get(row.id);
     if (!reviewed) throw new Error(`Unreviewed card: ${row.id}`);
-    const display = catalogCardName(row, reviewed);
+    const display = review.patches[row.id]?.display ? { name: review.patches[row.id].display } : catalogCardName(row, reviewed);
+    display.name = catalogLabel(display.name);
     const technicalSpecs = reviewed.technicalSpecs.map(({ label, value, provenance, scope }) => ({ label, value, provenance, scope }));
-    cards[row.id] = { name: display.name, technicalSpecs, ...(reviewed.seriesLabel ? { seriesLabel: reviewed.seriesLabel } : {}), checkedAt: reviewed.checkedAt };
+    const seriesLabel = reviewed.seriesLabel?.replace(/（库存[^（）]*(?:未明|未注明|待核|未定|待确认)[^（）]*）$/u, "");
+    cards[row.id] = { name: display.name, technicalSpecs, ...(seriesLabel ? { seriesLabel: catalogLabel(seriesLabel) } : {}), checkedAt: reviewed.checkedAt };
     if (reviewed.technicalSpecs.length < 3) pending.push({ id: row.id, name: display.name, category: row.category, confirmedMetrics: reviewed.technicalSpecs.length, reviewStatus: reviewed.reviewStatus || "research-pending", missing: reviewed.missing });
   }
   const summary = {

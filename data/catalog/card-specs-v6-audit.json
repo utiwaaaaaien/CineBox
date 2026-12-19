@@ -1,52 +1,52 @@
 {
   "version": "V6",
   "summary": {
-    "reviewedRows": 2306,
-    "completeRows": 1489,
-    "incompleteRows": 817,
+    "reviewedRows": 2330,
+    "completeRows": 1498,
+    "incompleteRows": 832,
     "reviewStatus": {
-      "identity-required": 653,
-      "source-unavailable": 164,
+      "identity-required": 598,
+      "source-unavailable": 234,
       "research-pending": 0
     },
-    "seriesReferenceRows": 240,
-    "metrics": 5031,
+    "seriesReferenceRows": 204,
+    "metrics": 5131,
     "categories": {
       "摄影机": {
         "total": 79,
-        "complete": 76
+        "complete": 75
       },
       "镜头": {
-        "total": 927,
-        "complete": 805
+        "total": 885,
+        "complete": 764
       },
       "滤镜": {
-        "total": 279,
-        "complete": 187
+        "total": 373,
+        "complete": 264
       },
       "摄影机附件": {
-        "total": 137,
-        "complete": 65
+        "total": 106,
+        "complete": 39
       },
       "监看": {
-        "total": 77,
-        "complete": 37
+        "total": 74,
+        "complete": 35
       },
       "移动器材": {
-        "total": 350,
-        "complete": 126
+        "total": 354,
+        "complete": 125
       },
       "灯光器材": {
-        "total": 399,
-        "complete": 157
+        "total": 400,
+        "complete": 161
       },
       "录音器材": {
         "total": 41,
         "complete": 34
       },
       "其他": {
-        "total": 17,
-        "complete": 2
+        "total": 18,
+        "complete": 1
       }
     }
   },
@@ -78,6 +78,16 @@
     }
   ],
   "pending": [
+    {
+      "id": "cam-ronin4d",
+      "name": "大疆 DJI Ronin 4D",
+      "category": "摄影机",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
     {
       "id": "cam-360-unspecified",
       "name": "360 全景相机",
@@ -261,6 +271,19 @@
       ]
     },
     {
+      "id": "eq-zeiss-蔡司sp基本组-25-35-50-85-100-镜头",
+      "name": "蔡司 ZEISS SP 基本组（25/35/50/85/100mm）",
+      "category": "镜头",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "尚缺3项代表技术指标",
+          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
+        }
+      ]
+    },
+    {
       "id": "eq-zeiss-蔡司sp18mm-镜头",
       "name": "蔡司 ZEISS SP18mm",
       "category": "镜头",
@@ -274,21 +297,8 @@
       ]
     },
     {
-      "id": "eq-zeiss-蔡司sp基本组-25-35-50-85-100-镜头",
-      "name": "蔡司 ZEISS SP基本组(25/35/50/85/100)",
-      "category": "镜头",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "尚缺3项代表技术指标",
-          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
-        }
-      ]
-    },
-    {
       "id": "eq-zeiss-zeiss-stend-speed-135mm-prime-t2-1-镜头",
-      "name": "蔡司 ZEISS Stend Speed 135mm Prime T2.1",
+      "name": "蔡司 ZEISS Standard Speed 135mm T2.1 定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -353,7 +363,7 @@
     },
     {
       "id": "eq-canon-佳能-24移轴-镜头",
-      "name": "佳能 Canon 24移轴",
+      "name": "佳能 Canon 24mm 移轴镜头",
       "category": "镜头",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -386,6 +396,19 @@
       "missing": [
         {
           "field": "尚缺2项代表技术指标",
+          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
+        }
+      ]
+    },
+    {
+      "id": "eq-canon-暗夜之神-佳能fd50-0-95-镜头",
+      "name": "佳能 Canon 50mm F0.95 暗夜之神",
+      "category": "镜头",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "尚缺3项代表技术指标",
           "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
         }
       ]
@@ -430,8 +453,8 @@
       ]
     },
     {
-      "id": "eq-canon-暗夜之神-佳能fd50-0-95-镜头",
-      "name": "佳能 Canon 暗夜之神 佳能FD50/0.95",
+      "id": "eq-canon-佳能百微-镜头",
+      "name": "佳能 Canon 百微",
       "category": "镜头",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -443,16 +466,13 @@
       ]
     },
     {
-      "id": "eq-canon-佳能百微-镜头",
-      "name": "佳能 Canon 百微",
+      "id": "eq-cooke-cooke-anamorphic-i-ff-2x-300mm-t3-5-镜头",
+      "name": "库克 Cooke Anamorphic/i 2× 300mm T3.5",
       "category": "镜头",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺3项代表技术指标",
-          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
@@ -470,7 +490,7 @@
     },
     {
       "id": "eq-leica-leica-280mm-400mm-560mm-镜头",
-      "name": "徕卡 Leica 280mm/400mm/560mm",
+      "name": "徕卡 Leica 280/400/560mm 组合镜头组",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -483,7 +503,7 @@
     },
     {
       "id": "eq-leica-莱卡60微距-镜头",
-      "name": "徕卡 Leica 60微距",
+      "name": "徕卡 Leica 60mm 微距镜头",
       "category": "镜头",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -573,21 +593,8 @@
       ]
     },
     {
-      "id": "eq-nikon-尼康8mm鱼眼-镜头",
-      "name": "尼康 Nikon 尼康8mm鱼眼",
-      "category": "镜头",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
-        }
-      ]
-    },
-    {
       "id": "eq-nikon-nikkor-8mm-镜头",
-      "name": "尼康 Nikon Nikkor 8mm",
+      "name": "尼康 Nikon Nikkor 8mm 鱼眼",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -626,7 +633,7 @@
     },
     {
       "id": "eq-sony-sony-90mm-镜头",
-      "name": "索尼 SONY 90mm",
+      "name": "索尼 SONY 90mm 微距镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -638,34 +645,18 @@
       ]
     },
     {
-      "id": "eq-通用-2x-extender-pl-镜头",
-      "name": "2X Extender - PL",
+      "id": "eq-cooke-cooke-anamorphic-2x-138-405mm-t4-3-镜头",
+      "name": "天蝎 Scorpio Anamorphic 2× 138-405mm T4.3 变焦镜头",
       "category": "镜头",
       "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
+      "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺3项代表技术指标",
-          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-猎鹰15mm-镜头",
-      "name": "猎鹰15mm",
-      "category": "镜头",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "库存名称无法唯一确认型号、代际、原厂卡口或改装状态，现有资料无法可靠归属到具体系列；需补充实物铭牌、系列名或配置。"
-        }
-      ]
-    },
-    {
-      "id": "eq-通用-猎鹰25mm-镜头",
-      "name": "猎鹰25mm",
+      "name": "猎鹰 15mm 定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -678,7 +669,7 @@
     },
     {
       "id": "eq-通用-猎鹰35mm-镜头",
-      "name": "猎鹰35mm",
+      "name": "猎鹰 35mm 定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -691,7 +682,7 @@
     },
     {
       "id": "eq-通用-猎鹰50mm-镜头",
-      "name": "猎鹰50mm",
+      "name": "猎鹰 50mm 定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -704,7 +695,7 @@
     },
     {
       "id": "eq-通用-猎鹰85mm-镜头",
-      "name": "猎鹰85mm",
+      "name": "猎鹰 85mm 定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -743,7 +734,7 @@
     },
     {
       "id": "lens-teleconverter-2x-pl",
-      "name": "PL口 2× 增倍镜",
+      "name": "PL 口 2× 增倍镜",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -864,7 +855,7 @@
     },
     {
       "id": "eq-通用-cine-magic-revolution-9-8-12-16-20-24-32-40-60-镜头",
-      "name": "Cine Magic Revolution(9.8、12、16、20、24、32、40、60)",
+      "name": "Cine Magic Revolution 探针镜头（9.8/12/16/20/24/32/40/60mm）",
       "category": "镜头",
       "confirmedMetrics": 0,
       "reviewStatus": "source-unavailable",
@@ -1059,7 +1050,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-105-t1-9-镜头",
-      "name": "KO ARTISTE Vintage Prime N 105 T1.9",
+      "name": "KO ARTISTE Vintage Prime N 105mm T1.9",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1072,7 +1063,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-135-t2-1-镜头",
-      "name": "KO ARTISTE Vintage Prime N 135 T2.1",
+      "name": "KO ARTISTE Vintage Prime N 135mm T2.1",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1085,7 +1076,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-15-t3-6-镜头",
-      "name": "KO ARTISTE Vintage Prime N 15 T3.6",
+      "name": "KO ARTISTE Vintage Prime N 15mm T3.6",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1098,7 +1089,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-180-t2-9-镜头",
-      "name": "KO ARTISTE Vintage Prime N 180 T2.9",
+      "name": "KO ARTISTE Vintage Prime N 180mm T2.9",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1111,7 +1102,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-20-t2-9-镜头",
-      "name": "KO ARTISTE Vintage Prime N 20 T2.9",
+      "name": "KO ARTISTE Vintage Prime N 20mm T2.9",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1124,7 +1115,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-24-t2-1-镜头",
-      "name": "KO ARTISTE Vintage Prime N 24 T2.1",
+      "name": "KO ARTISTE Vintage Prime N 24mm T2.1",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1137,7 +1128,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-28-t2-1-镜头",
-      "name": "KO ARTISTE Vintage Prime N 28 T2.1",
+      "name": "KO ARTISTE Vintage Prime N 28mm T2.1",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1150,7 +1141,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-35-t1-5-镜头",
-      "name": "KO ARTISTE Vintage Prime N 35 T1.5",
+      "name": "KO ARTISTE Vintage Prime N 35mm T1.5",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1163,7 +1154,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-50-t1-3-镜头",
-      "name": "KO ARTISTE Vintage Prime N 50 T1.3",
+      "name": "KO ARTISTE Vintage Prime N 50mm T1.3",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1176,7 +1167,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-55-t1-3-镜头",
-      "name": "KO ARTISTE Vintage Prime N 55 T1.3",
+      "name": "KO ARTISTE Vintage Prime N 55mm T1.3",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1189,7 +1180,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-58-t1-3-镜头",
-      "name": "KO ARTISTE Vintage Prime N 58 T1.3",
+      "name": "KO ARTISTE Vintage Prime N 58mm T1.3",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1202,7 +1193,7 @@
     },
     {
       "id": "eq-通用-ko-artiste-vintage-prime-n-85-t1-5-镜头",
-      "name": "KO ARTISTE Vintage Prime N 85 T1.5",
+      "name": "KO ARTISTE Vintage Prime N 85mm T1.5",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1370,8 +1361,8 @@
       ]
     },
     {
-      "id": "v5-restored-14",
-      "name": "KO Optics ARTISTE 80mm Lens T2.8",
+      "id": "eq-通用-ko-optics-artiste-80mm-t1-9-镜头",
+      "name": "KO Optics ARTISTE 80mm T1.9",
       "category": "镜头",
       "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
@@ -1383,8 +1374,8 @@
       ]
     },
     {
-      "id": "eq-通用-ko-optics-artiste-80mm-t1-9-镜头",
-      "name": "KO Optics ARTISTE 80mm T1.9",
+      "id": "v5-restored-14",
+      "name": "KO Optics ARTISTE 80mm T2.8",
       "category": "镜头",
       "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
@@ -1449,72 +1440,57 @@
     },
     {
       "id": "eq-通用-luma-tech-18mm-t-13-镜头",
-      "name": "LUMA TECH 18mm T.13",
+      "name": "LUMA TECH 18mm T1.3 定焦镜头",
       "category": "镜头",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "该记录的系列或型号可识别，但未找到与此条目准确匹配的可靠原厂公开资料来确认剩余指标；保留已证实项，未以第三方或相近型号补值。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-luma-tech-25mm-t-13-镜头",
-      "name": "LUMA TECH 25mm T.13",
+      "name": "LUMA TECH 25mm T1.3 定焦镜头",
       "category": "镜头",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "该记录的系列或型号可识别，但未找到与此条目准确匹配的可靠原厂公开资料来确认剩余指标；保留已证实项，未以第三方或相近型号补值。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-luma-tech-35mm-t-13-镜头",
-      "name": "LUMA TECH 35mm T.13",
+      "name": "LUMA TECH 35mm T1.3 定焦镜头",
       "category": "镜头",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "该记录的系列或型号可识别，但未找到与此条目准确匹配的可靠原厂公开资料来确认剩余指标；保留已证实项，未以第三方或相近型号补值。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-luma-tech-50mm-t-13-镜头",
-      "name": "LUMA TECH 50mm T.13",
+      "name": "LUMA TECH 50mm T1.3 定焦镜头",
       "category": "镜头",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "该记录的系列或型号可识别，但未找到与此条目准确匹配的可靠原厂公开资料来确认剩余指标；保留已证实项，未以第三方或相近型号补值。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-luma-tech-85mm-t-13-镜头",
-      "name": "LUMA TECH 85mm T.13",
+      "name": "LUMA TECH 85mm T1.3 定焦镜头",
       "category": "镜头",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "source-unavailable",
       "missing": [
-        {
-          "field": "尚缺2项代表技术指标",
-          "reason": "该记录的系列或型号可识别，但未找到与此条目准确匹配的可靠原厂公开资料来确认剩余指标；保留已证实项，未以第三方或相近型号补值。"
-        }
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-nipponscope-40-f2-lense-镜头",
-      "name": "Nipponscope 40 F2 Lense",
+      "name": "Nipponscope 40mm F2 变形定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1527,7 +1503,7 @@
     },
     {
       "id": "eq-通用-nipponscope-50-f2-lense-镜头",
-      "name": "Nipponscope 50 F2 Lense",
+      "name": "Nipponscope 50mm F2 变形定焦镜头",
       "category": "镜头",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -1540,7 +1516,7 @@
     },
     {
       "id": "eq-p-s-p-s-cine-pl-pl-version-镜头",
-      "name": "P+S Cine PL-PL version",
+      "name": "P+S Cine PL-PL 潜望镜头",
       "category": "镜头",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -1670,7 +1646,7 @@
     },
     {
       "id": "eq-tokina-图丽百微-镜头",
-      "name": "Tokina 图丽百微",
+      "name": "图丽 Tokina 100mm 微距镜头",
       "category": "镜头",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -1725,99 +1701,6 @@
       ]
     },
     {
-      "id": "eq-通用-138mm-polarizar-138mm-滤镜",
-      "name": "138mm Polarizar 138mm",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名只确认138 mm偏振滤镜；需补充偏振类型（线偏/圆偏）、光学透过特性及对应实物标记。"
-      ]
-    },
-    {
-      "id": "eq-通用-1x-ko-filter-colorful-effect-buddha-light-1-2-3-滤镜",
-      "name": "1x KO Filter - Colorful Effect - Buddha Light 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-1x-ko-filter-colorful-effect-peacock-black-1-2-3-滤镜",
-      "name": "1x KO Filter - Colorful Effect - Peacock Black 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-1x-ko-filter-colorful-effect-peacock-blue-1-2-3-滤镜",
-      "name": "1x KO Filter - Colorful Effect - Peacock Blue 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-1x-ko-filter-colorful-effect-peacock-golden-1-2-3-滤镜",
-      "name": "1x KO Filter - Colorful Effect - Peacock Golden 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-1x-ko-filter-colorful-effect-peacock-green-1-2-3-滤镜",
-      "name": "1x KO Filter - Colorful Effect - Peacock Green 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-red-1x-ko-filter-colorful-effect-peacock-red-1-2-3-滤镜",
-      "name": "1x KO Filter - Colorful Effect - Peacock Red 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-x5-6-antique-suede-1-2-1-4-1-8-1-2-3-滤镜",
-      "name": "4\"x5.6\" Antique Suede 1/2,1/4,1/8,1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
       "id": "eq-通用-4-x5-6-chocolate-1-滤镜",
       "name": "4\"x5.6\" Chocolate 1",
       "category": "滤镜",
@@ -1826,28 +1709,6 @@
       "missing": [
         "未核实该记录对应实物的外形尺寸/滤镜架规格。",
         "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-x5-6-coral-1-2-3-滤镜",
-      "name": "4\"x5.6\" coral 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-x5-6-filter-tobacco-1-2-1-4-1-8-1-2-滤镜",
-      "name": "4\"x5.6\" Filter Tobacco 1/2,1/4,1/8,1,2",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
         "未核实滤镜光学类型、透过特性或成像作用。"
       ]
     },
@@ -1873,59 +1734,6 @@
       ]
     },
     {
-      "id": "eq-通用-4x5-6-fog-filters-1-2-滤镜",
-      "name": "4×5.6 Fog Filters 1,2",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。"
-      ]
-    },
-    {
-      "id": "eq-通用-4x5-6-star-filters-2-4-滤镜",
-      "name": "4×5.6 Star Filters 2,4",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4x5-6-tangore-filters-1-2-3-滤镜",
-      "name": "4×5.6 TANGORE Filters 1,2,3",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4x5-6-warm-pro-mis-1-8-1-4-filter-滤镜",
-      "name": "4×5.6 Warm Pro-Mis 1/8,1/4 Filter",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4x5-6-blue-grad-1-2-滤镜",
-      "name": "4×5.6\" Blue Grad 1,2",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
       "id": "eq-通用-4x5-6-orange-grad-2-滤镜",
       "name": "4×5.6\" Orange Grad 2",
       "category": "滤镜",
@@ -1939,36 +1747,6 @@
     {
       "id": "eq-通用-4-5-65-chocolate-1-滤镜",
       "name": "4×5.65 Chocolate 1#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-5-65-clr-blue-1-滤镜",
-      "name": "4×5.65 CLR/BLUE 1#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-5-65-clr-blue-2-滤镜",
-      "name": "4×5.65 CLR/BLUE 2#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-5-65-clr-blue-3-滤镜",
-      "name": "4×5.65 CLR/BLUE 3#",
       "category": "滤镜",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -2010,78 +1788,122 @@
     },
     {
       "id": "eq-通用-4-5-65-filter-he-3-滤镜",
-      "name": "4×5.65 Filter HE 3",
+      "name": "4×5.65 硬边灰渐变 HE 原标号 3",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-4-5-65-filter-he-6-滤镜",
-      "name": "4×5.65 Filter HE 6",
+      "name": "4×5.65 硬边灰渐变 HE 原标号 6",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-4-5-65-filter-he-9-滤镜",
-      "name": "4×5.65 Filter HE 9",
+      "name": "4×5.65 硬边灰渐变 HE 原标号 9",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v5-restored-18",
+      "name": "4×5.65 IRND 灰片 原标号 3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v5-restored-19",
+      "name": "4×5.65 IRND 灰片 原标号 6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v5-restored-20",
+      "name": "4×5.65 IRND 灰片 原标号 9",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v5-restored-21",
+      "name": "4×5.65 ND 灰片 原标号 3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v5-restored-22",
+      "name": "4×5.65 ND 灰片 原标号 6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v5-restored-23",
+      "name": "4×5.65 ND 灰片 原标号 9",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-4-5-65-filter-se-3-滤镜",
-      "name": "4×5.65 Filter SE 3",
+      "name": "4×5.65 软边灰渐变 SE 原标号 3",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-4-5-65-filter-se-6-滤镜",
-      "name": "4×5.65 Filter SE 6",
+      "name": "4×5.65 软边灰渐变 SE 原标号 6",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-4-5-65-filter-se-9-滤镜",
-      "name": "4×5.65 Filter SE 9",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-5-65-fog-1-滤镜",
-      "name": "4×5.65 Fog 1",
+      "name": "4×5.65 软边灰渐变 SE 原标号 9",
       "category": "滤镜",
       "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。"
+        "原单未标明其余配置"
       ]
     },
     {
@@ -2095,68 +1917,8 @@
       ]
     },
     {
-      "id": "eq-通用-4-5-65-se-hor-1-滤镜",
-      "name": "4×5.65 SE/HOR 1#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-5-65-se-hor-2-滤镜",
-      "name": "4×5.65 SE/HOR 2#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-5-65-se-hor-3-滤镜",
-      "name": "4×5.65 SE/HOR 3#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
       "id": "eq-通用-6-6-6-6-chocolate-1-滤镜",
       "name": "6.6×6.6 Chocolate 1#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-6-6-6-6-clr-blue-1-滤镜",
-      "name": "6.6×6.6 CLR/BLUE 1#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-6-6-6-6-clr-blue-2-滤镜",
-      "name": "6.6×6.6 CLR/BLUE 2#",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-通用-6-6-6-6-clr-blue-3-滤镜",
-      "name": "6.6×6.6 CLR/BLUE 3#",
       "category": "滤镜",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -2187,78 +1949,122 @@
     },
     {
       "id": "eq-通用-6-6-6-6-filter-he-3-滤镜",
-      "name": "6.6×6.6 Filter HE 3",
+      "name": "6.6×6.6 硬边灰渐变 HE 原标号 3",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-6-6-6-6-filter-he-6-滤镜",
-      "name": "6.6×6.6 Filter HE 6",
+      "name": "6.6×6.6 硬边灰渐变 HE 原标号 6",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-6-6-6-6-filter-he-9-滤镜",
-      "name": "6.6×6.6 Filter HE 9",
+      "name": "6.6×6.6 硬边灰渐变 HE 原标号 9",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
-      "id": "eq-通用-6-6-6-6-filter-polarizar-滤镜",
-      "name": "6.6×6.6 Filter Polarizar",
+      "id": "eq-通用-6-6-6-6-filter-irnd-3-滤镜",
+      "name": "6.6×6.6 IRND 灰片 原标号 3",
       "category": "滤镜",
       "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。"
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-irnd-6-滤镜",
+      "name": "6.6×6.6 IRND 灰片 原标号 6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-irnd-9-滤镜",
+      "name": "6.6×6.6 IRND 灰片 原标号 9",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-nd-3-滤镜",
+      "name": "6.6×6.6 ND 灰片 原标号 3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-nd-6-滤镜",
+      "name": "6.6×6.6 ND 灰片 原标号 6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-nd-9-滤镜",
+      "name": "6.6×6.6 ND 灰片 原标号 9",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-6-6-6-6-filter-se-3-滤镜",
-      "name": "6.6×6.6 Filter SE 3",
+      "name": "6.6×6.6 软边灰渐变 SE 原标号 3",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-6-6-6-6-filter-se-6-滤镜",
-      "name": "6.6×6.6 Filter SE 6",
+      "name": "6.6×6.6 软边灰渐变 SE 原标号 6",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-通用-6-6-6-6-filter-se-9-滤镜",
-      "name": "6.6×6.6 Filter SE 9",
+      "name": "6.6×6.6 软边灰渐变 SE 原标号 9",
       "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
+        "原单未标明其余配置"
       ]
     },
     {
@@ -2272,8 +2078,79 @@
       ]
     },
     {
+      "id": "eq-通用-6x6-pol-filter-滤镜",
+      "name": "6×6 POL Filter",
+      "category": "滤镜",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-6x6-nd3-grad-he-滤镜",
+      "name": "6×6 硬边灰渐变 HE 原标号 3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6x6-nd6-grad-he-滤镜",
+      "name": "6×6 硬边灰渐变 HE 原标号 6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-6x6-nd9-grad-he-滤镜",
+      "name": "6×6 硬边灰渐变 HE 原标号 9",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-4-5-65-se-hor-1-滤镜",
+      "name": "橙渐变 4×5.65 SE/HOR 1#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-4-5-65-se-hor-2-滤镜",
+      "name": "橙渐变 4×5.65 SE/HOR 2#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-4-5-65-se-hor-3-滤镜",
+      "name": "橙渐变 4×5.65 SE/HOR 3#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
       "id": "eq-通用-6-6-6-6-se-hor-1-滤镜",
-      "name": "6.6×6.6 SE/HOR 1#",
+      "name": "橙渐变 6.6×6.6 SE/HOR 1#",
       "category": "滤镜",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -2283,7 +2160,7 @@
     },
     {
       "id": "eq-通用-6-6-6-6-se-hor-2-滤镜",
-      "name": "6.6×6.6 SE/HOR 2#",
+      "name": "橙渐变 6.6×6.6 SE/HOR 2#",
       "category": "滤镜",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -2293,7 +2170,7 @@
     },
     {
       "id": "eq-通用-6-6-6-6-se-hor-3-滤镜",
-      "name": "6.6×6.6 SE/HOR 3#",
+      "name": "橙渐变 6.6×6.6 SE/HOR 3#",
       "category": "滤镜",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -2302,14 +2179,83 @@
       ]
     },
     {
-      "id": "eq-通用-6x6-pol-filter-滤镜",
-      "name": "6×6 POL Filter",
+      "id": "eq-通用-4-5-65-clr-blue-1-滤镜",
+      "name": "蓝渐变 4×5.65 CLR/BLUE 1#",
       "category": "滤镜",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
         "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-4-5-65-clr-blue-2-滤镜",
+      "name": "蓝渐变 4×5.65 CLR/BLUE 2#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-4-5-65-clr-blue-3-滤镜",
+      "name": "蓝渐变 4×5.65 CLR/BLUE 3#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-clr-blue-1-滤镜",
+      "name": "蓝渐变 6.6×6.6 CLR/BLUE 1#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-clr-blue-2-滤镜",
+      "name": "蓝渐变 6.6×6.6 CLR/BLUE 2#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-clr-blue-3-滤镜",
+      "name": "蓝渐变 6.6×6.6 CLR/BLUE 3#",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实滤镜光学类型、透过特性或成像作用。"
+      ]
+    },
+    {
+      "id": "eq-通用-138mm-polarizar-138mm-滤镜",
+      "name": "偏振镜 138 mm",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名只确认138 mm偏振滤镜；需补充偏振类型（线偏/圆偏）、光学透过特性及对应实物标记。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-6-6-6-filter-polarizar-滤镜",
+      "name": "偏振镜 6.6×6.6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。"
       ]
     },
     {
@@ -2349,13 +2295,43 @@
       ]
     },
     {
-      "id": "eq-通用-ko-colorful-streak-4x5-6-1-2-3mm-滤镜",
-      "name": "KO Colorful Streak 4×5.6 1,2,3mm",
+      "id": "eq-schneider-schneider-4x5-6-glimmer-glass-1-2-3-filter-滤镜",
+      "name": "Glimmerglass 微光滤镜",
+      "category": "滤镜",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-buddha-1",
+      "name": "KO Buddha Light 佛光炫光镜 #1",
       "category": "滤镜",
       "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "需核实库存名称中的1、2、3 mm分别指光栅线宽、滤镜厚度或其他规格；现有清单没有说明。"
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-buddha-2",
+      "name": "KO Buddha Light 佛光炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-buddha-3",
+      "name": "KO Buddha Light 佛光炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
       ]
     },
     {
@@ -2371,80 +2347,228 @@
       ]
     },
     {
-      "id": "eq-通用-ko-filter-colorful-effect-peacock-sliver-1-2-3-4-5-6-滤镜",
-      "name": "KO Filter - Colorful Effect - Peacock Sliver 1,2,3,4,5,6",
+      "id": "v67-peacock-black-1",
+      "name": "KO Peacock Black 黑孔雀炫光镜 #1",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-black-2",
+      "name": "KO Peacock Black 黑孔雀炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-black-3",
+      "name": "KO Peacock Black 黑孔雀炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-blue-1",
+      "name": "KO Peacock Blue 蓝孔雀炫光镜 #1",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-blue-2",
+      "name": "KO Peacock Blue 蓝孔雀炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-blue-3",
+      "name": "KO Peacock Blue 蓝孔雀炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-golden-1",
+      "name": "KO Peacock Golden 金孔雀炫光镜 #1",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-golden-2",
+      "name": "KO Peacock Golden 金孔雀炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-golden-3",
+      "name": "KO Peacock Golden 金孔雀炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-green-1",
+      "name": "KO Peacock Green 绿孔雀炫光镜 #1",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-green-2",
+      "name": "KO Peacock Green 绿孔雀炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-green-3",
+      "name": "KO Peacock Green 绿孔雀炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-red-1",
+      "name": "KO Peacock Red 红孔雀炫光镜 #1",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-red-2",
+      "name": "KO Peacock Red 红孔雀炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-red-3",
+      "name": "KO Peacock Red 红孔雀炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-silver-1",
+      "name": "KO Peacock Silver 银孔雀炫光镜 #1",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-silver-2",
+      "name": "KO Peacock Silver 银孔雀炫光镜 #2",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-silver-3",
+      "name": "KO Peacock Silver 银孔雀炫光镜 #3",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-silver-4",
+      "name": "KO Peacock Silver 银孔雀炫光镜 #4",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-silver-5",
+      "name": "KO Peacock Silver 银孔雀炫光镜 #5",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-peacock-silver-6",
+      "name": "KO Peacock Silver 银孔雀炫光镜 #6",
+      "category": "滤镜",
+      "confirmedMetrics": 2,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-schneider-施耐德分裂镜-摄影机附件",
+      "name": "Schneider 施耐德分裂镜",
       "category": "滤镜",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。",
-        "未核实具体ND密度或扩散等级；名称未能唯一指向单一强度档。",
-        "未核实滤镜光学类型、透过特性或成像作用。"
-      ]
-    },
-    {
-      "id": "eq-schneider-138mm-schneider-1-滤镜",
-      "name": "Schneider 138mm 1",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-schneider-138mm-schneider-1-2-滤镜",
-      "name": "Schneider 138mm 1/2",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-schneider-138mm-schneider-2-滤镜",
-      "name": "Schneider 138mm 2",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-schneider-138mm-schneider-3-滤镜",
-      "name": "Schneider 138mm 3",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+        "Schneider官方有近摄镜/分裂视场近摄镜等不同滤镜类目；库存“分裂镜”未说明具体光学类别、屈光度或安装规格，需产品标签/零件号。"
       ]
     },
     {
       "id": "eq-tiffen-tiffen-4x5-6-cool-day-for-night-滤镜",
       "name": "Tiffen 4×5.6 cool day for night",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-tiffen-tiffen-4x5-6-gold-1-2-滤镜",
-      "name": "Tiffen 4×5.6 Gold 1、 2",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-tiffen-tiffen-4x5-6-gold-diffusion1-2-1-2-滤镜",
-      "name": "Tiffen 4×5.6 Gold diffusion1/2 、1、 2",
       "category": "滤镜",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -2543,8 +2667,18 @@
       ]
     },
     {
-      "id": "v5-restored-15",
-      "name": "Tiffen 黑柔/白柔",
+      "id": "eq-tiffen-tiffen-vnd-滤镜",
+      "name": "Tiffen 可变 ND（VND）",
+      "category": "滤镜",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+      ]
+    },
+    {
+      "id": "v5-tiffen-label-5",
+      "name": "Tiffen 蓝渐变",
       "category": "滤镜",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -2555,8 +2689,8 @@
       ]
     },
     {
-      "id": "v5-tiffen-label-5",
-      "name": "Tiffen 蓝渐变",
+      "id": "v5-restored-15",
+      "name": "Tiffen 柔化滤镜（黑柔 / 白柔）",
       "category": "滤镜",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -2614,10 +2748,10 @@
       ]
     },
     {
-      "id": "filter-bpm",
-      "name": "Tiffen Black Pro-Mist 柔化滤镜组",
+      "id": "eq-tiffen-circular-polarizing-filters-滤镜",
+      "name": "Tiffen 圆偏振镜",
       "category": "滤镜",
-      "confirmedMetrics": 2,
+      "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
       "missing": [
         "未核实该记录对应实物的外形尺寸/滤镜架规格。",
@@ -2625,10 +2759,10 @@
       ]
     },
     {
-      "id": "eq-tiffen-circular-polarizing-filters-滤镜",
-      "name": "Tiffen Circular-Polarizing Filters",
+      "id": "filter-bpm",
+      "name": "Tiffen Black Pro-Mist 柔化滤镜组",
       "category": "滤镜",
-      "confirmedMetrics": 1,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
         "未核实该记录对应实物的外形尺寸/滤镜架规格。",
@@ -2647,23 +2781,13 @@
       ]
     },
     {
-      "id": "eq-tiffen-tiffen-4x5-65-low-contrast-1-2-1-4-1-8-滤镜",
-      "name": "Tiffen Low Contrast 4×5.65 1/2,1/4,1/8",
+      "id": "eq-tiffen-tiffen-nd-gd-pol-摄影机附件",
+      "name": "Tiffen ND/GD/pol",
       "category": "滤镜",
-      "confirmedMetrics": 2,
+      "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-通用-4-x5-6-pearlescent-1-2-1-4-1-8-滤镜",
-      "name": "Tiffen Pearlescent 4\"x5.6\" 1/2,1/4,1/8",
-      "category": "滤镜",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "未核实该记录对应实物的外形尺寸/滤镜架规格。"
+        "Tiffen ND、graduated及polarizer滤镜有多种光学类型、密度、尺寸与框架；库存未注明各滤镜型号/尺寸/强度，需滤镜边框照片或SKU。"
       ]
     },
     {
@@ -2678,18 +2802,18 @@
       ]
     },
     {
-      "id": "eq-tiffen-tiffen-vnd-滤镜",
-      "name": "Tiffen VND",
-      "category": "滤镜",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
+      "id": "eq-arri-arri-ff-4-ff-5-follow-focus-kit-摄影机附件",
+      "name": "阿莱 ARRI 手动跟焦器套件（原单 FF-4 / FF-5）",
+      "category": "摄影机附件",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+        "原单未标明其余配置"
       ]
     },
     {
       "id": "eq-arri-alexa-electronic-viewfinder-摄影机附件",
-      "name": "阿莱 ARRI Alexa Electronic Viewfinder",
+      "name": "阿莱 ARRI ALEXA 电子取景器（SXT Plus 套装）",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -2749,7 +2873,7 @@
     },
     {
       "id": "eq-arri-internal-arri-wrs-摄影机附件",
-      "name": "阿莱 ARRI WRS Internal",
+      "name": "阿莱 ARRI ALEXA SXT Plus 内置无线遥控系统（WRS）",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -2769,7 +2893,7 @@
     },
     {
       "id": "eq-lexar-lexar-codex-lf-摄影机附件",
-      "name": "雷克沙 Lexar CODEX LF",
+      "name": "雷克沙 Lexar CODEX LF 读卡器（原单品牌）",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -2848,6 +2972,17 @@
       ]
     },
     {
+      "id": "eq-通用-铁头无线跟焦-摄影机附件",
+      "name": "铁头 TILTA 无线跟焦器",
+      "category": "摄影机附件",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 铁头无线跟焦」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "v63-mb-t16",
       "name": "铁头 TILTA Mirage Matte Box MB-T16",
       "category": "摄影机附件",
@@ -2888,30 +3023,21 @@
       ]
     },
     {
-      "id": "eq-通用-1xfollow-focus-with-long-whip-摄影机附件",
-      "name": "1xFollow Focus with Long Whip",
+      "id": "eq-通用-4-5-6-lightweight-rain-deflector-监看",
+      "name": "4″×5.6″ 轻型电动防雨屏（雨刷装置）",
       "category": "摄影机附件",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 1xFollow Focus with Long Whip」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-360head-360-摄影机附件",
-      "name": "360Head 360 云台",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 360Head 360 云台」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
       ]
     },
     {
       "id": "eq-通用-4-5-65-rain-deflector-摄影机附件",
-      "name": "4×5.65 雨刷装置",
+      "name": "4″×5.65″ 电动防雨屏（雨刷装置）",
       "category": "摄影机附件",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -2920,8 +3046,21 @@
       ]
     },
     {
+      "id": "eq-通用-6-6-6-6-rain-deflector-监看",
+      "name": "6.6″×6.6″ 电动防雨屏（KO 原单）",
+      "category": "摄影机附件",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
       "id": "eq-通用-6-6-6-6-rain-deflector-摄影机附件",
-      "name": "6.6×6.6 雨刷装置",
+      "name": "6.6″×6.6″ 电动防雨屏（APM 原单）",
       "category": "摄影机附件",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -2941,41 +3080,52 @@
       ]
     },
     {
-      "id": "eq-通用-spreader-摄影机附件",
-      "name": "脚架撑杆",
+      "id": "eq-通用-director-of-the-viewfinder-摄影机附件",
+      "name": "导演取景器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 脚架撑杆」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 Director of the Viewfinder」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
-      "id": "eq-通用-莫孚康无线跟焦-摄影机附件",
-      "name": "莫孚康无线跟焦",
+      "id": "eq-通用-1xfollow-focus-with-long-whip-摄影机附件",
+      "name": "跟焦长软鞭（马鞭）",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 莫孚康无线跟焦」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 1xFollow Focus with Long Whip」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
-      "id": "eq-通用-铁头无线跟焦-摄影机附件",
-      "name": "铁头无线跟焦",
+      "id": "eq-通用-anamorphic-director-of-the-viewfinder-摄影机附件",
+      "name": "宽银幕导演取景器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 铁头无线跟焦」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 Anamorphic Director of the Viewfinder」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-modular-extension-cable-摄影机附件",
+      "name": "模块延长线",
+      "category": "摄影机附件",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Modular extension cable」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
       "id": "eq-通用-h-d-hat-bowl-base-摄影机附件",
-      "name": "重型 Hat - Bowl Base",
+      "name": "重型地锅（碗座）",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -2986,7 +3136,7 @@
     },
     {
       "id": "eq-通用-subjective-helmet-摄影机附件",
-      "name": "主观镜头摄影头盔",
+      "name": "主观镜头摄影头盔（POV）",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3007,17 +3157,6 @@
       ]
     },
     {
-      "id": "eq-通用-anamorphic-director-of-the-viewfinder-摄影机附件",
-      "name": "Anamorphic Director of the Viewfinder",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Anamorphic Director of the Viewfinder」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
       "id": "eq-通用-camera-kit-机身套件-摄影机附件",
       "name": "Camera kit 机身套件",
       "category": "摄影机附件",
@@ -3025,28 +3164,6 @@
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 Camera kit 机身套件」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-director-of-the-viewfinder-摄影机附件",
-      "name": "Director of the Viewfinder",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Director of the Viewfinder」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-director-s-viewfinder-pl-摄影机附件",
-      "name": "Director's Viewfinder PL",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Director's Viewfinder PL」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -3073,13 +3190,13 @@
       ]
     },
     {
-      "id": "eq-通用-modular-extension-cable-摄影机附件",
-      "name": "Modular extension cable",
+      "id": "eq-通用-director-s-viewfinder-pl-摄影机附件",
+      "name": "PL 口导演取景器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 Modular extension cable」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 Director's Viewfinder PL」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -3106,29 +3223,8 @@
       ]
     },
     {
-      "id": "eq-通用-tango-head-摄影机附件",
-      "name": "Tango Head",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Tango Head」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-cartoni-cartoni-maxima-40kg-摄影机附件",
-      "name": "Cartoni MAXIMA 40KG",
-      "category": "摄影机附件",
-      "confirmedMetrics": 1,
-      "reviewStatus": "source-unavailable",
-      "missing": [
-        "当前已核对的官方资料未提供足够的该型号技术参数；目录名称中可解析的规格已按库存证据记录。"
-      ]
-    },
-    {
       "id": "eq-cmotion-cmotion-wireless-focus-1-axis-摄影机附件",
-      "name": "cmotion Wireless Focus 1-Axis",
+      "name": "cmotion 单轴无线跟焦器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3138,12 +3234,32 @@
     },
     {
       "id": "eq-cmotion-cmotion-wireless-focus-2-axis-摄影机附件",
-      "name": "cmotion Wireless Focus 2-Axis",
+      "name": "cmotion 双轴无线跟焦器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "“Wireless Focus 2-Axis”没有具体cmotion型号；cPRO ONE虽为2轴手持器，但无法确认库存属于cPRO、Compact ONE或其他组合。需铭牌或套装SKU。"
+      ]
+    },
+    {
+      "id": "eq-codex-codex-摄影机附件",
+      "name": "CODEX 读卡器",
+      "category": "摄影机附件",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-codex-codex-reader-摄影机附件",
+      "name": "CODEX 读盘器（ALEXA SXT Plus 套装）",
+      "category": "摄影机附件",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
       ]
     },
     {
@@ -3228,7 +3344,7 @@
     },
     {
       "id": "eq-magliner-magliner-trolley-摄影机附件",
-      "name": "Magliner Trolley",
+      "name": "Magliner Trolley 器材车",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3257,28 +3373,8 @@
       ]
     },
     {
-      "id": "eq-nikon-movcam-steadicam-摄影机附件",
-      "name": "MOVCAM Steadicam (",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "Steadicam/MOVCAM产品代际与完整零件号未由库存名称确定；已检索制造商公开产品/支持页面，仍无法把这些称呼可靠映射到现售或历史具体型号。需品牌、型号标牌或设备手册确认后再补官方指标。"
-      ]
-    },
-    {
-      "id": "eq-nikon-movcam-steadicam-d204-摄影机附件",
-      "name": "MOVCAM Steadicam (D204)",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "Steadicam/MOVCAM产品代际与完整零件号未由库存名称确定；已检索制造商公开产品/支持页面，仍无法把这些称呼可靠映射到现售或历史具体型号。需品牌、型号标牌或设备手册确认后再补官方指标。"
-      ]
-    },
-    {
       "id": "eq-movcam-movcam-wireless-focus-1-axis-摄影机附件",
-      "name": "MOVCAM Wireless Focus 1-Axis",
+      "name": "MOVCAM 单轴无线跟焦器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3288,12 +3384,23 @@
     },
     {
       "id": "eq-movcam-movcam-wireless-focus-3-axis-摄影机附件",
-      "name": "MOVCAM Wireless Focus 3-Axis",
+      "name": "MOVCAM 三轴无线跟焦器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "MOVCAM未注明跟焦系统型号/SKU；“3-Axis”仅说明控制轴数，不能区分发射器、接收器、马达或套装配置。需铭牌/套装编号。"
+      ]
+    },
+    {
+      "id": "eq-通用-莫孚康无线跟焦-摄影机附件",
+      "name": "MOVCAM 无线跟焦器",
+      "category": "摄影机附件",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 莫孚康无线跟焦」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
@@ -3338,32 +3445,12 @@
     },
     {
       "id": "eq-red-red-usb-3-0-摄影机附件",
-      "name": "RED USB 3.0",
+      "name": "RED USB 3.0 读卡器",
       "category": "摄影机附件",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "RED官方文档确认USB 3.0既见于RED STATION REDMAG 1.8 Mini (P/N 750-0036)，也见于RED MINI-MAG RED STATION (P/N 750-0055)；库存名称没有零件号，需核实机身型号。"
-      ]
-    },
-    {
-      "id": "eq-ronford-baker-ronford-roller-spreader-摄影机附件",
-      "name": "Ronford-Baker Roller Spreader",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "source-unavailable",
-      "missing": [
-        "Ronford-Baker官方网站在本轮检索无法打开（502），未能从其官方域名取得型号技术表/手册；搜索到的非官方镜像或租赁页未作为manufacturer证据。需Ronford-Baker官方手册或可访问官方产品资料。"
-      ]
-    },
-    {
-      "id": "eq-schneider-施耐德分裂镜-摄影机附件",
-      "name": "Schneider 施耐德分裂镜",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "Schneider官方有近摄镜/分裂视场近摄镜等不同滤镜类目；库存“分裂镜”未说明具体光学类别、屈光度或安装规格，需产品标签/零件号。"
       ]
     },
     {
@@ -3374,16 +3461,6 @@
       "reviewStatus": "identity-required",
       "missing": [
         "Servicevision官方当前资料可识别Mini Scorpio Head HD等远程云台，但未找到与“Wireless Compact Unit 3-Axis”完全对应的控制器型号/规格页；需控制器铭牌、SKU或对应手册。"
-      ]
-    },
-    {
-      "id": "eq-sounddevices-sounddevices-摄影机附件",
-      "name": "SOUNDDEVICES 录音机",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "Sound Devices官方产品系列包含多款便携录音机/混录机；库存仅写品牌，未注明型号，无法据此确定通道数、记录介质或接口。需型号铭牌。"
       ]
     },
     {
@@ -3417,16 +3494,6 @@
       ]
     },
     {
-      "id": "eq-tiffen-tiffen-nd-gd-pol-摄影机附件",
-      "name": "Tiffen ND/GD/pol",
-      "category": "摄影机附件",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "Tiffen ND、graduated及polarizer滤镜有多种光学类型、密度、尺寸与框架；库存未注明各滤镜型号/尺寸/强度，需滤镜边框照片或SKU。"
-      ]
-    },
-    {
       "id": "eq-swit-swit-5-hd-monitor-监看",
       "name": "视威 SWIT 5′′HD Monitor",
       "category": "监看",
@@ -3453,21 +3520,8 @@
       ]
     },
     {
-      "id": "eq-sony-sony-17-monitor-stand-监看",
-      "name": "索尼 SONY 17\"Monitor stand",
-      "category": "监看",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
       "id": "eq-sony-sony-17-monitor-监看",
-      "name": "索尼 SONY 17′′Monitor",
+      "name": "索尼 SONY 17″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3479,8 +3533,21 @@
       ]
     },
     {
+      "id": "eq-sony-sony-17-monitor-stand-监看",
+      "name": "索尼 SONY 17″ 监视器支架",
+      "category": "监看",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
       "id": "eq-sony-sony-24-monitor-监看",
-      "name": "索尼 SONY 24′′Monitor",
+      "name": "索尼 SONY 24″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3493,7 +3560,7 @@
     },
     {
       "id": "eq-sony-sony-25-monitor-监看",
-      "name": "索尼 SONY 25′′Monitor",
+      "name": "索尼 SONY 25″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3518,32 +3585,6 @@
       ]
     },
     {
-      "id": "eq-通用-4-5-6-lightweight-rain-deflector-监看",
-      "name": "4′′×5.6′′Lightweight 雨刷装置",
-      "category": "监看",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
-      "id": "eq-通用-6-6-6-6-rain-deflector-监看",
-      "name": "6.6′′×6.6′′雨刷装置",
-      "category": "监看",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
       "id": "eq-通用-director-s-chair-监看",
       "name": "导演椅",
       "category": "监看",
@@ -3558,7 +3599,7 @@
     },
     {
       "id": "eq-通用-dust-cover-监看",
-      "name": "防尘罩",
+      "name": "监视器防尘罩",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3571,7 +3612,7 @@
     },
     {
       "id": "eq-通用-rian-cover-监看",
-      "name": "防雨罩",
+      "name": "监视器防雨罩",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3610,7 +3651,7 @@
     },
     {
       "id": "eq-通用-teleprompter-监看",
-      "name": "题字器",
+      "name": "提词器",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3622,28 +3663,15 @@
       ]
     },
     {
-      "id": "eq-通用-尊正大监视器-监看",
-      "name": "尊正大监视器",
+      "id": "eq-通用-video-emhancer-aja-3g-hd-监看",
+      "name": "AJA 3G HD 视频增强器",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
-      "id": "eq-通用-interphone-监看",
-      "name": "Interphone",
-      "category": "监看",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+          "field": "技术指标",
+          "reason": "库存未注明AJA转换/分配/增强器具体型号；3G是视频接口速率标识，不能解释为重量。"
         }
       ]
     },
@@ -3674,19 +3702,6 @@
       ]
     },
     {
-      "id": "eq-通用-video-emhancer-aja-3g-hd-监看",
-      "name": "Video Emhancer AJA 3G HD",
-      "category": "监看",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "技术指标",
-          "reason": "库存未注明AJA转换/分配/增强器具体型号；3G是视频接口速率标识，不能解释为重量。"
-        }
-      ]
-    },
-    {
       "id": "eq-通用-waveform-monitor-监看",
       "name": "Waveform Monitor",
       "category": "监看",
@@ -3713,8 +3728,28 @@
       ]
     },
     {
+      "id": "eq-vaxis-vaxis-2000-wireless-transmitter-监看",
+      "name": "威固 Vaxis 2000 无线图传发射器（TX）",
+      "category": "监看",
+      "confirmedMetrics": 1,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "v67-vaxis-2000-rx",
+      "name": "威固 Vaxis 2000 无线图传接收器（RX）",
+      "category": "监看",
+      "confirmedMetrics": 1,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
       "id": "eq-vaxis-vaxis-5-6-wireless-monitor-监看",
-      "name": "威固 Vaxis 5.6\" Wireless Monitor",
+      "name": "威固 Vaxis 5.6″ 无线监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3727,7 +3762,7 @@
     },
     {
       "id": "eq-vaxis-vaxis-7-wireless-monitor-监看",
-      "name": "威固 Vaxis 7\" Wireless Monitor",
+      "name": "威固 Vaxis 7″ 无线监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3791,8 +3826,8 @@
       ]
     },
     {
-      "id": "eq-通用-eartec-real-time-walkie-talkie-监看",
-      "name": "Eartec Real-time walkie-talkie",
+      "id": "other-nbox-unspecified",
+      "name": "阅流 NBOX 云监看",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3804,8 +3839,8 @@
       ]
     },
     {
-      "id": "eq-通用-hme-real-time-walkie-talkie-监看",
-      "name": "HME Real-time walkie-talkie",
+      "id": "eq-通用-尊正大监视器-监看",
+      "name": "尊正 Zunzheng 大监视器",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3818,7 +3853,7 @@
     },
     {
       "id": "eq-通用-magliner-trolley-监看",
-      "name": "Magliner Trolley",
+      "name": "Magliner Trolley 器材车",
       "category": "监看",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -3856,21 +3891,8 @@
       ]
     },
     {
-      "id": "video-smallhd-unspecified",
-      "name": "SmallHD 小监视器",
-      "category": "监看",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
       "id": "eq-smallhd-small-hd-17-monitor-17-监看",
-      "name": "SmallHD Small HD 17′′ Monitor 17",
+      "name": "SmallHD 17″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3882,8 +3904,34 @@
       ]
     },
     {
+      "id": "video-smallhd-unspecified",
+      "name": "SmallHD 机头监视器",
+      "category": "监看",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
+      "id": "eq-tvlogic-tvlogic-5-8-hd-monitor-058a-5-监看",
+      "name": "TVLogic 058A 监视器（原单 5.8″）",
+      "category": "监看",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存058A与VFM-058W不能直接等同，需确认完整型号；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
       "id": "eq-tvlogic-tvlogic-17-monitor-17-监看",
-      "name": "TVLogic 17′′Monitor 17",
+      "name": "TVLogic 17″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3896,7 +3944,7 @@
     },
     {
       "id": "eq-tvlogic-tvlogic-18-2-monitor-18-监看",
-      "name": "TVLogic 18.2′′ Monitor 18",
+      "name": "TVLogic 18.2″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3909,7 +3957,7 @@
     },
     {
       "id": "eq-tvlogic-tvlogic-24-6-monitor-25-监看",
-      "name": "TVLogic 24.6′′ Monitor 25",
+      "name": "TVLogic 24.6″ 监视器",
       "category": "监看",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -3917,19 +3965,6 @@
         {
           "field": "未确认的技术指标",
           "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
-      "id": "eq-tvlogic-tvlogic-5-8-hd-monitor-058a-5-监看",
-      "name": "TVLogic 5.8′′HD Monitor(058A)5",
-      "category": "监看",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存058A与VFM-058W不能直接等同，需确认完整型号；保留记录并显示规格待确认。"
         }
       ]
     },
@@ -3947,13 +3982,13 @@
       ]
     },
     {
-      "id": "eq-dji-大疆readyrig-移动器材",
-      "name": "大疆 DJI readyrig",
-      "category": "移动器材",
+      "id": "eq-通用-tv-logic-vfm-058-5-6-lcd-monitor-监看",
+      "name": "TVLogic VFM-058 监视器（原单 5.6″）",
+      "category": "监看",
       "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "Ready Rig品牌与DJI归属冲突，且未提供型号版本；需实物商标/型号确认品牌和配置。"
+        "原单未标明其余配置"
       ]
     },
     {
@@ -3984,6 +4019,26 @@
       "reviewStatus": "source-unavailable",
       "missing": [
         "当前已核对的官方资料未提供足够的该型号技术参数；目录名称中可解析的规格已按库存证据记录。"
+      ]
+    },
+    {
+      "id": "eq-nikon-movcam-steadicam-摄影机附件",
+      "name": "莫孚康 MOVCAM 大师级斯坦尼康",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-nikon-movcam-先锋t-移动器材",
+      "name": "莫孚康 MOVCAM 先锋 T 斯坦尼康",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "Steadicam/MOVCAM产品代际与完整零件号未由库存名称确定；已检索制造商公开产品/支持页面，仍无法把这些称呼可靠映射到现售或历史具体型号。需品牌、型号标牌或设备手册确认后再补官方指标。"
       ]
     },
     {
@@ -4027,6 +4082,28 @@
       ]
     },
     {
+      "id": "eq-通用-青峰7700小摇臂-移动器材",
+      "name": "青峰 QF-7700 小摇臂",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 青峰7700小摇臂」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-青牛地轨-移动器材",
+      "name": "青牛 地轨",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 青牛地轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "grip-qingniu-motor-slider",
       "name": "青牛 电动滑轨",
       "category": "移动器材",
@@ -4034,6 +4111,17 @@
       "reviewStatus": "identity-required",
       "missing": [
         "青牛公开目录存在BX、XT等多个产品系列，库存只写电动滑轨；需核实BX/XT具体型号、轨长和电控版本。"
+      ]
+    },
+    {
+      "id": "eq-通用-青牛滑轨-移动器材",
+      "name": "青牛 滑轨",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 青牛滑轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
@@ -4057,6 +4145,17 @@
       ]
     },
     {
+      "id": "eq-通用-鲨鱼滑轨-移动器材",
+      "name": "鲨鱼 滑轨",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 鲨鱼滑轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "grip-shark-light-jib",
       "name": "鲨鱼 轻型小摇臂",
       "category": "移动器材",
@@ -4067,13 +4166,14 @@
       ]
     },
     {
-      "id": "eq-通用-2-4m-slder-移动器材",
-      "name": "2.4m slder",
+      "id": "eq-通用-鲨鱼三轴电动轨-移动器材",
+      "name": "鲨鱼 三轴电动轨",
       "category": "移动器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "source-unavailable",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
       "missing": [
-        "库存目录未提供可对应制造商型号的身份信息，无法核实未记录的尺寸、载荷或接口指标。"
+        "库存名称「通用 鲨鱼三轴电动轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
@@ -4141,13 +4241,35 @@
       ]
     },
     {
+      "id": "eq-通用-360head-360-摄影机附件",
+      "name": "360Head 360 云台",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 360Head 360 云台」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "grip-45-tilt-plate",
-      "name": "45度翘板",
+      "name": "45° 摄影翘板",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 45度翘板」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-camera-wedge-plate-45-degrees-45-移动器材",
+      "name": "45° 摄影翘板（国产或 GFM）",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 摄影翘板 45 Degrees 45」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4205,12 +4327,23 @@
     },
     {
       "id": "eq-通用-车载吸盘-车载侧挂-移动器材",
-      "name": "车载吸盘/车载侧挂",
+      "name": "车拍支撑（吸盘或侧挂）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 车载吸盘/车载侧挂」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-pwer-grip-移动器材",
+      "name": "车载吸盘（库存名 Pwer Grip）",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Pwer Grip」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4237,6 +4370,17 @@
       ]
     },
     {
+      "id": "eq-通用-low-angle-pan-tilt-head-移动器材",
+      "name": "低角度云台",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Low Angle Pan/Tilt Head」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "eq-通用-hi-hat-移动器材",
       "name": "低脚架",
       "category": "移动器材",
@@ -4255,6 +4399,17 @@
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 低脚架 (Mitchell Base)」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-automatic-slider-移动器材",
+      "name": "电动滑轨",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 AutoMatic Slider」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4280,6 +4435,17 @@
       ]
     },
     {
+      "id": "eq-通用-fs-t6-移动器材",
+      "name": "飞猫 FS-T6",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 FS-T6」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "eq-通用-凤头鱼钩-移动器材",
       "name": "凤头鱼钩",
       "category": "移动器材",
@@ -4287,6 +4453,28 @@
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 凤头鱼钩」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-speed-rail-cart-移动器材",
+      "name": "钢管运输车",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Speed rail cart」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-low-shot-rig-移动器材",
+      "name": "国产超低角度云台",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Low Shot Rig」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4331,6 +4519,16 @@
       ]
     },
     {
+      "id": "eq-通用-2-4m-slder-移动器材",
+      "name": "滑轨 2.4 m",
+      "category": "移动器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "库存目录未提供可对应制造商型号的身份信息，无法核实未记录的尺寸、载荷或接口指标。"
+      ]
+    },
+    {
       "id": "eq-通用-黄包车-移动器材",
       "name": "黄包车",
       "category": "移动器材",
@@ -4364,6 +4562,17 @@
       ]
     },
     {
+      "id": "eq-通用-spreader-摄影机附件",
+      "name": "脚架撑杆",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 脚架撑杆」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "eq-通用-adjustable-gas-riser-移动器材",
       "name": "可调气压立柱",
       "category": "移动器材",
@@ -4387,7 +4596,7 @@
     },
     {
       "id": "eq-通用-aluminum-tube-移动器材",
-      "name": "铝管",
+      "name": "铝管（移动用，原单标米）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -4441,6 +4650,28 @@
       ]
     },
     {
+      "id": "eq-通用-tripod-tall-flat-base-移动器材",
+      "name": "平底高脚架",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Tripod Tall-Flat Base」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-通用-tripod-short-flat-base-移动器材",
+      "name": "平底中脚架",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Tripod Short-Flat Base」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
       "id": "eq-通用-flat-bowl-adapter-移动器材",
       "name": "平底转碗口转接头",
       "category": "移动器材",
@@ -4474,35 +4705,13 @@
       ]
     },
     {
-      "id": "eq-通用-青峰7700小摇臂-移动器材",
-      "name": "青峰7700小摇臂",
+      "id": "eq-通用-skateboarder-wheels-made-in-china-移动器材",
+      "name": "千足虫轨道轮组（国产）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 青峰7700小摇臂」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-青牛地轨-移动器材",
-      "name": "青牛地轨",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 青牛地轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-青牛滑轨-移动器材",
-      "name": "青牛滑轨",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 青牛滑轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 skateboarder Wheels (Made In China)」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4549,23 +4758,12 @@
     },
     {
       "id": "eq-通用-轻型轨道一套4直3弯-移动器材",
-      "name": "轻型轨道一套4直3弯",
+      "name": "轻型轨道套装（4 直 3 弯）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 轻型轨道一套4直3弯」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-轻型脚架-独脚架-移动器材",
-      "name": "轻型脚架/独脚架",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 轻型脚架/独脚架」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4612,35 +4810,34 @@
       ]
     },
     {
-      "id": "eq-通用-鲨鱼滑轨-移动器材",
-      "name": "鲨鱼滑轨",
+      "id": "eq-通用-active-head-移动器材",
+      "name": "三轴减震遥控头（Active Head）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 鲨鱼滑轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 Active Head」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
-      "id": "eq-通用-鲨鱼三轴电动轨-移动器材",
-      "name": "鲨鱼三轴电动轨",
+      "id": "eq-通用-walk-up-scaffold-1m-1m1m-1m-移动器材",
+      "name": "摄影高台（1 × 1 m 移动脚手架）",
       "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
+      "confirmedMetrics": 1,
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "库存名称「通用 鲨鱼三轴电动轨」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+        "库存目录未提供可对应制造商型号的身份信息，无法核实未记录的尺寸、载荷或接口指标。"
       ]
     },
     {
-      "id": "eq-通用-camera-wedge-plate-45-degrees-45-移动器材",
-      "name": "摄影翘板 45 Degrees 45",
+      "id": "eq-通用-轻型脚架-独脚架-移动器材",
+      "name": "摄影支撑（轻型脚架或独脚架）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 摄影翘板 45 Degrees 45」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 轻型脚架/独脚架」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -4745,23 +4942,13 @@
     },
     {
       "id": "eq-通用-walk-up-scaffolds-移动器材",
-      "name": "移动脚手架",
+      "name": "移动脚手架（摄影用，一米台）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 移动脚手架」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-walk-up-scaffold-1m-1m1m-1m-移动器材",
-      "name": "移动脚手架 1M×1M",
-      "category": "移动器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "source-unavailable",
-      "missing": [
-        "库存目录未提供可对应制造商型号的身份信息，无法核实未记录的尺寸、载荷或接口指标。"
       ]
     },
     {
@@ -5003,7 +5190,7 @@
     },
     {
       "id": "eq-通用-重型轨道一套4直3弯-移动器材",
-      "name": "重型轨道一套4直3弯",
+      "name": "重型轨道套装（4 直 3 弯）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5025,7 +5212,7 @@
     },
     {
       "id": "eq-通用-helmet-camera-rig-for-pov-shot-移动器材",
-      "name": "主观镜头摄影头盔支架",
+      "name": "主观镜头头盔支架（POV）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5046,28 +5233,6 @@
       ]
     },
     {
-      "id": "eq-通用-active-head-移动器材",
-      "name": "Active Head",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Active Head」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-automatic-slider-移动器材",
-      "name": "AutoMatic Slider",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 AutoMatic Slider」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
       "id": "eq-通用-camera-tie-down-knob-w-collar-castle-nut-移动器材",
       "name": "Camera Tie-Down Knob W/ Collar & Castle Nut",
       "category": "移动器材",
@@ -5080,7 +5245,7 @@
     },
     {
       "id": "eq-通用-centipede-of-2-移动器材",
-      "name": "Centipede of 2",
+      "name": "Centipede 千足虫板车（2 件套）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5146,7 +5311,7 @@
     },
     {
       "id": "eq-通用-f7-l25-移动器材",
-      "name": "F7 L25",
+      "name": "F7 L25 三轴云台",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5157,7 +5322,7 @@
     },
     {
       "id": "eq-通用-f7-l50-移动器材",
-      "name": "F7 L50",
+      "name": "F7 L50 三轴云台",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5168,7 +5333,7 @@
     },
     {
       "id": "eq-通用-flight-head-apex-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD APEX Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD APEX 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5179,7 +5344,7 @@
     },
     {
       "id": "eq-通用-flight-head-cl-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD CL Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD CL 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5212,7 +5377,7 @@
     },
     {
       "id": "eq-通用-flight-head-mini-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD MINI Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD MINI 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5223,7 +5388,7 @@
     },
     {
       "id": "eq-通用-flight-head-xl-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD XL Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD XL 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5234,7 +5399,7 @@
     },
     {
       "id": "eq-通用-flight-head-5s-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD-5S Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD-5S 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5245,7 +5410,7 @@
     },
     {
       "id": "eq-通用-flight-head-6-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD-6 Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD-6 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5256,23 +5421,12 @@
     },
     {
       "id": "eq-通用-flight-head-6r-stabilized-3-axis-remote-head-移动器材",
-      "name": "FLIGHT HEAD-6R Stabilized 3-Axis Remote Head",
+      "name": "FLIGHT HEAD-6R 三轴减震遥控头",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 FLIGHT HEAD-6R Stabilized 3-Axis Remote Head」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-fs-t6-移动器材",
-      "name": "FS-T6",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 FS-T6」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -5391,7 +5545,7 @@
     },
     {
       "id": "eq-通用-ko-8800-jib-arm-移动器材",
-      "name": "KO-8800 Jib Arm",
+      "name": "KO-8800 小摇臂",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5411,17 +5565,6 @@
       ]
     },
     {
-      "id": "eq-通用-low-angle-pan-tilt-head-移动器材",
-      "name": "Low Angle Pan/Tilt Head",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Low Angle Pan/Tilt Head」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
       "id": "eq-通用-low-angle-rock-移动器材",
       "name": "Low Angle Rock",
       "category": "移动器材",
@@ -5433,46 +5576,34 @@
       ]
     },
     {
-      "id": "eq-通用-low-shot-rig-移动器材",
-      "name": "Low Shot Rig",
+      "id": "eq-通用-moviebrid-45-移动器材",
+      "name": "MovieBrid 45 英尺伸缩摇臂",
       "category": "移动器材",
       "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
+      "reviewStatus": "source-unavailable",
       "missing": [
-        "库存名称「通用 Low Shot Rig」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+        "原单未标明其余配置"
       ]
     },
     {
-      "id": "eq-通用-n2空气减震臂-移动器材",
-      "name": "N2空气减震臂",
+      "id": "eq-通用-skateboarder-wheels-mse-移动器材",
+      "name": "MSE 千足虫轨道轮组",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 N2空气减震臂」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "库存名称「通用 skateboarder Wheels(MSE)」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
       "id": "eq-通用-n2mini-移动器材",
-      "name": "N2mini",
+      "name": "N2mini 空气减震车拍系统",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 N2mini」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-of-bassco-block-移动器材",
-      "name": "of Bassco Block",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 of Bassco Block」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -5529,17 +5660,6 @@
       ]
     },
     {
-      "id": "eq-通用-pwer-grip-移动器材",
-      "name": "Pwer Grip",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Pwer Grip」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
       "id": "eq-通用-qf-daiweisen-qfa1500-mini-jib-移动器材",
       "name": "QF Daiweisen QFA1500 Mini-Jib",
       "category": "移动器材",
@@ -5563,7 +5683,7 @@
     },
     {
       "id": "eq-通用-qf-12m-12-移动器材",
-      "name": "QF-12M 12",
+      "name": "QF-12M 电子炮（12 m）",
       "category": "移动器材",
       "confirmedMetrics": 1,
       "reviewStatus": "source-unavailable",
@@ -5573,7 +5693,7 @@
     },
     {
       "id": "eq-通用-qf-7500-jib-arm-7500-移动器材",
-      "name": "QF-7500 Jib Arm 7500",
+      "name": "QF-7500 小摇臂",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5583,30 +5703,18 @@
       ]
     },
     {
-      "id": "eq-通用-qf-7700-jib-arm-7700-移动器材",
-      "name": "QF-7700 Jib Arm 7700",
+      "id": "eq-dji-大疆readyrig-移动器材",
+      "name": "Ready Rig 支撑装置（库存称大疆）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称「通用 QF-7700 Jib Arm 7700」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-ready-rig-移动器材",
-      "name": "Ready Rig",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Ready Rig」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+        "Ready Rig品牌与DJI归属冲突，且未提供型号版本；需实物商标/型号确认品牌和配置。"
       ]
     },
     {
       "id": "eq-通用-rt-mini-jib-arm-移动器材",
-      "name": "RT-Mini Jib Arm",
+      "name": "RT-Mini 小摇臂",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5627,52 +5735,8 @@
       ]
     },
     {
-      "id": "eq-通用-skateboarder-wheels-made-in-china-移动器材",
-      "name": "skateboarder Wheels (Made In China)",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 skateboarder Wheels (Made In China)」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-skateboarder-wheels-mse-移动器材",
-      "name": "skateboarder Wheels(MSE)",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 skateboarder Wheels(MSE)」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-skater-mini-dolly-移动器材",
-      "name": "Skater Mini Dolly",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Skater Mini Dolly」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-speed-rail-cart-移动器材",
-      "name": "Speed rail cart",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Speed rail cart」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
       "id": "eq-通用-tango-swing-head-移动器材",
-      "name": "Tango Swing Head",
+      "name": "Tango Swing Head 横向摇摆云台",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5703,28 +5767,6 @@
       ]
     },
     {
-      "id": "eq-通用-tripod-short-flat-base-移动器材",
-      "name": "Tripod Short-Flat Base",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Tripod Short-Flat Base」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-tripod-tall-flat-base-移动器材",
-      "name": "Tripod Tall-Flat Base",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 Tripod Tall-Flat Base」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
       "id": "eq-通用-twister-betz-tools-wave-1-移动器材",
       "name": "Twister+Betz-Tools Wave 1",
       "category": "移动器材",
@@ -5732,17 +5774,6 @@
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称「通用 Twister+Betz-Tools Wave 1」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
-        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
-      ]
-    },
-    {
-      "id": "eq-通用-u-bangi-移动器材",
-      "name": "U-Bangi",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称「通用 U-Bangi」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
         "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
@@ -5808,13 +5839,14 @@
       ]
     },
     {
-      "id": "eq-bassco-bassco-blocks-移动器材",
-      "name": "Bassco Blocks",
+      "id": "eq-通用-of-bassco-block-移动器材",
+      "name": "Bassco 垫板组（串板）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存“Bassco Blocks”未注明是否为Basso blocks木质垫块及尺寸/套装；该名称不是可唯一定位的制造商产品型号，需实物照片或采购品名。"
+        "库存名称「通用 of Bassco Block」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
       ]
     },
     {
@@ -5825,6 +5857,16 @@
       "reviewStatus": "identity-required",
       "missing": [
         "Cartoni官方Dutch Head产品线包括不同型号；库存未注明C20S等具体型号，接口、承载和调节范围不可相互套用。需铭牌/零件号。"
+      ]
+    },
+    {
+      "id": "eq-cartoni-cartoni-maxima-40kg-摄影机附件",
+      "name": "Cartoni MAXIMA 40KG",
+      "category": "移动器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "当前已核对的官方资料未提供足够的该型号技术参数；目录名称中可解析的规格已按库存证据记录。"
       ]
     },
     {
@@ -5878,8 +5920,28 @@
       ]
     },
     {
+      "id": "eq-gfm-gf8炮-移动器材",
+      "name": "GFM GF-8 摇臂",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-gfm-gf-primo-dollyprimo-移动器材",
+      "name": "GFM GF-Primo Dolly 电动升降车",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
       "id": "eq-gfm-gfm-u-bangi-u-bangi-移动器材",
-      "name": "GFM U-Bangi",
+      "name": "GFM U-Bangi 滑轨",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5948,8 +6010,8 @@
       ]
     },
     {
-      "id": "eq-nikon-movcam-先锋t-移动器材",
-      "name": "MOVCAM 先锋T",
+      "id": "eq-nikon-movcam-steadicam-d204-摄影机附件",
+      "name": "MOVCAM Steadicam D204 稳定器",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -5998,6 +6060,16 @@
       ]
     },
     {
+      "id": "eq-movietech-movietech-magnum-移动器材",
+      "name": "MovieTech Magnum Dolly 马格南电动升降车",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
       "id": "eq-movietech-movietech-mt-400-移动器材",
       "name": "Movietech MT-400",
       "category": "移动器材",
@@ -6028,6 +6100,26 @@
       ]
     },
     {
+      "id": "eq-movmax-movmax-slider-4-移动器材",
+      "name": "MOVMAX 摄影滑轨 4 尺",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "MOVMAX官方目录目前只列通用MOVMAX Slider多变体商品，未提供库存‘Slider 4/6’或‘滑轨’与具体规格/轨长的对应表；需核实完整商品SKU或轨道实测长度。"
+      ]
+    },
+    {
+      "id": "eq-movmax-movmax-slider-6-移动器材",
+      "name": "MOVMAX 摄影滑轨 6 尺",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "MOVMAX官方目录目前只列通用MOVMAX Slider多变体商品，未提供库存‘Slider 4/6’或‘滑轨’与具体规格/轨长的对应表；需核实完整商品SKU或轨道实测长度。"
+      ]
+    },
+    {
       "id": "v5-movmax-suction-label",
       "name": "MOVMAX 吸盘",
       "category": "移动器材",
@@ -6039,32 +6131,12 @@
     },
     {
       "id": "eq-movmax-movmax-n2-arm-移动器材",
-      "name": "MOVMAX N2 ARM",
+      "name": "MOVMAX N2 Air Arm 空气减震臂",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "source-unavailable",
       "missing": [
         "MOVMAX官方N2 Arm产品页确认产品身份，但页面未列出可核实的承载、臂长或重量数据；库存也未标明2024版本或Mini版本。需版本/SKU和官方技术表。"
-      ]
-    },
-    {
-      "id": "eq-movmax-movmax-slider-4-移动器材",
-      "name": "MOVMAX Slider 4",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "MOVMAX官方目录目前只列通用MOVMAX Slider多变体商品，未提供库存‘Slider 4/6’或‘滑轨’与具体规格/轨长的对应表；需核实完整商品SKU或轨道实测长度。"
-      ]
-    },
-    {
-      "id": "eq-movmax-movmax-slider-6-移动器材",
-      "name": "MOVMAX Slider 6",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "MOVMAX官方目录目前只列通用MOVMAX Slider多变体商品，未提供库存‘Slider 4/6’或‘滑轨’与具体规格/轨长的对应表；需核实完整商品SKU或轨道实测长度。"
       ]
     },
     {
@@ -6105,6 +6177,27 @@
       "reviewStatus": "identity-required",
       "missing": [
         "Panther官方有Classic Plus、X-Type、S-Type EVO、Easy Rider等多款不同Dolly；库存泛称“移动车”未确定型号/构型，需设备铭牌。"
+      ]
+    },
+    {
+      "id": "eq-通用-ready-rig-移动器材",
+      "name": "Ready Rig 承重背心",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称「通用 Ready Rig」未给出制造商和可唯一定位的产品系列，官方规格无法归属。需补充实物铭牌、原始品牌/型号、说明书或清晰接口照片。",
+        "当前没有足够信息验证尺寸、承载能力或连接标准；这些数据未查证，不能按同类器材推定。"
+      ]
+    },
+    {
+      "id": "eq-dji-ready-rig-摄影机附件",
+      "name": "Ready Rig 如影减震背钩",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
       ]
     },
     {
@@ -6158,8 +6251,18 @@
       ]
     },
     {
+      "id": "eq-ronford-baker-ronford-roller-spreader-摄影机附件",
+      "name": "Ronford-Baker 脚架滑轮撑杆（APM 原单）",
+      "category": "移动器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "Ronford-Baker官方网站在本轮检索无法打开（502），未能从其官方域名取得型号技术表/手册；搜索到的非官方镜像或租赁页未作为manufacturer证据。需Ronford-Baker官方手册或可访问官方产品资料。"
+      ]
+    },
+    {
       "id": "eq-ronford-baker-ronford-rolling-spreader-移动器材",
-      "name": "Ronford-Baker Rolling Spreader",
+      "name": "Ronford-Baker 脚架滑轮撑杆（KO 原单）",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "source-unavailable",
@@ -6230,16 +6333,6 @@
     {
       "id": "eq-nikon-steadicam-移动器材",
       "name": "Steadicam 斯坦尼康",
-      "category": "移动器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "Steadicam/MOVCAM产品代际与完整零件号未由库存名称确定；已检索制造商公开产品/支持页面，仍无法把这些称呼可靠映射到现售或历史具体型号。需品牌、型号标牌或设备手册确认后再补官方指标。"
-      ]
-    },
-    {
-      "id": "eq-nikon-斯坦尼康-先锋t-移动器材",
-      "name": "Steadicam 斯坦尼康 先锋T",
       "category": "移动器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -6322,6 +6415,28 @@
       ]
     },
     {
+      "id": "eq-通用-led-lite-灯光器材",
+      "name": "利帅 LED LITE S30-C 荧光板",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补厂商确认的实际额定输入功率和供电范围。",
+        "需补可调色域/色温与CRI/TLCI等色彩指标。",
+        "需补厂商照度/光通量及测量距离、附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-nanlite-nanlite-led-720b-灯光器材",
+      "name": "南光 NANLITE 720B LED 灯套装",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
       "id": "eq-nanlite-led-rgb-1-灯光器材",
       "name": "南光 NANLITE RGB 1尺灯管",
       "category": "灯光器材",
@@ -6372,6 +6487,66 @@
       ]
     },
     {
+      "id": "eq-通用-锐鹰18td小布灯-灯光器材",
+      "name": "锐鹰 Falcon Eyes 18TD 小布灯",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
+        "需补光源色温/光谱或显色参数。",
+        "需补照度/光通量、测量距离及附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-led-rx-12td-灯光器材",
+      "name": "锐鹰 Falcon Eyes RX-12TD LED 布灯",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补厂商确认的实际额定输入功率和供电范围。",
+        "需补可调色域/色温与CRI/TLCI等色彩指标。",
+        "需补厂商照度/光通量及测量距离、附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-led-rx-18tdx-灯光器材",
+      "name": "锐鹰 Falcon Eyes RX-18TDX LED 布灯",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补厂商确认的实际额定输入功率和供电范围。",
+        "需补可调色域/色温与CRI/TLCI等色彩指标。",
+        "需补厂商照度/光通量及测量距离、附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-led-rx-24tdx-灯光器材",
+      "name": "锐鹰 Falcon Eyes RX-24TDX LED 布灯",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补厂商确认的实际额定输入功率和供电范围。",
+        "需补可调色域/色温与CRI/TLCI等色彩指标。",
+        "需补厂商照度/光通量及测量距离、附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-led-rx-36tdx-灯光器材",
+      "name": "锐鹰 Falcon Eyes RX-36TDX LED 布灯",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补厂商确认的实际额定输入功率和供电范围。",
+        "需补可调色域/色温与CRI/TLCI等色彩指标。",
+        "需补厂商照度/光通量及测量距离、附件/光学条件。"
+      ]
+    },
+    {
       "id": "eq-通用-04腿-灯光器材",
       "name": "04腿",
       "category": "灯光器材",
@@ -6392,6 +6567,17 @@
       "missing": [
         "需补线长、导体截面积/芯数及两端插头型号。",
         "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
+      ]
+    },
+    {
+      "id": "eq-通用-12-x-12-unbleached-bleached-muslin-灯光器材",
+      "name": "12 × 12 英尺棉布（原色或漂白）",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
       ]
     },
     {
@@ -6479,41 +6665,8 @@
       ]
     },
     {
-      "id": "eq-通用-12-x-12-unbleached-bleached-muslin-灯光器材",
-      "name": "12’x 12’原色/漂白棉布",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-12-x-12-mathflector-gold-灯光器材",
-      "name": "12’x 12’Mathflector Gold",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-12-x-12-mathflector-silver-灯光器材",
-      "name": "12’x 12’Mathflector Silver",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
       "id": "eq-通用-12k-hmi-par-12k-灯光器材",
-      "name": "12K HMI Par 12K",
+      "name": "12K HMI PAR 灯（含效果镜）",
       "category": "灯光器材",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -6536,8 +6689,19 @@
       ]
     },
     {
-      "id": "eq-通用-16a-power-cable-16a-灯光器材",
-      "name": "16A 电源线 16A",
+      "id": "eq-通用-16a-threefer-wall-plug-16a-灯光器材",
+      "name": "16 A 墙插（Threefer）",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
+        "需补各输出路数/额定电流分配及过流保护规格。"
+      ]
+    },
+    {
+      "id": "eq-通用-16a-to-16ax3-pigtail-16a-灯光器材",
+      "name": "16 A 转 3 路 16 A 分接线",
       "category": "灯光器材",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -6548,46 +6712,13 @@
     },
     {
       "id": "eq-通用-16a-adapter-16a-灯光器材",
-      "name": "16A 转接头 16A",
+      "name": "16 A 转接头",
       "category": "灯光器材",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
       "missing": [
         "需补输入电压、相数、输入连接器与各路输出连接器规格。",
         "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-16a-threefer-wall-plug-16a-灯光器材",
-      "name": "16A Threefer Wall-plug 16A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
-        "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-16a-to-16ax2-pigtail-16a-灯光器材",
-      "name": "16A to 16Ax2 分接线 16A(",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ]
-    },
-    {
-      "id": "eq-通用-16a-to-16ax3-pigtail-16a-灯光器材",
-      "name": "16A to 16Ax3 分接线 16A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
       ]
     },
     {
@@ -6611,28 +6742,6 @@
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
         "需补光源色温/光谱或显色参数。",
         "需补照度/光通量、测量距离及附件/光学条件。"
-      ]
-    },
-    {
-      "id": "eq-通用-180a-dist-box-3-phase-180a-灯光器材",
-      "name": "180A 三相配电箱 180A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
-        "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-2-sec-steel-stand-2-灯光器材",
-      "name": "2-Sec. 钢制灯架 2",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全承载、最低/最高工作高度与收纳高度。",
-        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
       ]
     },
     {
@@ -6720,6 +6829,17 @@
       ]
     },
     {
+      "id": "eq-通用-20-x-20-unbleached-bleached-muslin-灯光器材",
+      "name": "20 × 20 英尺棉布（原色或漂白）",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
       "id": "eq-通用-20-x-20-single-scrim-灯光器材",
       "name": "20’x 20’单层减光纱",
       "category": "灯光器材",
@@ -6793,39 +6913,6 @@
       ]
     },
     {
-      "id": "eq-通用-20-x-20-unbleached-bleached-muslin-灯光器材",
-      "name": "20’x 20’原色/漂白棉布",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-20-x-20-mathflector-gold-灯光器材",
-      "name": "20’x 20’Mathflector Gold",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-20-x-20-mathflector-silver-灯光器材",
-      "name": "20’x 20’Mathflector Silver",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
       "id": "eq-通用-20-magic-arm-灯光器材",
       "name": "20\" 魔术臂",
       "category": "灯光器材",
@@ -6837,36 +6924,13 @@
       ]
     },
     {
-      "id": "eq-通用-3-sec-steel-stand-3-灯光器材",
-      "name": "3-Sec. 钢制灯架 3",
+      "id": "eq-arri-lightstar-arri-24kw-fresnel-灯光器材",
+      "name": "24 kW 菲涅尔钨丝灯（Lightstar 或 ARRI）",
       "category": "灯光器材",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
-        "需补额定安全承载、最低/最高工作高度与收纳高度。",
-        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
-      ]
-    },
-    {
-      "id": "eq-通用-300a-dist-box-3-phase-300a-灯光器材",
-      "name": "300A 三相配电箱 300A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
-        "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-32a-power-cable-32a-灯光器材",
-      "name": "32A 电源线 32A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
+        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
       ]
     },
     {
@@ -6878,28 +6942,6 @@
       "missing": [
         "需补输入电压、相数、输入连接器与各路输出连接器规格。",
         "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-32a-to-16ax2-pigtail-32a-灯光器材",
-      "name": "32A to 16Ax2 分接线 32A(",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ]
-    },
-    {
-      "id": "eq-通用-32a-to-32ax2-pigtail-32a-灯光器材",
-      "name": "32A to 32Ax2 分接线 32A(",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
       ]
     },
     {
@@ -7034,7 +7076,7 @@
     },
     {
       "id": "eq-通用-4k-hmi-par-4k-灯光器材",
-      "name": "4K HMI Par 4K",
+      "name": "4K HMI PAR 灯（含效果镜）",
       "category": "灯光器材",
       "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
@@ -7054,6 +7096,17 @@
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
         "需补光源色温/光谱或显色参数。",
         "需补照度/光通量、测量距离及附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-x-6-unbleached-bleached-muslin-灯光器材",
+      "name": "6 × 6 英尺棉布（原色或漂白）",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
       ]
     },
     {
@@ -7130,39 +7183,6 @@
       ]
     },
     {
-      "id": "eq-通用-6-x-6-unbleached-bleached-muslin-灯光器材",
-      "name": "6’x 6’原色/漂白棉布",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-6-x-6-mathflector-gold-灯光器材",
-      "name": "6’x 6’Mathflector Gold",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-6-x-6-mathflector-silver-灯光器材",
-      "name": "6’x 6’Mathflector Silver",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
       "id": "eq-通用-6-baby-nail-on-plate-灯光器材",
       "name": "6\" 16mm接口钉板",
       "category": "灯光器材",
@@ -7185,54 +7205,10 @@
       ]
     },
     {
-      "id": "eq-通用-600a-dist-box-3-phase-600a-灯光器材",
-      "name": "600A 三相配电箱 600A",
+      "id": "eq-通用-6k-lingthing-lamp-灯光器材",
+      "name": "6K 闪电灯",
       "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
-        "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-600a-dist-box-3-phase-l-600a-灯光器材",
-      "name": "600A 三相配电箱(L) 600A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
-        "需补各输出路数/额定电流分配及过流保护规格。"
-      ]
-    },
-    {
-      "id": "eq-通用-63a-power-cable-63a-灯光器材",
-      "name": "63A 电源线 63A",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ]
-    },
-    {
-      "id": "eq-通用-63a-to-32ax2-pigtail-63a-灯光器材",
-      "name": "63A to 32Ax2 分接线 63A(",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补线长、导体截面积/芯数及两端插头型号。",
-        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
-      ]
-    },
-    {
-      "id": "eq-通用-6k-hmi-par-6k-灯光器材",
-      "name": "6K HMI Par 6K",
-      "category": "灯光器材",
-      "confirmedMetrics": 2,
+      "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
@@ -7241,10 +7217,10 @@
       ]
     },
     {
-      "id": "eq-通用-6k-lingthing-lamp-灯光器材",
-      "name": "6K Lingthing Lamp",
+      "id": "eq-通用-6k-hmi-par-6k-灯光器材",
+      "name": "6K HMI PAR 灯（含效果镜）",
       "category": "灯光器材",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
@@ -7262,6 +7238,17 @@
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
         "需补光源色温/光谱或显色参数。",
         "需补照度/光通量、测量距离及附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-8-x-8-unbleached-bleached-muslin-灯光器材",
+      "name": "8 × 8 英尺棉布（原色或漂白）",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
       ]
     },
     {
@@ -7338,39 +7325,6 @@
       ]
     },
     {
-      "id": "eq-通用-8-x-8-unbleached-bleached-muslin-灯光器材",
-      "name": "8’x 8’原色/漂白棉布",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-8-x-8-mathflector-gold-灯光器材",
-      "name": "8’x 8’Mathflector Gold",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
-      "id": "eq-通用-8-x-8-mathflector-silver-灯光器材",
-      "name": "8’x 8’Mathflector Silver",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需确认附件准确类型和材料/织法。",
-        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
-      ]
-    },
-    {
       "id": "eq-通用-9-baby-nail-on-plate-灯光器材",
       "name": "9\" 16mm接口钉板",
       "category": "灯光器材",
@@ -7390,6 +7344,17 @@
       "missing": [
         "需补额定安全工作载荷及夹口/可夹持直径范围。",
         "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-low-boy-combo-stand-a1020-灯光器材",
+      "name": "矮脚虎腿 A1020（小钢炮）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全承载、最低/最高工作高度与收纳高度。",
+        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
       ]
     },
     {
@@ -7497,8 +7462,62 @@
       ]
     },
     {
+      "id": "eq-通用-pipe-flange-base-for-1-1-2-012-2218-灯光器材",
+      "name": "垂直管通底座 1-1/2\" #012-2218",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-lr-offset-arm-灯光器材",
+      "name": "大侧臂（拐臂）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-mega-boom-灯光器材",
+      "name": "大钓鱼竿（Mega Boom）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
       "id": "eq-通用-mafer-clamp-灯光器材",
       "name": "大力夹",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-triple-header-019-3405-灯光器材",
+      "name": "大三头灯支架",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
+      "id": "eq-通用-pipe-frame-corner-for-1-1-2-w-brace-010-2032-灯光器材",
+      "name": "带撑管架拐角 1-1/2\" #010-2032",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -7527,6 +7546,51 @@
       "missing": [
         "需补输入电源范围、通道数和每通道/总负载额定值。",
         "需确认控制协议及数据/电源输入输出接口标准。"
+      ]
+    },
+    {
+      "id": "eq-通用-黑旗-白旗-灯光器材",
+      "name": "灯光旗板（黑旗或白旗）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
+        "需补光源色温/光谱或显色参数。",
+        "需补照度/光通量、测量距离及附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-16a-power-cable-16a-灯光器材",
+      "name": "电源线 16 A",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补线长、导体截面积/芯数及两端插头型号。",
+        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
+      ]
+    },
+    {
+      "id": "eq-通用-32a-power-cable-32a-灯光器材",
+      "name": "电源线 32 A",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补线长、导体截面积/芯数及两端插头型号。",
+        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
+      ]
+    },
+    {
+      "id": "eq-通用-63a-power-cable-63a-灯光器材",
+      "name": "电源线 63 A",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补线长、导体截面积/芯数及两端插头型号。",
+        "需确认额定输入电压/相数和连续额定电流；清单电流标记不能替代电压与插头信息。"
       ]
     },
     {
@@ -7563,6 +7627,39 @@
       ]
     },
     {
+      "id": "eq-通用-pipe-boom-kit-comp-1-1-4-015-2805-灯光器材",
+      "name": "吊臂套件 1-1/4\" #015-2805",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-pipe-tee-receiver-bracket-1-1-2-015-2840-灯光器材",
+      "name": "丁字管通 1-1/2\" #015-2840",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-pipe-vertical-truss-corner-bracket-for-1-1-2-014-2640-灯光器材",
+      "name": "顶部三角管通支架 1-1/2\" #014-2640",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
       "id": "eq-通用-generator-3kw-灯光器材",
       "name": "发电机 3KW",
       "category": "灯光器材",
@@ -7587,14 +7684,58 @@
       ]
     },
     {
-      "id": "eq-通用-steel-stand-cart-灯光器材",
-      "name": "钢制灯架 Cart",
+      "id": "eq-通用-2-sec-steel-stand-2-灯光器材",
+      "name": "钢制灯架 2 节",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "需补额定安全承载、最低/最高工作高度与收纳高度。",
         "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
+      ]
+    },
+    {
+      "id": "eq-通用-3-sec-steel-stand-3-灯光器材",
+      "name": "钢制灯架 3 节",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全承载、最低/最高工作高度与收纳高度。",
+        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
+      ]
+    },
+    {
+      "id": "eq-通用-steel-stand-cart-灯光器材",
+      "name": "钢制灯架推车（钢腿车）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全承载、最低/最高工作高度与收纳高度。",
+        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
+      ]
+    },
+    {
+      "id": "eq-通用-pipe-frame-corner-for-1-1-2-010-2028-灯光器材",
+      "name": "管架拐角 1-1/2\" #010-2028",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-pipe-frame-sleeve-for-1-1-2-010-2030-灯光器材",
+      "name": "管架直通 1-1/2\" #010-2030",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
       ]
     },
     {
@@ -7617,18 +7758,6 @@
       "missing": [
         "需补额定安全工作载荷及夹口/可夹持直径范围。",
         "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-黑旗-白旗-灯光器材",
-      "name": "黑旗/白旗",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
-        "需补光源色温/光谱或显色参数。",
-        "需补照度/光通量、测量距离及附件/光学条件。"
       ]
     },
     {
@@ -7663,6 +7792,50 @@
       "missing": [
         "需补额定安全工作载荷及夹口/可夹持直径范围。",
         "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-12-x-12-mathflector-gold-灯光器材",
+      "name": "金色反光布 12×12 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
+      "id": "eq-通用-20-x-20-mathflector-gold-灯光器材",
+      "name": "金色反光布 20×20 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-x-6-mathflector-gold-灯光器材",
+      "name": "金色反光布 6×6 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
+      "id": "eq-通用-8-x-8-mathflector-gold-灯光器材",
+      "name": "金色反光布 8×8 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
       ]
     },
     {
@@ -7722,7 +7895,7 @@
     },
     {
       "id": "eq-通用-aluminum-pipe-灯光器材",
-      "name": "铝管",
+      "name": "铝管（灯光用）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -7757,10 +7930,10 @@
       ]
     },
     {
-      "id": "eq-通用-锐鹰18td小布灯-灯光器材",
-      "name": "锐鹰18TD小布灯",
+      "id": "eq-通用-cutter-cart-灯光器材",
+      "name": "旗板推车",
       "category": "灯光器材",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
       "missing": [
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
@@ -7769,8 +7942,51 @@
       ]
     },
     {
+      "id": "eq-通用-180a-dist-box-3-phase-180a-灯光器材",
+      "name": "三相配电箱 180 A",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
+        "需补各输出路数/额定电流分配及过流保护规格。"
+      ]
+    },
+    {
+      "id": "eq-通用-300a-dist-box-3-phase-300a-灯光器材",
+      "name": "三相配电箱 300 A",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
+        "需补各输出路数/额定电流分配及过流保护规格。"
+      ]
+    },
+    {
+      "id": "eq-通用-600a-dist-box-3-phase-600a-灯光器材",
+      "name": "三相配电箱 600 A",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补输入电压、相数、输入连接器与各路输出连接器规格。",
+        "需补各输出路数/额定电流分配及过流保护规格。"
+      ]
+    },
+    {
+      "id": "eq-通用-600a-dist-box-3-phase-l-600a-灯光器材",
+      "name": "三相配电箱 600 A（大号）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "source-unavailable",
+      "missing": [
+        "原单未标明其余配置"
+      ]
+    },
+    {
       "id": "eq-通用-gel-frame-ear-extensions-of-3-灯光器材",
-      "name": "色纸框耳延长杆 of 3",
+      "name": "色纸框耳延长杆（3 件套，猪耙）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -7825,6 +8041,17 @@
       ]
     },
     {
+      "id": "eq-通用-pipe-cross-bracket-for-1-1-2-012-2230-灯光器材",
+      "name": "十字管通 1-1/2\" #012-2230",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
       "id": "eq-通用-束光筒-灯光器材",
       "name": "束光筒",
       "category": "灯光器材",
@@ -7834,6 +8061,17 @@
         "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
         "需补光源色温/光谱或显色参数。",
         "需补照度/光通量、测量距离及附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-over-under-pipe-bracket-1-1-2-012-2238-灯光器材",
+      "name": "双向管通 1-1/2\" #012-2238",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
       ]
     },
     {
@@ -7904,6 +8142,28 @@
       ]
     },
     {
+      "id": "eq-通用-baby-triple-header-019-3405-灯光器材",
+      "name": "小三头灯支架（Baby #019-3405）",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-mini-safe-stand-hb120-灯光器材",
+      "name": "小型重型摇腿 HB120",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全承载、最低/最高工作高度与收纳高度。",
+        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
+      ]
+    },
+    {
       "id": "eq-通用-swivelling-clamp-灯光器材",
       "name": "旋转夹",
       "category": "灯光器材",
@@ -7916,7 +8176,7 @@
     },
     {
       "id": "eq-通用-walk-up-scaffold-灯光器材",
-      "name": "移动脚手架",
+      "name": "移动脚手架（灯光用，高台）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -7927,8 +8187,63 @@
       ]
     },
     {
+      "id": "eq-通用-12-x-12-mathflector-silver-灯光器材",
+      "name": "银色反光布 12×12 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
+      "id": "eq-通用-20-x-20-mathflector-silver-灯光器材",
+      "name": "银色反光布 20×20 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
+      "id": "eq-通用-6-x-6-mathflector-silver-灯光器材",
+      "name": "银色反光布 6×6 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
+      "id": "eq-通用-8-x-8-mathflector-silver-灯光器材",
+      "name": "银色反光布 8×8 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需确认附件准确类型和材料/织法。",
+        "需补实物透射/反射或减光等级（数值或厂商分级），以及对应框架固定方式。"
+      ]
+    },
+    {
       "id": "eq-通用-hanging-clamp-heavy-duty-灯光器材",
       "name": "重型悬挂夹",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补额定安全工作载荷及夹口/可夹持直径范围。",
+        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
+      ]
+    },
+    {
+      "id": "eq-通用-pipe-wall-spreader-kit-for-1-1-2-016-4060-灯光器材",
+      "name": "组合墙撑器（适配 1½ 英寸管，#016-4060）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -7950,18 +8265,7 @@
     },
     {
       "id": "eq-通用-baby-drop-down-pin-灯光器材",
-      "name": "Baby Drop Down Pin",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-baby-triple-header-019-3405-灯光器材",
-      "name": "Baby Triple Header #019-3405",
+      "name": "Baby 多角度转接头",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8004,18 +8308,6 @@
       ]
     },
     {
-      "id": "eq-通用-cutter-cart-灯光器材",
-      "name": "Cutter Cart",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补能唯一对应实物/灯头配置的额定功率及电源/镇流器要求。",
-        "需补光源色温/光谱或显色参数。",
-        "需补照度/光通量、测量距离及附件/光学条件。"
-      ]
-    },
-    {
       "id": "eq-通用-diy-hanging-cage-灯光器材",
       "name": "DIY Hanging Cage",
       "category": "灯光器材",
@@ -8029,7 +8321,7 @@
     },
     {
       "id": "eq-通用-dmx512-5-pin-signal-wire-5-灯光器材",
-      "name": "DMX512 5-pin signal wire 5",
+      "name": "DMX512 五针信号线",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8040,7 +8332,7 @@
     },
     {
       "id": "eq-通用-dmx512-distributor-灯光器材",
-      "name": "DMX512 Distributor",
+      "name": "DMX512 信号分配器",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8096,7 +8388,7 @@
     },
     {
       "id": "eq-通用-junior-drop-down-pin-灯光器材",
-      "name": "Junior Drop Down Pin",
+      "name": "Junior 多角度转接头（母头）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8117,20 +8409,8 @@
       ]
     },
     {
-      "id": "eq-通用-led-55cm-灯光器材",
-      "name": "LED 55cm",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补厂商确认的实际额定输入功率和供电范围。",
-        "需补可调色域/色温与CRI/TLCI等色彩指标。",
-        "需补厂商照度/光通量及测量距离、附件/光学条件。"
-      ]
-    },
-    {
       "id": "eq-通用-led-air-column-lamp-4-灯光器材",
-      "name": "LED Air Column Lamp 4",
+      "name": "LED 气柱灯 4 尺",
       "category": "灯光器材",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -8142,7 +8422,19 @@
     },
     {
       "id": "eq-通用-led-air-column-lamp-8-灯光器材",
-      "name": "LED Air Column Lamp 8",
+      "name": "LED 气柱灯 8 尺",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "需补厂商确认的实际额定输入功率和供电范围。",
+        "需补可调色域/色温与CRI/TLCI等色彩指标。",
+        "需补厂商照度/光通量及测量距离、附件/光学条件。"
+      ]
+    },
+    {
+      "id": "eq-通用-led-55cm-灯光器材",
+      "name": "LED 圆灯（55 cm）",
       "category": "灯光器材",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -8177,20 +8469,8 @@
       ]
     },
     {
-      "id": "eq-通用-led-lite-灯光器材",
-      "name": "LED LITE 利帅 S30-C 荧光板",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补厂商确认的实际额定输入功率和供电范围。",
-        "需补可调色域/色温与CRI/TLCI等色彩指标。",
-        "需补厂商照度/光通量及测量距离、附件/光学条件。"
-      ]
-    },
-    {
       "id": "eq-通用-led-rgb-4ft-4-灯光器材",
-      "name": "LED RGB 4ft 4",
+      "name": "LED RGB 灯管 4 英尺",
       "category": "灯光器材",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -8202,55 +8482,7 @@
     },
     {
       "id": "eq-通用-led-rgb-8ft-8-灯光器材",
-      "name": "LED RGB 8ft 8",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补厂商确认的实际额定输入功率和供电范围。",
-        "需补可调色域/色温与CRI/TLCI等色彩指标。",
-        "需补厂商照度/光通量及测量距离、附件/光学条件。"
-      ]
-    },
-    {
-      "id": "eq-通用-led-rx-12td-灯光器材",
-      "name": "LED RX-12TD",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补厂商确认的实际额定输入功率和供电范围。",
-        "需补可调色域/色温与CRI/TLCI等色彩指标。",
-        "需补厂商照度/光通量及测量距离、附件/光学条件。"
-      ]
-    },
-    {
-      "id": "eq-通用-led-rx-18tdx-灯光器材",
-      "name": "LED RX-18TDX",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补厂商确认的实际额定输入功率和供电范围。",
-        "需补可调色域/色温与CRI/TLCI等色彩指标。",
-        "需补厂商照度/光通量及测量距离、附件/光学条件。"
-      ]
-    },
-    {
-      "id": "eq-通用-led-rx-24tdx-灯光器材",
-      "name": "LED RX-24TDX",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补厂商确认的实际额定输入功率和供电范围。",
-        "需补可调色域/色温与CRI/TLCI等色彩指标。",
-        "需补厂商照度/光通量及测量距离、附件/光学条件。"
-      ]
-    },
-    {
-      "id": "eq-通用-led-rx-36tdx-灯光器材",
-      "name": "LED RX-36TDX",
+      "name": "LED RGB 灯管 8 英尺",
       "category": "灯光器材",
       "confirmedMetrics": 1,
       "reviewStatus": "identity-required",
@@ -8285,60 +8517,6 @@
       ]
     },
     {
-      "id": "eq-arri-lightstar-arri-24kw-fresnel-灯光器材",
-      "name": "Lightstar / ARRI 24kW Fresnel",
-      "category": "灯光器材",
-      "confirmedMetrics": 2,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
-      ]
-    },
-    {
-      "id": "eq-通用-low-boy-combo-stand-a1020-灯光器材",
-      "name": "Low Boy Combo Stand #A1020",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全承载、最低/最高工作高度与收纳高度。",
-        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
-      ]
-    },
-    {
-      "id": "eq-通用-lr-offset-arm-灯光器材",
-      "name": "Lr. Offset Arm",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-mega-boom-灯光器材",
-      "name": "Mega Boom",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-mini-safe-stand-hb120-灯光器材",
-      "name": "Mini Safe Stand #HB120",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全承载、最低/最高工作高度与收纳高度。",
-        "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
-      ]
-    },
-    {
       "id": "eq-通用-moon-light-灯光器材",
       "name": "Moon Light 月亮灯架套件",
       "category": "灯光器材",
@@ -8347,116 +8525,6 @@
       "missing": [
         "需补额定安全承载、最低/最高工作高度与收纳高度。",
         "需确认灯头/接收器尺寸和脚架/立柱接口标准。"
-      ]
-    },
-    {
-      "id": "eq-通用-over-under-pipe-bracket-1-1-2-012-2238-灯光器材",
-      "name": "Over & Under Pipe Bracket 1-1/2\" #012-2238",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-frame-corner-for-1-1-2-010-2028-灯光器材",
-      "name": "Pipe 框架 Corner for 1-1/2\" #010-2028",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-frame-corner-for-1-1-2-w-brace-010-2032-灯光器材",
-      "name": "Pipe 框架 Corner for 1-1/2\" w/Brace #010-2032",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-frame-sleeve-for-1-1-2-010-2030-灯光器材",
-      "name": "Pipe 框架 Sleeve for 1-1/2\" #010-2030",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-boom-kit-comp-1-1-4-015-2805-灯光器材",
-      "name": "Pipe Boom Kit Comp 1-1/4\" #015-2805",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-cross-bracket-for-1-1-2-012-2230-灯光器材",
-      "name": "Pipe Cross Bracket for 1-1/2\" #012-2230",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-flange-base-for-1-1-2-012-2218-灯光器材",
-      "name": "Pipe Flange Base For 1-1/2\" #012-2218",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-tee-receiver-bracket-1-1-2-015-2840-灯光器材",
-      "name": "Pipe Tee Receiver Bracket 1-1/2\" #015-2840",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-vertical-truss-corner-bracket-for-1-1-2-014-2640-灯光器材",
-      "name": "Pipe Vertical 桁架 Corner Bracket For 1-1/2\" #014-2640",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-pipe-wall-spreader-kit-for-1-1-2-016-4060-灯光器材",
-      "name": "Pipe Wall 脚架撑杆 Kit for 1/1-2\" #016-4060",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
       ]
     },
     {
@@ -8495,17 +8563,6 @@
     {
       "id": "eq-通用-swivel-cheeseboro-clamp-021-3800-灯光器材",
       "name": "Swivel Cheeseboro Clamp #021-3800",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "需补额定安全工作载荷及夹口/可夹持直径范围。",
-        "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-通用-triple-header-019-3405-灯光器材",
-      "name": "Triple Header #019-3405",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8563,37 +8620,37 @@
     },
     {
       "id": "eq-astera-astera-titan-2ft-tube-灯光器材",
-      "name": "Astera TITAN 2FT TUBE(",
+      "name": "Astera 灯管 2 ft（8 支装）",
       "category": "灯光器材",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+        "灯管具体型号未指定，不补造功率。"
       ]
     },
     {
       "id": "eq-astera-astera-titan-4ft-tube-灯光器材",
-      "name": "Astera TITAN 4FT TUBE(",
+      "name": "Astera 灯管 4 ft（8 支装）",
       "category": "灯光器材",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+        "灯管具体型号未指定，不补造功率。"
       ]
     },
     {
       "id": "eq-astera-astera-titan-8ft-tube-灯光器材",
-      "name": "Astera TITAN 8FT TUBE(",
+      "name": "Astera 灯管 8 ft（4 支装）",
       "category": "灯光器材",
-      "confirmedMetrics": 0,
+      "confirmedMetrics": 2,
       "reviewStatus": "identity-required",
       "missing": [
-        "库存名称不足以确认滤镜的完整系列/光学版本、制造代际或实际安装规格；需补实物标签、完整型号或配置。"
+        "灯管具体型号未指定，不补造功率。"
       ]
     },
     {
       "id": "eq-astera-astera-wireless-system-灯光器材",
-      "name": "Astera WIRELESS SYSTEM",
+      "name": "Astera 无线控制盒（库存称泰坦）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8616,7 +8673,7 @@
     },
     {
       "id": "eq-century-century-stand-20-灯光器材",
-      "name": "Century Stand 20\"",
+      "name": "魔术腿 Century Stand 20″",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8627,7 +8684,7 @@
     },
     {
       "id": "eq-century-century-stand-40-灯光器材",
-      "name": "Century Stand 40\"",
+      "name": "魔术腿 Century Stand 40″",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8638,7 +8695,7 @@
     },
     {
       "id": "eq-century-century-stand-cart-灯光器材",
-      "name": "Century Stand Cart",
+      "name": "C 型灯架推车（魔术腿车）",
       "category": "灯光器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -8668,16 +8725,6 @@
       "missing": [
         "需补额定安全工作载荷及夹口/可夹持直径范围。",
         "需确认接收器、销钉或螺纹接口尺寸/标准及可调行程。"
-      ]
-    },
-    {
-      "id": "eq-lightstar-lightstar-luxed-1-led-灯光器材",
-      "name": "Lightstar - LUXED 1 LED",
-      "category": "灯光器材",
-      "confirmedMetrics": 1,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "名称只有LUXED及头数/LED/RGB字样，未标明旧款LUXED、LUXED-P或LUXED-PRO代际；各代光源、功率、色温和控制规格不同，无法可靠选定可共用的系列参数。"
       ]
     },
     {
@@ -8801,16 +8848,6 @@
       ]
     },
     {
-      "id": "eq-lightstar-lightstar-4-8-bank-4-灯光器材",
-      "name": "Lightstar 4’ 8 Bank 4",
-      "category": "灯光器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        "库存名称只有Lightstar品牌和功率/俗称（如Blonde、Redhead、Fresnel或4/8 Bank），缺少原厂系列、灯泡类型、光学版本及铭牌型号；该功率或俗称不能唯一对应厂商产品，无法据此选取共同规格。"
-      ]
-    },
-    {
       "id": "eq-lightstar-lightstar-5kw-fresnel-灯光器材",
       "name": "Lightstar 5KW Fresnel",
       "category": "灯光器材",
@@ -8835,6 +8872,16 @@
       "name": "Lightstar 800W Redhead",
       "category": "灯光器材",
       "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "库存名称只有Lightstar品牌和功率/俗称（如Blonde、Redhead、Fresnel或4/8 Bank），缺少原厂系列、灯泡类型、光学版本及铭牌型号；该功率或俗称不能唯一对应厂商产品，无法据此选取共同规格。"
+      ]
+    },
+    {
+      "id": "eq-lightstar-lightstar-4-8-bank-4-灯光器材",
+      "name": "Lightstar 排灯 4 尺 8 排",
+      "category": "灯光器材",
+      "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
       "missing": [
         "库存名称只有Lightstar品牌和功率/俗称（如Blonde、Redhead、Fresnel或4/8 Bank），缺少原厂系列、灯泡类型、光学版本及铭牌型号；该功率或俗称不能唯一对应厂商产品，无法据此选取共同规格。"
@@ -8868,6 +8915,16 @@
       "reviewStatus": "identity-required",
       "missing": [
         "库存标为Lightstar，JEM Studio原厂JEM BALL资料不能证明是同一厂牌和灯罩配置；保留已知规格，待确认实物系列。"
+      ]
+    },
+    {
+      "id": "eq-lightstar-lightstar-luxed-1-led-灯光器材",
+      "name": "Lightstar LUXED 1 LED",
+      "category": "灯光器材",
+      "confirmedMetrics": 1,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "名称只有LUXED及头数/LED/RGB字样，未标明旧款LUXED、LUXED-P或LUXED-PRO代际；各代光源、功率、色温和控制规格不同，无法可靠选定可共用的系列参数。"
       ]
     },
     {
@@ -8995,21 +9052,8 @@
       ]
     },
     {
-      "id": "eq-通用-录音机-h6n-录音器材",
-      "name": "录音机 · H6N",
-      "category": "录音器材",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "H6N不是可确认的厂商型号，无法判断是H6、H6essential或其他设备；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
-      "id": "audio-timecode-unspecified",
-      "name": "时码器",
+      "id": "eq-sony-索尼-罗德机头麦-录音器材",
+      "name": "机头麦克风（原单标注索尼 / 罗德）",
       "category": "录音器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -9021,8 +9065,8 @@
       ]
     },
     {
-      "id": "eq-sony-索尼-罗德机头麦-录音器材",
-      "name": "索尼 / 罗德机头麦",
+      "id": "audio-timecode-unspecified",
+      "name": "时码器",
       "category": "录音器材",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",
@@ -9044,6 +9088,16 @@
           "field": "未确认的技术指标",
           "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
         }
+      ]
+    },
+    {
+      "id": "eq-sounddevices-sounddevices-摄影机附件",
+      "name": "Sound Devices 录音机",
+      "category": "录音器材",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        "Sound Devices官方产品系列包含多款便携录音机/混录机；库存仅写品牌，未注明型号，无法据此确定通道数、记录介质或接口。需型号铭牌。"
       ]
     },
     {
@@ -9203,19 +9257,6 @@
       ]
     },
     {
-      "id": "eq-通用-小米对讲机-其他",
-      "name": "小米对讲机",
-      "category": "其他",
-      "confirmedMetrics": 0,
-      "reviewStatus": "identity-required",
-      "missing": [
-        {
-          "field": "未确认的技术指标",
-          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
-        }
-      ]
-    },
-    {
       "id": "eq-通用-烟机-其他",
       "name": "烟机",
       "category": "其他",
@@ -9229,8 +9270,47 @@
       ]
     },
     {
-      "id": "other-nbox-unspecified",
-      "name": "阅流 NBOX 云监看",
+      "id": "eq-通用-interphone-监看",
+      "name": "Interphone",
+      "category": "其他",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
+      "id": "eq-通用-小米对讲机-其他",
+      "name": "小米 对讲机",
+      "category": "其他",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
+      "id": "eq-通用-eartec-real-time-walkie-talkie-监看",
+      "name": "Eartec Real-time walkie-talkie",
+      "category": "其他",
+      "confirmedMetrics": 0,
+      "reviewStatus": "identity-required",
+      "missing": [
+        {
+          "field": "未确认的技术指标",
+          "reason": "库存缺少可辨识的完整型号、系列或配置，现有名称只支持已列明的指标；保留记录并显示规格待确认。"
+        }
+      ]
+    },
+    {
+      "id": "eq-通用-hme-real-time-walkie-talkie-监看",
+      "name": "HME Real-time walkie-talkie",
       "category": "其他",
       "confirmedMetrics": 0,
       "reviewStatus": "identity-required",

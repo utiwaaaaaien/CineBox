@@ -24,7 +24,7 @@ export function historyCapacityError(current: object, incoming: object, limit: n
   const currentIds = Object.keys(current);
   const total = new Set([...currentIds, ...Object.keys(incoming)]).size;
   return total > limit && total > currentIds.length
-    ? `历史项目存档不能超过 ${limit} 个，本次操作会产生 ${total} 个。请先导出备份并整理历史存档。`
+    ? `项目模板存档不能超过 ${limit} 个，本次操作会产生 ${total} 个。请先导出备份并整理模板。`
     : null;
 }
 
@@ -52,6 +52,7 @@ export type ProjectKitItem<Category extends string = string> = {
   status?: ProjectKitStatus;
   custom?: ProjectCustomEquipment<Category>;
   nameOverride?: string;
+  reviewedVariantId?: string;
   userAdjusted?: boolean;
   draft?: boolean;
 };
@@ -224,6 +225,7 @@ export function sanitizeKitItems<Category extends string>(
       status,
       custom,
       ...(nameOverride ? { nameOverride } : {}),
+      ...(knownEquipment && candidate.reviewedVariantId === id ? { reviewedVariantId: id } : {}),
       userAdjusted: candidate.userAdjusted === true || undefined,
       ...(custom && !custom.name.trim() ? { draft: true } : {}),
     });

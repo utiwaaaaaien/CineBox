@@ -27,6 +27,7 @@ const seriesRules: SeriesRule[] = [
   { category: "镜头", match: /signature prime/i, name: "Signature Prime" },
   { category: "镜头", match: /signature zoom/i, name: "Signature Zoom" },
   { category: "镜头", match: /ultra prime/i, name: "Ultra Prime" },
+  { category: "镜头", match: /alura extender/i, name: "Alura Extender" },
   { category: "镜头", match: /(?:fujinon )?alura/i, name: "Alura Zoom" },
   { category: "镜头", match: /atlas.*orion|orion.*atlas/i, name: "Orion Anamorphic" },
   { category: "镜头", match: /atlas.*mercury|mercury.*atlas/i, name: "Mercury Anamorphic" },
@@ -81,21 +82,25 @@ const seriesRules: SeriesRule[] = [
   { category: "监看", match: /vaxis.*(?:storm|暴风)/i, name: "暴风" },
 ];
 
-function slug(value: string) {
-  return value
-    .toLowerCase()
-    .normalize("NFKD")
-    .replace(/[^a-z0-9\u4e00-\u9fff]+/g, "-")
-    .replace(/^-|-$/g, "");
+function selectionSeries(item: CanonicalEquipmentRecord) {
+  // An inventory alias can mention a related lens or a kit. Never let that
+  // override an explicit optical series (e.g. Master Macro or Radiance).
+  const series = item.series?.trim();
+  if (item.category === "镜头" && series) {
+    if (item.brand === "Angénieux" && /^Type EZ-\d/.test(series)) return "Type EZ";
+    if (item.brand === "NiSi" && item.name.includes("特调")) return "雅典娜 特调版";
+    if (item.brand === "Cooke" && series === "Anamorphic/i" && /\bSF\b/.test(item.name)) return "Anamorphic/i SF";
+    return series;
+  }
+  const rule = seriesRules.find(candidate => candidate.category === item.category && candidate.match.test(item.name));
+  return rule?.name || series;
 }
 
 export function buildEquipmentSeries(items: readonly CanonicalEquipmentRecord[]): EquipmentSeries[] {
   const groups = new Map<string, EquipmentSeries>();
 
   for (const item of items) {
-    const haystack = `${item.name} ${(item.aliases ?? []).join(" ")}`;
-    const rule = seriesRules.find((candidate) => candidate.category === item.category && candidate.match.test(haystack));
-    const name = (item.id.startsWith("v63-") && item.series) || rule?.name;
+    const name = selectionSeries(item);
     if (!name) continue;
 
     const key = `${item.category}:${item.brand}:${name}`;
@@ -103,7 +108,7 @@ export function buildEquipmentSeries(items: readonly CanonicalEquipmentRecord[])
     if (current) current.items.push(item);
     else {
       groups.set(key, {
-        id: slug(key),
+        id: key,
         name,
         brand: item.brand,
         category: item.category,

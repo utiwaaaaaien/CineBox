@@ -2534,12 +2534,7 @@
       ],
       "missing": [],
       "checkedAt": "2026-10-17",
-      "seriesLabel": "ATOMOS Ninja / Shinobi机顶监视器系列",
-      "displayName": {
-        "value": "ATOMOS 机顶监视器（阿童木小监）",
-        "source": "https://www.atomos.com/get-prepped-for-post-with-atomos/",
-        "reason": "库存品牌或系列别名规范显示，保持旧ID与型号未定身份"
-      }
+      "seriesLabel": "ATOMOS Ninja / Shinobi机顶监视器系列"
     },
     {
       "id": "eq-通用-french-flag-w-arm-监看",

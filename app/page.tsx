@@ -7,6 +7,7 @@ import { canonicalEquipment, publishedEquipment, canonicalBrandLabels, canonical
 import { equipmentCardData } from "./equipment-card-data.generated";
 import { historyCameraModel } from "./history-camera";
 import { resolveCatalogId, migrateCatalogProjects, migrateCatalogHistory } from "./catalog-identity";
+import { explicitVariant, variantReview } from "./catalog-variants";
 import { buildEquipmentSeries, type EquipmentSeries } from "./equipment-series";
 import { buildCameraSystemChecks, type CameraSystemCheck, type RuleAddition } from "./camera-system-rules";
 import { useProjectAutosave, readProjectAutosave } from "./use-project-autosave";
@@ -15,14 +16,16 @@ import { appVersion, releaseNotes } from "./release";
 import { SpecField } from "./spec-field";
 import { resolutionOptions, aspectRatioOptions, projectFpsOptions, highSpeedFpsOptions } from "./project-specs";
 import { CatalogChoice, type CatalogOption } from "./catalog-choice";
+import { WrappingSelect } from "./wrapping-select";
 import { ActionMenu } from "./action-menu";
 import { brandMenuLabels } from "./catalog-brands";
 import { categoryBrands, filterCatalog, copyHistoricalKit, basicSystemProject } from "./direct-selection";
 import { createCustomKitRow, updateCustomKitRow, isBlankCustomKitItem, applyEquipmentSuggestion } from "./custom-equipment";
 import { EquipmentNameInput } from "./equipment-name-input";
 import { KitNameField, KitQuantityInput } from "./kit-fields";
-import { createEquipmentMatcher } from "./equipment-search";
-import { formatShootRange, safeExcelFileName, type ExcelExportGroup } from "./excel-export";
+import { catalogSections, selectionCatalog, facetOptions, matchesFacets, primaryUse, replacementOptions, type FacetSelection } from "./catalog-browse";
+import { SeriesSelection } from "./series-selection";
+import { buildEquipmentWorkbook, equipmentFont, formatShootRange, safeExcelFileName, type ExcelExportGroup } from "./excel-export";
 import type { KitDocumentFormat } from "./kit-document-export";
 import {
   analyzeHistoryProjectText,
@@ -215,11 +218,9 @@ const categories: EquipmentCategory[] = [
   "其他",
 ];
 
-const equipment: Equipment[] = publishedEquipment.map(item => ({
-  ...item,
-  aliases: [...(item.aliases ?? []), equipmentCardData[item.id]?.name || item.name],
-}));
+const equipment: Equipment[] = selectionCatalog(publishedEquipment);
 const equipmentMap = new Map(canonicalEquipment.map((item) => [item.id, item]));
+for (const item of equipment) equipmentMap.set(item.id, item);
 for (const [oldId, newId] of Object.entries(canonicalEquipmentRedirects)) {
   const item = equipmentMap.get(newId);
   if (item) equipmentMap.set(oldId, item);
@@ -619,9 +620,13 @@ export default function Home() {
   const [brand, setBrand] = useState("全部");
   const [namingFilter, setNamingFilter] = useState("全部");
   const [visibleCount, setVisibleCount] = useState(72);
+  const [facets, setFacets] = useState<FacetSelection>({});
+  const [showFilters, setShowFilters] = useState(false);
+  const [customFormOpen, setCustomFormOpen] = useState(false);
   const [seriesId, setSeriesId] = useState("");
   const [editingBasics, setEditingBasics] = useState(false);
   const [kitHistories, setKitHistories] = useState<Record<string, KitHistory<EquipmentCategory>>>({});
+  const swapPreviewRef = useRef<HTMLDivElement>(null);
   const [swapPreview, setSwapPreview] = useState<{ rows: KitItem[]; name: string } | null>(null);
   const [projectFilter, setProjectFilter] = useState<"all" | "active" | "archived">("active");
   const [projectQuery, setProjectQuery] = useState("");
@@ -639,6 +644,7 @@ export default function Home() {
   const [customSuggestionId, setCustomSuggestionId] = useState<string | null>(null);
   const [toast, setToast] = useState("");
   const [swapTargetId, setSwapTargetId] = useState<string | null>(null);
+  const [swapLimit, setSwapLimit] = useState(24);
   const [swapQuery, setSwapQuery] = useState("");
   const swapComposing = useRef(false);
   const [swapCustom, setSwapCustom] = useState<CustomEquipment | null>(null);
@@ -759,10 +765,10 @@ export default function Home() {
         (value) => sanitizeHistoryOverrides(migrateCatalogHistory(value), builtInHistoryProfileIds, equipmentIds),
         recoverySnapshotRef.current);
       setHistoryOverrides(result.value);
-      if (result.recovered && !recoverySnapshotRef.current) setToast("历史项目记录不可用，已从自动存档恢复");
-      if (result.failed) setToast("历史项目读取失败，请检查浏览器存储权限或导入备份");
+      if (result.recovered && !recoverySnapshotRef.current) setToast("项目模板记录不可用，已从自动存档恢复");
+      if (result.failed) setToast("项目模板读取失败，请检查浏览器存储权限或导入备份");
     } catch {
-      setToast("历史项目读取失败，请检查浏览器存储权限或导入备份");
+      setToast("项目模板读取失败，请检查浏览器存储权限或导入备份");
     }
     setHistoryOverridesHydrated(true);
   }, []);
@@ -785,7 +791,7 @@ export default function Home() {
     try {
       window.localStorage.setItem("cinbox-history-overrides-v1", JSON.stringify(historyOverrides));
     } catch {
-      const timer = window.setTimeout(() => setToast("历史项目保存失败：当前设备存储空间不足"), 0);
+      const timer = window.setTimeout(() => setToast("当前设备存储空间不足，项目模板保存失败"), 0);
       return () => window.clearTimeout(timer);
     }
   }, [historyOverrides, historyOverridesHydrated]);
@@ -797,6 +803,10 @@ export default function Home() {
   }, [toast]);
 
   useEffect(() => {
+    if (swapPreview) swapPreviewRef.current?.focus({ preventScroll: true });
+  }, [swapPreview]);
+
+  useEffect(() => {
     if (!modalOpen) return;
     const previousOverflow = document.body.style.overflow;
     const previousFocus = dialogTriggerRef.current ?? document.activeElement as HTMLElement | null;
@@ -806,6 +816,8 @@ export default function Home() {
     ) ?? []).filter((element) => element.getClientRects().length > 0);
     if (dialog && !dialog.contains(document.activeElement)) focusable()[0]?.focus();
     const closeOnEscape = (event: KeyboardEvent) => {
+      // The picker handles Escape and Tab before the surrounding dialog.
+      if (event.defaultPrevented || (CSS.supports("selector(select:open)") && dialog?.querySelector("select:open"))) return;
       if (event.key === "Escape") {
         setSwapTargetId(null);
         setHistoryPreview(null);
@@ -838,40 +850,48 @@ export default function Home() {
   }, [activeProjectId, selectingForProject, view]);
 
   const menuLabels = useMemo(() => brandMenuLabels(equipment), []);
-  const brandOptions = useMemo(() => categoryBrands(equipment, category, menuLabels).map((name) => ({
-    value: name, label: name === "全部" ? "全部品牌" : menuLabels[name] ?? name,
-  })), [category, menuLabels]);
-  const filteredEquipment = useMemo(
-    () => filterCatalog(equipment, { category, brand, query, namingFilter }),
-    [brand, category, query, namingFilter],
-  );
-
-  const filteredSeries = useMemo(() => {
-    const resultIds = new Set(filteredEquipment.map((item) => item.id));
-    return equipmentSeries.map(series => namingFilter === "全部" ? series : {
-      ...series, items: series.items.filter(item => namingFilter === "official-model" ? item.brand !== "通用" : item.brand === "通用"),
-    }).filter((series) =>
-      (category === "全部" || series.category === category) &&
-      (brand === "全部" || series.brand === brand) &&
-      series.items.length > 0 &&
-      (series.id === seriesId || series.items.some((item) => resultIds.has(item.id))),
-    );
-  }, [brand, category, filteredEquipment, namingFilter, seriesId]);
+  const queryResults = useMemo(() => filterCatalog(equipment, { category, brand: "全部", query, namingFilter }),
+    [category, query, namingFilter]);
+  const byFacet = useMemo(() => queryResults.filter(item => matchesFacets(item, facets)), [queryResults, facets]);
+  const brandOptions = useMemo(() => {
+    const brands = categoryBrands(byFacet, category, menuLabels);
+    if (!brands.includes(brand)) brands.splice(1, 0, brand);
+    return brands.map(value => ({ value, label: value === "全部" ? "全部品牌" : menuLabels[value] ?? value }));
+  }, [byFacet, category, brand, menuLabels]);
   const seriesOptions = useMemo<CatalogOption[]>(() => {
-    const nameCounts = new Map<string, number>();
-    for (const { name } of filteredSeries) nameCounts.set(name, (nameCounts.get(name) ?? 0) + 1);
-    return [{ value: "", label: "全部系列" }, ...filteredSeries.map((series) => ({
-      value: series.id,
-      label: (nameCounts.get(series.name) ?? 0) > 1 ? `${series.brand} · ${series.name}` : series.name,
+    const ids = new Set(byFacet.filter(item => brand === "全部" || item.brand === brand).map(item => item.id));
+    const matches = equipmentSeries.filter(group => group.id === seriesId || group.items.some(item => ids.has(item.id)));
+    return [{ value: "", label: "全部系列" }, ...matches.map(group => ({
+      value: group.id,
+      label: brand === "全部" ? group.brand + " · " + group.name : group.name,
     }))];
-  }, [filteredSeries]);
-  const activeSeries = browsingEquipment ? filteredSeries.find((series) => series.id === seriesId) : undefined;
-  const equipmentResults = useMemo(() => {
-    if (!activeSeries) return filteredEquipment;
-    const ids = new Set(activeSeries.items.map((item) => item.id));
-    return filteredEquipment.filter((item) => ids.has(item.id));
-  }, [activeSeries, filteredEquipment]);
-  const seriesItemsToAdd = activeSeries?.items.filter((item) => !kit.some((row) => row.id === item.id)).length ?? 0;
+  }, [brand, byFacet, seriesId]);
+  const activeSeries = equipmentSeries.find(group => group.id === seriesId);
+  const scope = useMemo(() => {
+    const ids = activeSeries && new Set(activeSeries.items.map(item => item.id));
+    return queryResults.filter(item => (brand === "全部" || item.brand === brand) && (!ids || ids.has(item.id)));
+  }, [queryResults, brand, activeSeries]);
+  const facetGroups = useMemo(() => category === "全部" ? [] : facetOptions(scope, facets).filter(group =>
+    group.key !== "原镜品牌" || brand === "Ying Ding" || facets.配置 === "改装" || facets.原镜品牌),
+    [category, scope, facets, brand]);
+  const equipmentResults = useMemo(() => scope.filter(item => matchesFacets(item, facets)), [scope, facets]);
+  const sections = useMemo(() => catalogSections(equipmentResults, Boolean(query.trim())), [equipmentResults, query]);
+  const availableSeriesItems = activeSeries ? equipmentResults.filter(item => !kit.some(row => row.id === item.id)) : [];
+
+  function chooseCategory(next: typeof category) {
+    setCategory(next);
+    setBrand("全部");
+    setSeriesId("");
+    setFacets({});
+    setVisibleCount(72);
+  }
+
+  function resetCatalog(keepQuery = false) {
+    chooseCategory("全部");
+    setShowFilters(false);
+    setNamingFilter("全部");
+    if (!keepQuery) setQuery("");
+  }
 
   const groupedKit = useMemo(
     () =>
@@ -904,25 +924,8 @@ export default function Home() {
   const missingSystemChecks = systemChecks.filter((check) => check.missing.length);
   const swapTarget = kit.find((row) => row.id === swapTargetId);
   const swapTargetItem = swapTarget ? resolveKitEquipment(swapTarget) : undefined;
-  const swapCategory = swapTargetItem?.category;
-  const swapSubcategory = swapTargetItem?.subcategory;
-  const swapBrand = swapTargetItem?.brand;
-  const swapCostTier = swapTargetItem?.costTier ?? 3;
-  const swapCandidates = (() => {
-    if (!swapCategory) return [];
-    const normalized = swapQuery.trim();
-    const existing = new Set(kit.map((row) => row.id));
-    return equipment
-      .filter((item) => item.category === swapCategory && !existing.has(item.id))
-      .filter(createEquipmentMatcher(normalized))
-      .filter((item) => normalized || swapScope === "all" || (swapScope === "brand" ? item.brand === swapBrand : item.subcategory === swapSubcategory || item.brand === swapBrand))
-      .sort((left, right) => {
-        const leftScore = (left.subcategory === swapSubcategory ? 10 : 0) + (left.brand === swapBrand ? 4 : 0) - Math.abs(left.costTier - swapCostTier);
-        const rightScore = (right.subcategory === swapSubcategory ? 10 : 0) + (right.brand === swapBrand ? 4 : 0) - Math.abs(right.costTier - swapCostTier);
-        return rightScore - leftScore || left.name.localeCompare(right.name, "zh-CN");
-      })
-      .slice(0, swapScope === "all" || normalized ? 24 : 12);
-  })();
+  const swapCandidates = swapTargetItem ? replacementOptions(equipment, equipmentById(swapTargetItem.id),
+    swapTargetItem, new Set(kit.map(row => row.id)), swapQuery, swapScope) : [];
   const filteredProjects = useMemo(() => {
     const normalized = projectQuery.trim().toLowerCase();
     return projects
@@ -1027,7 +1030,7 @@ export default function Home() {
       setHistoryOverrides((current) => ({ ...current, [historyPreview.targetId]: replacement }));
     }
     setHistoryPreview(null);
-    setToast(`${isImportedHistoryId(replacement.id) && !historyOverrides[replacement.id] ? "已新增历史项目" : "已替换"}：${historyProjectName(replacement)}`);
+    setToast(`${isImportedHistoryId(replacement.id) && !historyOverrides[replacement.id] ? "已新增项目模板" : "已替换"}：${historyProjectName(replacement)}`);
   }
 
   function restoreBuiltInHistoryProject(targetId: string) {
@@ -1038,7 +1041,7 @@ export default function Home() {
       return next;
     });
     setHistoryPreview(builtIn ? { targetId, profile: builtIn, mode: "view" } : null);
-    setToast("已恢复内置历史项目");
+    setToast("已恢复内置模板");
   }
 
   const currentHistory = Object.hasOwn(kitHistories, activeProjectId) ? kitHistories[activeProjectId] : { past: [], future: [] };
@@ -1090,7 +1093,7 @@ export default function Home() {
     }
     if (!activeProject?.basicInfoConfirmed) {
       setQuery(equipmentById(id)?.name || "");
-      setCategory("全部"); setBrand("全部"); setSeriesId("");
+      resetCatalog(true);
       openProjectSetup("请先保存当前项目的基本信息，再加入此器材");
       return;
     }
@@ -1102,7 +1105,7 @@ export default function Home() {
   function addSeriesToKit(series: EquipmentSeries) {
     if (!activeProject?.basicInfoConfirmed) { openProjectSetup("请先保存项目基本信息"); return; }
     if (!setKit((current) => addKitSelection(current, series.items.map((item) => ({ id: item.id, qty: 1, note: "", reason: `系列：${series.name}`, status: "manual" }))), `加入 ${series.name} 缺少的器材`)) return;
-    setToast(`已补入 ${series.name} 中未选的器材；原有数量和备注已保留`);
+    setToast(`已加入 ${series.name} 的 ${series.items.length} 项器材，可撤销`);
   }
 
   function projectSelect(label: string, key: keyof ProjectForm, options: string[]) {
@@ -1156,6 +1159,7 @@ export default function Home() {
     setSwapTargetId(id);
     setSwapQuery("");
     setSwapScope("recommended");
+    setSwapLimit(24);
   }
 
   function replaceWithCustom() {
@@ -1190,6 +1194,7 @@ export default function Home() {
       setKit((current) => current.map((row) => row.id === swapTarget.id ? {
         ...row,
         id: replacement.id,
+        reviewedVariantId: explicitVariant(replacement.id).reviewedVariantId,
         custom: undefined,
         nameOverride: undefined,
         status: "pending",
@@ -1356,12 +1361,9 @@ export default function Home() {
       let blob: Blob;
       let extension: KitExportFormat | "zip" = format;
       if (format === "xlsx") {
-        const [{ default: writeXlsxFile }, { buildEquipmentWorkbook }] = await Promise.all([
-          import("write-excel-file/browser"),
-          import("./excel-export"),
-        ]);
+        const { default: writeXlsxFile } = await import("write-excel-file/browser");
         const { sheets } = buildEquipmentWorkbook(project, kitDocumentGroups);
-        blob = await writeXlsxFile(sheets, { fontFamily: "Arial", fontSize: 10 }).toBlob();
+        blob = await writeXlsxFile(sheets, equipmentFont).toBlob();
       } else {
         const { buildKitDocument } = await import("./kit-document-export");
         ({ blob, extension } = await buildKitDocument(format, project, kitDocumentGroups));
@@ -1444,7 +1446,7 @@ export default function Home() {
       setHistoryOverrides((current) => ({ ...current, ...importedHistory }));
       if (imported.length) setActiveProjectId(imported[0].id);
       setView("projects");
-      const historyLabel = Object.keys(importedHistory).length ? `，含 ${Object.keys(importedHistory).length} 个自定义历史项目` : "";
+      const historyLabel = Object.keys(importedHistory).length ? `，含 ${Object.keys(importedHistory).length} 个自定义项目模板` : "";
       setToast(`已导入并合并 ${imported.length} 个项目${historyLabel}`);
     } catch {
       setToast("无法导入：请选择 CineBox 导出的项目备份");
@@ -1480,7 +1482,7 @@ export default function Home() {
     const payload = snapshot.payload;
     const restored = readProjectCollection(payload.projects);
     if (!restored) { setToast("自动存档无有效项目，请导入项目备份"); return; }
-    if (!window.confirm(`恢复 ${new Date(snapshot.savedAt).toLocaleString("zh-CN")} 的自动存档？当前项目与历史项目将替换为存档内容。`)) return;
+    if (!window.confirm(`恢复 ${new Date(snapshot.savedAt).toLocaleString("zh-CN")} 的自动存档？当前项目和项目模板将替换为存档内容。`)) return;
     setProjects(restored);
     setActiveProjectId(currentProjectId(restored, payload.activeProjectId));
     setHistoryOverrides(sanitizeHistoryOverrides(migrateCatalogHistory(payload.historyOverrides), builtInHistoryProfileIds, equipmentIds));
@@ -1548,35 +1550,44 @@ export default function Home() {
   }
 
   function renderCatalogFilters() {
-    return <div className="catalog-filters">
+    const applied = [
+      namingFilter === "全部" ? "" : namingFilter === "generic" ? "通用器材" : "指定品牌",
+      brand === "全部" ? "" : brand, activeSeries?.name, ...Object.values(facets),
+    ].filter(Boolean);
+    return <div className={showFilters ? "catalog-filters expanded" : "catalog-filters"}>
       <div className="filter-bar">
         <label className="search-field">
           <ControlIcon kind="search" />
-          <input value={query} onChange={(event) => { setQuery(event.target.value); setVisibleCount(72); }} placeholder="搜索器材，例如：索尼 24-70、阿莱 LF" aria-label="搜索器材" />
+          <input type="search" value={query} onChange={(event) => { setQuery(event.target.value); setVisibleCount(72); }} placeholder="搜索器材，如 MP35、黑柔 1/4" aria-label="搜索器材" />
         </label>
         <label className="select-field">
           <span>器材类型</span>
-          <select aria-label="器材类型" value={namingFilter} onChange={(event) => { setNamingFilter(event.target.value); setVisibleCount(72); setSeriesId(""); }}>
-            <option value="全部">全部</option><option value="official-model">品牌型号</option><option value="generic">通用器材</option>
+          <select aria-label="器材类型" value={namingFilter} onChange={(event) => { setNamingFilter(event.target.value); setBrand("全部"); setVisibleCount(72); setSeriesId(""); }}>
+            <option value="全部">全部</option><option value="official-model">指定品牌</option><option value="generic">通用器材</option>
           </select>
         </label>
-        <button className="button ghost" onClick={() => { setQuery(""); setCategory("全部"); setBrand("全部"); setNamingFilter("全部"); setVisibleCount(72); setSeriesId(""); }}>清除</button>
+        <button className="button ghost" onClick={() => { resetCatalog(); }}>清除</button>
       </div>
 
       <div className="category-picker">
         <label className="select-field"><span>品类</span>
-          <select aria-label="选择器材品类" value={category} onChange={(event) => { setCategory(event.target.value as typeof category); setBrand("全部"); setVisibleCount(72); setSeriesId(""); }}>
-            {["全部", ...categories].map((name) => <option key={name} value={name}>{name} · {name === "全部" ? equipment.length : equipment.filter((item) => item.category === name).length}</option>)}
+          <select aria-label="选择器材品类" value={category} onChange={(event) => { chooseCategory(event.target.value as typeof category); }}>
+            {["全部", ...categories].map((name) => <option key={name} value={name}>{name} · {name === "全部" ? equipment.length : equipment.filter((item) => item.category === name || item.alsoIn?.includes(name)).length}</option>)}
           </select>
         </label>
+        <button type="button" className="button ghost" aria-expanded={showFilters} aria-controls="catalog-options"
+          onClick={() => setShowFilters(open => !open)}>
+          {showFilters ? "收起筛选" : applied.length ? "筛选 · " + applied.length : "筛选"}
+        </button>
       </div>
+      {!showFilters && applied.length > 0 && <div className="applied-filters">{applied.join(" · ")}</div>}
       <div className="category-strip" aria-label="器材分类">
-        <button className={category === "全部" ? "category-tab active" : "category-tab"} aria-pressed={category === "全部"} onClick={() => { setCategory("全部"); setBrand("全部"); setVisibleCount(72); setSeriesId(""); }}>
+        <button className={category === "全部" ? "category-tab active" : "category-tab"} aria-pressed={category === "全部"} onClick={() => { chooseCategory("全部"); }}>
           <span>全部</span><b>{equipment.length}</b>
         </button>
         {categories.map((name) => (
-          <button key={name} className={category === name ? "category-tab active" : "category-tab"} aria-pressed={category === name} onClick={() => { setCategory(name); setBrand("全部"); setVisibleCount(72); setSeriesId(""); }}>
-            <span>{name}</span><b>{equipment.filter((item) => item.category === name).length}</b>
+          <button key={name} className={category === name ? "category-tab active" : "category-tab"} aria-pressed={category === name} onClick={() => { chooseCategory(name); }}>
+            <span>{name}</span><b>{equipment.filter((item) => item.category === name || item.alsoIn?.includes(name)).length}</b>
           </button>
         ))}
       </div>
@@ -1588,9 +1599,12 @@ export default function Home() {
     </div>;
   }
 
+  const editingSavedProject = historyPreview && projects.some(record => record.id === historyPreview.targetId);
+  const addingTemplate = historyPreview && isImportedHistoryId(historyPreview.targetId) && !historyOverrides[historyPreview.targetId];
+
   const pageTitle: Record<View, string> = {
     projects: "项目管理",
-    history: "历史项目",
+    history: "项目模板",
     library: editingBasics || !activeProject?.basicInfoConfirmed ? "项目信息" : "选择器材",
     catalog: "总器材库",
     kit: "当前项目",
@@ -1606,13 +1620,19 @@ export default function Home() {
         </button>
 
         <details className="release-disclosure">
-          <summary>{appVersion}<span>更新内容</span></summary>
+          <summary>
+            <span className="release-version">{appVersion}</span>
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v2"/>
+            </svg>
+            <span>更新内容</span>
+          </summary>
           <div>{releaseNotes.map((release) => <section key={release.version}><strong>{release.version}<time>{release.date}</time></strong><ul>{release.items.map((item) => <li key={item}>{item}</li>)}</ul></section>)}</div>
         </details>
         <nav className="main-nav" aria-label="主要功能">
           {([
             ["projects", "项目管理"],
-            ["history", "历史项目"],
+            ["history", pageTitle.history],
             ["catalog", "总器材库"],
           ] as [View, string][]).map(([target, label]) => (
             <button key={target} className={view === target || target === "projects" && view === "library" ? "nav-item active" : "nav-item"} aria-current={view === target || target === "projects" && view === "library" ? "page" : undefined} onClick={() => {
@@ -1704,7 +1724,7 @@ export default function Home() {
               <div>
                 <h2>你的项目</h2>
                 <div className="project-shortcuts" aria-label="选择器材方式">
-                  <button onClick={() => setView("history")}>复用项目</button>
+                  <button onClick={() => setView("history")}>使用模板</button>
                 </div>
               </div>
               <div className="lead-actions">
@@ -1780,7 +1800,7 @@ export default function Home() {
 
         {view === "history" && (
           <section className="history-view">
-            <div className="page-lead"><p>预览器材配置，复用为新项目。</p><button className="button primary" disabled={uploadBusy} onClick={(event) => chooseHistoryProjectFile(createId("imported-history"), event.currentTarget)}><ControlIcon kind="plus" />{analyzingHistory ? "正在读取与识别…" : "上传历史项目"}</button></div>
+            <div className="page-lead"><p>预览器材配置，复用为新项目。</p><button className="button primary" disabled={uploadBusy} onClick={(event) => chooseHistoryProjectFile(createId("imported-history"), event.currentTarget)}><ControlIcon kind="plus" />{analyzingHistory ? "正在读取与识别…" : "上传项目模板"}</button></div>
             <input ref={importHistoryRef} className="visually-hidden" type="file"
               accept=".pdf,.xls,.xlsx,.xlsm,.xlsb,.ods,.csv,.json,.txt,.md,application/pdf,application/vnd.ms-excel,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,text/csv,text/plain,application/json"
               onChange={importHistoryProject} />
@@ -1808,11 +1828,11 @@ export default function Home() {
                 <div className="history-card-actions">
                   <button aria-label={`预览${historyProjectName(profile)}`} onClick={(event) => openHistoryProjectPreview(profile, event.currentTarget)}>预览</button>
                   <button disabled={uploadBusy} onClick={(event) => chooseHistoryProjectFile(profile.id, event.currentTarget)}>{analyzingHistory && historyImportTargetId === profile.id ? "正在分析…" : "上传替换"}</button>
-                  <button className="history-reuse" disabled={!profile.items.length} onClick={() => reuseHistoryProject(profile)}>复用该项目</button>
+                  <button className="history-reuse" disabled={!profile.items.length} onClick={() => reuseHistoryProject(profile)}>使用模板</button>
                 </div>
               </article>)}
             </div>
-            <p className="history-local-note">支持 Excel 与文字 PDF。文件在当前浏览器解析，核对后生成或替换历史项目；扫描 PDF 请先转为可识别文字。</p>
+            <p className="history-local-note">支持 Excel 与文字 PDF。文件在当前浏览器解析，核对后可保存为项目模板。扫描 PDF 请先转为可识别文字。</p>
           </section>
         )}
 
@@ -1823,52 +1843,88 @@ export default function Home() {
               {activeProject && renderProjectBasics()}
             </>}
             {browsingEquipment && <>
+            <div id="catalog-options" className={showFilters ? "catalog-options expanded" : "catalog-options"}>
+            {facetGroups.length > 0 && <div className="catalog-facets" role="group" aria-label="用途与规格">
+              {facetGroups.map(({ key, options }) => {
+                const selected = options.find(([value]) => value === facets[key]);
+                return <WrappingSelect key={key} aria-label={key} className={facets[key] ? "active" : ""} value={facets[key] || ""}
+                  displayValue={selected ? selected.join(" · ") : `全部${key}`}
+                  onChange={event => {
+                    const next = { ...facets };
+                    if (event.target.value) next[key] = event.target.value;
+                    else delete next[key];
+                    setFacets(next);
+                    setVisibleCount(72);
+                  }}>
+                  <option value="">全部{key}</option>
+                  {options.map(([value, count]) => <option key={value} value={value}>{value} · {count}</option>)}
+                </WrappingSelect>;
+              })}
+            </div>}
             <div className="catalog-choices paired">
               <CatalogChoice key={category} kind="品牌" options={brandOptions} selected={brand}
                 onSelect={(name) => { setBrand(name); setSeriesId(""); setVisibleCount(72); }} />
-              <CatalogChoice key={`${category}-${brand}`} kind="系列" options={seriesOptions} selected={seriesId}
-                onSelect={(id) => { setSeriesId(id); setVisibleCount(72); }} />
+              {seriesOptions.length > 1 && <CatalogChoice key={`${category}-${brand}`} kind="系列" options={seriesOptions} selected={seriesId}
+                onSelect={(id) => { setSeriesId(id); setVisibleCount(72); }} />}
+            </div>
             </div>
 
             <div className="result-meta">
-              <span role="status">找到 <b>{formatCount(equipmentResults.length)}</b> 个标准条目</span>
-              {activeSeries ? <button type="button" className="button ghost" disabled={!seriesItemsToAdd}
-                onClick={() => addSeriesToKit(activeSeries)}>
-                {seriesItemsToAdd ? `补入该系列 ${seriesItemsToAdd} 项` : "该系列已全部加入"}
-              </button> : <span>点击“已加入”可取消，数量在器材单中调整</span>}
+              <span role="status">找到 <b>{formatCount(equipmentResults.length)}</b> 项器材{sections.length < equipmentResults.length && !query.trim() && ` · ${formatCount(sections.length)} 行`}</span>
+              {activeSeries && equipmentResults.length > 0 ? <SeriesSelection
+                key={JSON.stringify([seriesId, availableSeriesItems.map(item => item.id)])}
+                items={availableSeriesItems} onAdd={items => addSeriesToKit({ ...activeSeries, items })} />
+                : null}
+              <button className="catalog-custom-toggle" aria-expanded={customFormOpen} onClick={() => setCustomFormOpen(open => !open)}>
+                {customFormOpen ? "收起自定义器材" : "＋ 自定义器材"}
+              </button>
             </div>
 
-            {renderCustomEquipment(category === "全部" ? "其他" : category)}
+            {customFormOpen && renderCustomEquipment(category === "全部" ? "其他" : category)}
 
             <div className="equipment-list">
               <div className="equipment-list-head"><span>器材名称 / 技术指标</span><span>操作</span></div>
-              {equipmentResults.slice(0, visibleCount).map((item) => {
-                const inKit = kit.some((row) => row.id === item.id);
-                const card = equipmentCardData[item.id];
-                const name = card?.name || item.name;
-                const specs = card?.technicalSpecs || [];
-                return (
-                  <article className="equipment-row" key={item.id}>
-                    <div className="equipment-name">
-                      <h3>{name}</h3>
-                      <dl className="equipment-specs" aria-label="技术指标">
-                        {specs.map(spec => <div key={spec.label} title={spec.scope === "series" ? `${card.seriesLabel} · 系列参考，具体库存配置需核对` : spec.provenance === "inventory" ? "依据现有库存记录" : "依据厂商技术资料"}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>)}
-                      </dl>
-                    </div>
-                    <div className="equipment-actions">
-                      <button className={inKit ? "row-add added" : "row-add"} aria-pressed={inKit} title={inKit ? "再次点击取消选择；可撤销恢复" : "加入当前项目"} aria-label={`${inKit ? "取消选择" : "加入"}${name}`} onClick={() => addToKit(item.id)}>{inKit ? "已加入 · 取消" : "加入"}</button>
-                    </div>
-                  </article>
-                );
+              {sections.slice(0, visibleCount).map(({ key, title, items }) => {
+                const rows = items.map((item) => {
+                  const inKit = kit.some((row) => row.id === item.id);
+                  const card = equipmentCardData[item.id];
+                  const name = item.name;
+                  const specs = card?.technicalSpecs || [];
+                  const usage = !specs.length && primaryUse(item);
+                  return (
+                    <article className="equipment-row" key={item.id}>
+                      <div className="equipment-name">
+                        <h3>{name}</h3>
+                        <dl className="equipment-specs" aria-label="技术指标">
+                          {usage && !name.includes(usage) && <div><dt>用途</dt><dd>{usage}</dd></div>}
+                          {specs.map(spec => <div key={spec.label} title={spec.scope === "series" ? `${card.seriesLabel} · 系列参考` : spec.provenance === "inventory" ? "依据现有库存记录" : "依据厂商技术资料"}><dt>{spec.label}</dt><dd>{spec.value}</dd></div>)}
+                          {items.length > 1 && <div><dt>单位</dt><dd>{item.unit}</dd></div>}
+                        </dl>
+                        {item.selectionNote && <p className="selection-note">{item.selectionNote}</p>}
+                      </div>
+                      <div className="equipment-actions">
+                        <button className={inKit ? "row-add added" : "row-add"} aria-pressed={inKit} title={inKit ? "再次点击取消选择；可撤销恢复" : "加入当前项目"} aria-label={`${inKit ? "取消选择" : "加入"}${name}`} onClick={() => addToKit(item.id)}>{inKit ? <><span className="added-prefix">已加入 · </span>取消<span className="added-suffix">选择</span></> : "加入"}</button>
+                      </div>
+                    </article>
+                  );
+                });
+                if (items.length === 1) return rows[0];
+                const selected = items.filter(item => kit.some(row => row.id === item.id)).length;
+                return <details className="catalog-group" key={key + (query.trim() ? "-search" : "")} open={query.trim() ? true : undefined}>
+                  <summary><strong>{title}</strong><span>{selected ? `已选 ${selected} / ${items.length}` : `${items.length} 项`}</span></summary>
+                  {rows}
+                </details>;
               })}
             </div>
 
-            {visibleCount < equipmentResults.length && (
+            {visibleCount < sections.length && (
               <button className="load-more" onClick={() => setVisibleCount((count) => count + 72)}>
-                显示更多 · 还剩 {formatCount(equipmentResults.length - visibleCount)} 条
+                显示更多 · 还剩 {formatCount(sections.length - visibleCount)} 条
               </button>
             )}
-            {!equipmentResults.length && <div className="empty-state"><strong>没有找到匹配器材</strong><span>试试旧称、英文型号，或调整筛选条件。</span></div>}
+            {!equipmentResults.length && <div className="empty-state"><strong>没有找到匹配器材</strong><span>试试旧称、英文型号，或调整筛选条件。</span>
+              {(category !== "全部" || brand !== "全部" || seriesId || namingFilter !== "全部") &&
+                <button className="button ghost" onClick={() => resetCatalog(true)}>在整个器材库中查找</button>}</div>}
             </>}
           </section>
         )}
@@ -1912,7 +1968,7 @@ export default function Home() {
             {!kit.length ? (
               <div className="empty-state large">
                 <strong>当前器材单为空</strong>
-                <span>填写项目基本信息后，从器材库选择，或复用历史项目。</span>
+                <span>填写项目基本信息后，从器材库选择，或使用项目模板。</span>
                 <button className="button primary" onClick={() => setView("library")}>直接选择器材</button>
               </div>
             ) : (
@@ -1930,6 +1986,7 @@ export default function Home() {
                       const custom = row.custom;
                       const blank = isBlankCustomKitItem(row);
                       const name = item.name || `${group.name}自定义器材`;
+                      const review = variantReview(row);
                       return (
                         <div className="kit-row" key={row.id}>
                           <div className="kit-item-name">
@@ -1941,6 +1998,19 @@ export default function Home() {
                                   setToast("已选择器材，数量与备注保留；重复项自动合并");
                                 }
                               } : undefined} />
+                            {equipmentById(row.id)?.catalogDecision === "select-individual-grade" && <div className="variant-review">
+                              <span>{equipmentById(row.id)?.selectionNote || "旧单列有多个规格，请核对实际所需档位。"}</span>
+                              <button onClick={event => openSwap(row.id, event.currentTarget)}>按原单选规格</button>
+                            </div>}
+                            {review && <div className="variant-review">
+                              <span>旧记录曾合并 {review.original} 和 {review.alternative}，请核对原单。</span>
+                              <button onClick={() => updateKit(row.id, explicitVariant(row.id))}>保留 {review.original}</button>
+                              {kit.some(line => line.id === review.alternativeId) ? <span>{review.alternative} 也在清单中</span> :
+                                <button onClick={event => {
+                                  openSwap(row.id, event.currentTarget);
+                                  setSwapQuery(equipmentById(review.alternativeId)?.name ?? "");
+                                }}>查看 {review.alternative}</button>}
+                            </div>}
                           </div>
                           <div className="kit-state">{!blank && renderKitConfirmation(row, name)}</div>
                           <div className="kit-field kit-quantity">
@@ -2000,26 +2070,25 @@ export default function Home() {
         <div className="swap-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setSwapTargetId(null); }}>
           <section className="swap-dialog" role="dialog" aria-modal="true" aria-labelledby="swap-title">
             <header>
-              <div><h2 id="swap-title">替换 {swapTargetItem.name}</h2><p>{swapTargetItem.category === "摄影机" ? "联动替换先预览清单变化；仅换机身会标为待确认。数量和备注保留。" : "系统保留数量与备注，并优先显示同子类别、同品牌及相近配置强度的器材。"}</p></div>
+              <div><h2 id="swap-title">替换 {swapTargetItem.name}</h2><p>{swapTargetItem.category === "摄影机" ? "联动替换先预览清单变化；仅换机身会标为待确认。数量和备注保留。" : "优先显示用途和规格相近的器材，替换后保留数量和备注。"}</p></div>
               <button aria-label="关闭替换面板" onClick={() => setSwapTargetId(null)}><ControlIcon kind="close" /></button>
             </header>
-            {!swapCustom && !swapPreview && <><label className="swap-search"><ControlIcon kind="search" /><input autoFocus defaultValue="" onCompositionStart={() => { swapComposing.current = true; }} onCompositionEnd={(event) => { swapComposing.current = false; setSwapQuery(event.currentTarget.value); }} onChange={(event) => { if (!swapComposing.current) setSwapQuery(event.target.value); }} placeholder={`搜索${swapTargetItem.category}中的可替换器材`} aria-label="搜索替换器材" /></label>
+            {!swapCustom && !swapPreview && <><label className="swap-search"><ControlIcon kind="search" /><input autoFocus defaultValue="" onCompositionStart={() => { swapComposing.current = true; }} onCompositionEnd={(event) => { swapComposing.current = false; setSwapQuery(event.currentTarget.value); setSwapLimit(24); }} onChange={(event) => { if (!swapComposing.current) setSwapQuery(event.target.value); }} placeholder={`搜索${swapTargetItem.category}中的可替换器材`} aria-label="搜索替换器材" /></label>
             <div className="swap-scope" role="group" aria-label="替换范围">
               {([[
                 "recommended", "相近器材"
               ], ["brand", `同品牌 · ${swapTargetItem.brand}`], ["all", `全部${swapTargetItem.category}`]] as const).map(([scope, label]) => (
-                <button key={scope} type="button" aria-pressed={swapScope === scope} className={swapScope === scope ? "active" : ""} onClick={() => setSwapScope(scope)}>{label}</button>
+                <button key={scope} type="button" aria-pressed={swapScope === scope} className={swapScope === scope ? "active" : ""} onClick={() => { setSwapScope(scope); setSwapLimit(24); }}>{label}</button>
               ))}
               <span>{swapCandidates.length} 个结果</span>
             </div>
             </>}
             {!swapCustom && !swapPreview && <div className="swap-results">
-              {swapCandidates.map((candidate) => {
-                const matchLabel = candidate.subcategory === swapTargetItem.subcategory ? "同子类别" : candidate.brand === swapTargetItem.brand ? "同品牌" : "同大类";
+              {swapCandidates.slice(0, swapLimit).map(({ item: candidate, description }) => {
                 return (
                   <article className="swap-candidate" key={candidate.id}>
                     <span className="candidate-brand">{canonicalBrandLabels[candidate.brand] ?? candidate.brand}</span>
-                    <span><strong>{candidate.name}</strong><small>{matchLabel} · {candidate.subcategory} · 配置强度 {candidate.costTier}/5</small></span>
+                    <span><strong>{candidate.name}</strong><small>{description || candidate.category}</small></span>
                     <div>
                       {swapTargetItem.category === "摄影机" && <button className="swap-system" onClick={() => replaceKitItem(candidate.id, "system")}>预览联动替换</button>}
                       <button onClick={() => replaceKitItem(candidate.id, "single")}>{swapTargetItem.category === "摄影机" ? "仅换机身" : "替换"}</button>
@@ -2027,10 +2096,11 @@ export default function Home() {
                   </article>
                 );
               })}
+              {swapCandidates.length > swapLimit && <button className="button ghost" onClick={() => setSwapLimit(swapLimit + 24)}>显示更多</button>}
               {!swapCandidates.length && <div className="swap-empty">没有找到未在清单中的同类器材。可以使用下方的“自定义器材”。</div>}
             </div>}
-            {swapPreview && <div className="swap-change-preview">
-              <h3>检查换机后的清单变化</h3>
+            {swapPreview && <div ref={swapPreviewRef} className="swap-change-preview" tabIndex={0} role="region" aria-labelledby="swap-preview-title">
+              <h3 id="swap-preview-title">检查换机后的清单变化</h3>
               <p>替换为 {swapPreview.name}。已保留人工调整、数量和备注；请核对移除项和新增配套。</p>
               {([['added', '新增'], ['removed', '移除'], ['changed', '调整']] as const).map(([key, label]) => {
                 const rows = describeKitChange(kit, swapPreview.rows)[key];
@@ -2042,7 +2112,7 @@ export default function Home() {
                 })}</ul></section>;
               })}
               <button className="button ghost" onClick={() => setSwapPreview(null)}>返回选型</button>
-              <button autoFocus className="button primary" onClick={() => { if (!setKit(swapPreview.rows, `联动替换 ${swapPreview.name}`)) return; setSwapTargetId(null); setSwapPreview(null); setToast("换机完成；可撤销，兼容项仍需复核"); }}>应用这些变化</button>
+              <button className="button primary" onClick={() => { if (!setKit(swapPreview.rows, `联动替换 ${swapPreview.name}`)) return; setSwapTargetId(null); setSwapPreview(null); setToast("换机完成；可撤销，兼容项仍需复核"); }}>应用这些变化</button>
             </div>}
             {swapCustom && <form id="swap-custom-form" className="swap-custom-form" onSubmit={(event) => { event.preventDefault(); replaceWithCustom(); }}>
               <p>将当前项目中的此项替换为自定义器材，保留数量和备注。器材兼容性需自行确认。</p>
@@ -2063,21 +2133,21 @@ export default function Home() {
           <section className="history-preview-dialog" role="dialog" aria-modal="true" aria-labelledby="history-preview-title">
             <header>
               <div>
-                <h2 id="history-preview-title">{historyPreview.mode === "analysis" ? isImportedHistoryId(historyPreview.targetId) && !historyOverrides[historyPreview.targetId] ? "确认新增历史项目" : "确认上传替换" : historyProjectName(historyPreview.profile)}</h2>
-                <p>{historyPreview.mode === "analysis" ? "核对识别的器材、数量与项目名称，再保存为历史项目。未匹配的型号不会自动加入，请对照原文件补充。" : `历史项目 · ${historyProjectName(historyPreview.profile)}｜${historyPreview.profile.subtitle}`}</p>
+                <h2 id="history-preview-title">{historyPreview.mode === "analysis" ? addingTemplate ? "确认新增项目模板" : "确认上传替换" : historyProjectName(historyPreview.profile)}</h2>
+                <p>{historyPreview.mode === "analysis" ? `请核对${editingSavedProject ? "项目" : "模板"}名称、器材和数量，按原文件补充未匹配的型号。` : historyPreview.profile.subtitle}</p>
               </div>
-              <button aria-label="关闭历史项目预览" onClick={() => setHistoryPreview(null)}><ControlIcon kind="close" /></button>
+              <button aria-label={editingSavedProject ? "关闭项目预览" : "关闭项目模板预览"} onClick={() => setHistoryPreview(null)}><ControlIcon kind="close" /></button>
             </header>
 
             <div className="history-preview-body">
               <section className="history-analysis-summary">
                 <div className="history-analysis-status">
-                  <span>{historyPreview.record ? "已保存项目" : historyPreview.profile.source ? "已导入项目" : "历史底稿"}</span>
+                  <span>{editingSavedProject ? "已保存项目" : historyPreview.profile.source ? "导入模板" : "内置模板"}</span>
                   {historyPreview.profile.source && <b>识别置信度 {historyPreview.profile.source.confidence}</b>}
                 </div>
                 {historyPreview.mode === "analysis" && (
                   <label className="history-custom-name">
-                    <span>历史项目名称（可选）</span>
+                    <span>{editingSavedProject ? "项目名称" : "模板名称"}（可选）</span>
                     <input
                       value={historyPreview.profile.projectName ?? historyPreview.profile.customName ?? ""}
                       onChange={(event) => {
@@ -2095,7 +2165,7 @@ export default function Home() {
                       placeholder="例如：春季品牌广告"
                       maxLength={80}
                     />
-                    <small>名称将显示在历史项目卡片顶部；留空时显示“自定义导入项目”。</small>
+                    <small>名称显示在卡片顶部，留空时显示“自定义导入项目”。</small>
                   </label>
                 )}
                 <dl>
@@ -2142,13 +2212,13 @@ export default function Home() {
             <footer>
               <div>
                 {historyPreview.profile.source && historyPreview.mode === "view" && builtInHistoryProfiles.some((profile) => profile.id === historyPreview.targetId) && (
-                  <button type="button" className="danger-link" onClick={() => restoreBuiltInHistoryProject(historyPreview.targetId)}>恢复内置项目</button>
+                  <button type="button" className="danger-link" onClick={() => restoreBuiltInHistoryProject(historyPreview.targetId)}>恢复内置模板</button>
                 )}
               </div>
               <div>
                 <button type="button" className="button ghost" onClick={() => setHistoryPreview(null)}>{historyPreview.mode === "analysis" ? "取消" : "关闭"}</button>
                 {historyPreview.mode === "analysis" ? (
-                  <button type="button" className="button primary" disabled={!historyPreview.profile.items.length} onClick={confirmHistoryProjectReplacement}>{isImportedHistoryId(historyPreview.targetId) && !historyOverrides[historyPreview.targetId] ? "保存历史项目" : "确认分析并替换"}</button>
+                  <button type="button" className="button primary" disabled={!historyPreview.profile.items.length} onClick={confirmHistoryProjectReplacement}>{addingTemplate ? "保存项目模板" : "确认分析并替换"}</button>
                 ) : (
                   <button type="button" className="button primary" disabled={uploadBusy} onClick={() => chooseHistoryProjectFile(historyPreview.targetId)}>上传并替换</button>
                 )}

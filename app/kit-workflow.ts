@@ -1,4 +1,5 @@
 import type { ProjectKitItem } from "./project-state";
+import { explicitVariant } from "./catalog-variants.ts";
 
 export type KitHistory<Category extends string = string> = {
   past: Array<{ rows: ProjectKitItem<Category>[]; label: string; group?: string; requirementsChanged?: boolean; requirementsRevision?: number }>;
@@ -34,7 +35,7 @@ export function addKitSelection<Category extends string>(current: ProjectKitItem
     existing.add(row.id);
     return true;
   });
-  return unique.length ? [...current, ...unique] : current;
+  return unique.length ? [...current, ...unique.map(row => ({ ...row, ...explicitVariant(row.id) }))] : current;
 }
 
 export function describeKitChange<Category extends string>(current: ProjectKitItem<Category>[], next: ProjectKitItem<Category>[]) {

@@ -634,7 +634,7 @@
         },
         {
           "label": "无线系统",
-          "value": "UHF；地区频段按实物核对",
+          "value": "UHF（地区频段按实物版本区分）",
           "source": "https://www.sonystyle.com.cn/professional/products/audio/professional-audio/microphones/wireless-audio/uwp-d-wireless-series/broadcastaudiouwpdseriesmicpackages/uwp-d21.html",
           "provenance": "manufacturer",
           "scope": "model"

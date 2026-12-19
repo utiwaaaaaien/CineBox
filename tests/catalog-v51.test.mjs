@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {canonicalEquipment as rows, canonicalEquipmentVersion, canonicalEquipmentStats} from '../app/equipment-catalog.canonical.ts';
 import {resolveCatalogId, migrateCatalogKit} from '../app/catalog-identity.ts';
 import {classifyEquipment} from '../app/equipment-attributes.ts';
+import {catalogLabel} from '../app/catalog-label.ts';
 import {applyFinalCatalogReview, finalReview} from '../scripts/catalog-final-review.mjs';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL(`../${path}`,import.meta.url),'utf8'));
@@ -11,11 +12,16 @@ const additions=read('data/catalog/catalog-additions.v5.1.json').rows;
 const baseline=read('data/catalog/v5-baseline-identities.json').rows;
 const get=id=>rows.find(row=>row.id===resolveCatalogId(id));
 
-test('V5.1 preserves every V5 identity and old search name',()=>{
+test('V5 identities and former names remain traceable, including documented alias corrections',()=>{
+ const review=read('data/catalog/selection-review.json');
  assert.equal(canonicalEquipmentVersion,'V5.1');
  for(const old of baseline){
   const current=get(old.id); assert.ok(current,old.id);
-  if(current.name!==old.name)assert.ok(current.aliases.includes(old.name),old.name);
+  const formerly=catalogLabel(old.name);
+  if(current.name!==formerly && !current.aliases.includes(formerly)) {
+   const corrected=Object.entries(review.patches).some(([id,p])=>resolveCatalogId(id)===current.id && p.exclude?.includes(old.name));
+   assert.ok(corrected,old.name);
+  }
  }
 });
 

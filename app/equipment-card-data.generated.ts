@@ -366,27 +366,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "cam-ronin4d": {
     "name": "大疆 DJI Ronin 4D",
-    "technicalSpecs": [
-      {
-        "label": "传感器",
-        "value": "Full-frame CMOS (Zenmuse X9-6K)",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "动态范围",
-        "value": "14+ stops",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "视频规格",
-        "value": "6K最高60 fps；4K最高120 fps",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "cam-dji-ronin4d-8k": {
     "name": "大疆 DJI Ronin 4D-8K",
@@ -869,7 +850,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "cam-sony-burano": {
-    "name": "索尼 SONY CineAltaB",
+    "name": "索尼 SONY CineAltaB（BURANO）",
     "technicalSpecs": [
       {
         "label": "有效像素",
@@ -893,7 +874,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "cam-sony-venice": {
-    "name": "索尼 SONY CineAltaV",
+    "name": "索尼 SONY CineAltaV（VENICE）",
     "technicalSpecs": [
       {
         "label": "有效像素",
@@ -917,7 +898,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "cam-sony-venice2": {
-    "name": "索尼 SONY CineAltaV 2",
+    "name": "索尼 SONY CineAltaV 2（VENICE 2）",
     "technicalSpecs": [
       {
         "label": "有效像素",
@@ -1659,7 +1640,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-red-red-helium-8k-摄影机": {
-    "name": "RED HELIUM 8k",
+    "name": "RED HELIUM 8K S35 摄影机",
     "technicalSpecs": [
       {
         "label": "有效像素",
@@ -1731,7 +1712,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "cam-red-monstro": {
-    "name": "RED MONSTRO 8K VV",
+    "name": "RED MONSTRO 8K VV 摄影机",
     "technicalSpecs": [
       {
         "label": "有效像素",
@@ -2226,80 +2207,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-100mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 100mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "100 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-135mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 135mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "135 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-180mm-t2-8-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 180mm T2.8",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "180 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.8",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-arri-arri-master-anamorphic-2x-100mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×100mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 100mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2323,7 +2232,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-135mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×135mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 135mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2347,7 +2256,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-180mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×180mm T2.8",
+    "name": "阿莱 ARRI Master Anamorphic 2× 180mm T2.8",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2371,7 +2280,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-28mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×28mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 28mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2395,7 +2304,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-35mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×35mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 35mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2419,7 +2328,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-40mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×40mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 40mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2443,7 +2352,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-50mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×50mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 50mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2467,7 +2376,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-60mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×60mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 60mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2491,7 +2400,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-master-anamorphic-2x-75mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 2×75mm T1.9",
+    "name": "阿莱 ARRI Master Anamorphic 2× 75mm T1.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -2509,150 +2418,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "变形压缩比",
         "value": "2×",
         "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-28mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 28mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "28 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-35mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 35mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "35 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-40mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 40mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "40 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-50mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 50mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "50 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-60mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 60mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "60 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-zeiss-master-anamorphic-ma-75mm-t1-9-镜头": {
-    "name": "阿莱 ARRI Master Anamorphic 75mm T1.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "75 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
         "scope": "model"
       }
     ],
@@ -3565,31 +3330,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-sp-镜头": {
-    "name": "阿莱 ARRI Signature Prime 基本组（SP）",
-    "technicalSpecs": [
-      {
-        "label": "成像圈",
-        "value": "46 mm",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "系列焦段范围",
-        "value": "12–280 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "系列最大光圈范围",
-        "value": "T1.8–T2.8",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "ARRI Signature Prime",
-    "checkedAt": "2026-10-17"
-  },
   "lens-arri-signature-prime-set": {
     "name": "阿莱 ARRI Signature Prime T1.8 全画幅定焦组（SP）",
     "technicalSpecs": [
@@ -4121,31 +3861,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-ultra-wide-zoom-9-5-18mm-t2-9-镜头": {
-    "name": "阿莱 ARRI Ultra Wide Zoom 9.5-18mm T2.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "9.5-18 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变焦倍率",
-        "value": "1.89×",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-uwz-9-5-18mm-t2-9-镜头": {
-    "name": "阿莱 ARRI UWZ 9.5-18mm T2.9",
+    "name": "阿莱 ARRI Ultra Wide Zoom 9.5-18mm T2.9（UWZ）",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -4651,7 +4367,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-zeiss-zeiss-milvus-25-f1-4-镜头": {
-    "name": "蔡司 ZEISS milvus 25 F1.4",
+    "name": "蔡司 ZEISS Milvus 25mm F1.4（猎鹰）",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -4676,7 +4392,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-zeiss-zeiss-milvus-50-f1-4-镜头": {
-    "name": "蔡司 ZEISS milvus 50 F1.4",
+    "name": "蔡司 ZEISS Milvus 50mm F1.4（猎鹰）",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -4701,7 +4417,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-zeiss-zeiss-milvus-85-f1-4-镜头": {
-    "name": "蔡司 ZEISS milvus 85 F1.4",
+    "name": "蔡司 ZEISS Milvus 85mm F1.4（猎鹰）",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -4725,6 +4441,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "ZEISS Milvus 1.4/25–85 系列（摄影镜头配置参考）",
     "checkedAt": "2026-10-17"
   },
+  "eq-zeiss-蔡司sp基本组-25-35-50-85-100-镜头": {
+    "name": "蔡司 ZEISS SP 基本组（25/35/50/85/100mm）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-zeiss-蔡司sp18mm-镜头": {
     "name": "蔡司 ZEISS SP18mm",
     "technicalSpecs": [
@@ -4737,13 +4458,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-zeiss-蔡司sp基本组-25-35-50-85-100-镜头": {
-    "name": "蔡司 ZEISS SP基本组(25/35/50/85/100)",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-zeiss-zeiss-stend-speed-135mm-prime-t2-1-镜头": {
-    "name": "蔡司 ZEISS Stend Speed 135mm Prime T2.1",
+    "name": "蔡司 ZEISS Standard Speed 135mm T2.1 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -5561,7 +5277,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-dzofilm-dzofilm-24-macro-t2-8-镜头": {
-    "name": "东正 DZOFILM 24 MACRO T2.8",
+    "name": "东正 DZOFILM 24mm T2.8 微距镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -5585,33 +5301,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "DZOFILM Gnosis Macro",
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-东正24-32-65微距-镜头": {
-    "name": "东正 DZOFILM 24/32/65微距",
-    "technicalSpecs": [
-      {
-        "label": "系列覆盖画幅",
-        "value": "VV / Full Frame",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "系列光圈范围",
-        "value": "T2.8–T22",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "系列成像圈",
-        "value": "46.5 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "DZOFILM Gnosis Macro（24/32/65系列参考）",
-    "checkedAt": "2026-10-17"
-  },
   "eq-dzofilm-dzofilm-32-macro-t2-8-镜头": {
-    "name": "东正 DZOFILM 32 MACRO T2.8",
+    "name": "东正 DZOFILM 32mm T2.8 微距镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -5636,7 +5327,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-dzofilm-dzofilm-65-macro-t2-8-镜头": {
-    "name": "东正 DZOFILM 65 MACRO T2.8",
+    "name": "东正 DZOFILM 65mm T2.8 微距镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -5661,7 +5352,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-dzofilm-dzofilm-90-macro-t2-8-镜头": {
-    "name": "东正 DZOFILM 90 MACRO T2.8",
+    "name": "东正 DZOFILM 90mm T2.8 微距镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -5708,6 +5399,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "seriesLabel": "DZOFILM Gnosis Macro",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-东正24-32-65微距-镜头": {
+    "name": "东正 DZOFILM 微距定焦镜头（24/32/65mm，按颗）",
+    "technicalSpecs": [
+      {
+        "label": "系列覆盖画幅",
+        "value": "VV / Full Frame",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "系列光圈范围",
+        "value": "T2.8–T22",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "系列成像圈",
+        "value": "46.5 mm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "DZOFILM Gnosis Macro（24/32/65系列参考）",
     "checkedAt": "2026-10-17"
   },
   "eq-dzofilm-dzofilm-vespid-prime-100mm-t2-1-镜头": {
@@ -6095,7 +5811,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-canon-佳能-24移轴-镜头": {
-    "name": "佳能 Canon 24移轴",
+    "name": "佳能 Canon 24mm 移轴镜头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -6112,7 +5828,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-canon-佳能-45移轴-镜头": {
-    "name": "佳能 Canon 45移轴",
+    "name": "佳能 Canon 45mm 移轴镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -6141,6 +5857,35 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "焦距",
         "value": "50 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-canon-暗夜之神-佳能fd50-0-95-镜头": {
+    "name": "佳能 Canon 50mm F0.95 暗夜之神",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-canon-canon-tls-50mm-t0-95-lpl-镜头": {
+    "name": "佳能 Canon 50mm T0.95 夜神（TLS 改装，LPL 口）",
+    "technicalSpecs": [
+      {
+        "label": "焦距",
+        "value": "50 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T0.95",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "镜身版本",
+        "value": "TLS 重制（库存标注）",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -6217,11 +5962,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-canon-暗夜之神-佳能fd50-0-95-镜头": {
-    "name": "佳能 Canon 暗夜之神 佳能FD50/0.95",
-    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-canon-佳能百微-镜头": {
@@ -6686,7 +6426,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-canon-canon-ef-50mm-f-1-2l-ii-usm-镜头": {
-    "name": "佳能 Canon EF 50mm F1.2L II USM",
+    "name": "佳能 Canon EF 50mm F1.2L USM",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -6850,6 +6590,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "原厂系统卡口选项",
         "value": "FD 卡口 / New FD 卡口（依代际；不是改装后的接环）",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Canon FD / New FD 光学系列（按代际）",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-canon-佳能fd15-17-20-24-28-35-55-85-100-135-镜头": {
+    "name": "佳能 Canon FD 定焦镜头（15/17/20/24/28/35/55/85/100/135mm，按颗）",
+    "technicalSpecs": [
+      {
+        "label": "原厂系统卡口选项",
+        "value": "FD 卡口 / New FD 卡口（依代际；不是改装后的接环）",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "系统适配画幅",
+        "value": "Canon 35mm SLR 系统；此为原生相机系统规格参考",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "卡口结构参考",
+        "value": "FD 系统为三爪卡口；Canon F-1 官方资料列内径48 mm、法兰距42 mm（系统机身参数）",
         "provenance": "manufacturer",
         "scope": "series"
       }
@@ -7242,31 +7007,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-canon-佳能fd15-17-20-24-28-35-55-85-100-135-镜头": {
-    "name": "佳能 Canon FD15/17/20/24/28/35/55/85/100/135",
-    "technicalSpecs": [
-      {
-        "label": "原厂系统卡口选项",
-        "value": "FD 卡口 / New FD 卡口（依代际；不是改装后的接环）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "系统适配画幅",
-        "value": "Canon 35mm SLR 系统；此为原生相机系统规格参考",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "卡口结构参考",
-        "value": "FD 系统为三爪卡口；Canon F-1 官方资料列内径48 mm、法兰距42 mm（系统机身参数）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Canon FD / New FD 光学系列（按代际）",
-    "checkedAt": "2026-10-17"
-  },
   "eq-canon-canon-nfd-200mm-2-8-镜头": {
     "name": "佳能 Canon nFD 200mm 2.8",
     "technicalSpecs": [
@@ -7410,7 +7150,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Canon RF 35 mm（具体版本未注明）",
+    "seriesLabel": "Canon RF 35 mm",
     "checkedAt": "2026-10-17"
   },
   "lens-canon-rf-50": {
@@ -7485,32 +7225,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-canon-canon-tls-50mm-t0-95-lpl-镜头": {
-    "name": "佳能 Canon TLS 50mm T0.95 LPL",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "50 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T0.95",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "镜身版本",
-        "value": "TLS 重制（库存标注）",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-cooke-cooke-25-250mm-pl-mount-zoom-镜头": {
-    "name": "库克 Cooke 25-250mm PL mount zoom",
+    "name": "库克 Cooke 25-250mm 变焦镜头（PL 口）",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7749,32 +7465,26 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-cooke-cooke-anamorphic-2x-138-405mm-t4-3-镜头": {
-    "name": "库克 Cooke Anamorphic 2×138-405mm T4.3",
+  "eq-cooke-cooke-anamorphic-i-ff-2x-300mm-t3-5-镜头": {
+    "name": "库克 Cooke Anamorphic/i 2× 300mm T3.5",
     "technicalSpecs": [
       {
         "label": "焦距",
-        "value": "138-405 mm",
+        "value": "300mm",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "光圈",
-        "value": "T4.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
+        "value": "T3.5",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-100mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×100mm T2.3",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 100mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7798,7 +7508,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-135mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×135mm T2.3",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 135mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7822,7 +7532,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-180mm-t2-8-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×180mm T2.9",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 180mm T2.9",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7846,7 +7556,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-32mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×32mm T2.3",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 32mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7870,7 +7580,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-40mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×40mm T2.3",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 40mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7894,7 +7604,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-50mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×50mm T2.3",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 50mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7918,7 +7628,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-ff-2x-75mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 1.8×75mm T2.3",
+    "name": "库克 Cooke Anamorphic/i FF 1.8× 75mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -7935,222 +7645,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "变形压缩比",
         "value": "1.8×",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-100mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 100mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "100 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-135mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 135mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "135 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-180mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 180mm T2.9",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "180 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-ff-2x-25mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 2×25mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "25 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-ff-2x-300mm-t3-5-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 2×300mm T3.5",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "300 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T3.5",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-32mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 32mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "32 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-40mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 40mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "40 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-50mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 50mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "50 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-full-frame-plus-75mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i FF 75mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "75 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -8181,80 +7675,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-cooke-cooke-anamorphic-i-prime-100mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 100mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "100 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-135mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 135mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "135 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-180mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 180mm T2.8",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "180 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.8",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-cooke-cooke-anamorphic-i-2x-100mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×100mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 100mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8278,7 +7700,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-135mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×135mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 135mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8302,7 +7724,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-180mm-t2-8-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×180mm T2.8",
+    "name": "库克 Cooke Anamorphic/i S35 2× 180mm T2.8",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8326,7 +7748,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-25mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×25mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 25mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8350,7 +7772,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-32mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×32mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 32mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8373,8 +7795,32 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-cooke-cooke-anamorphic-i-35-140mm-zoom-t3-1-镜头": {
+    "name": "库克 Cooke Anamorphic/i S35 2× 35-140mm T3.1 变焦镜头",
+    "technicalSpecs": [
+      {
+        "label": "焦距",
+        "value": "35-140 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T3.1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "变形压缩比",
+        "value": "2×",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-cooke-cooke-anamorphic-i-2x-40mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×40mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 40mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8398,7 +7844,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-50mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×50mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 50mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8422,7 +7868,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-macro-65mm-t2-6-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×65mm Macro T2.6",
+    "name": "库克 Cooke Anamorphic/i S35 2× 65mm Macro T2.6",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8446,7 +7892,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-anamorphic-i-2x-75mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 2×75mm T2.3",
+    "name": "库克 Cooke Anamorphic/i S35 2× 75mm T2.3",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -8464,30 +7910,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "变形压缩比",
         "value": "2×",
         "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-25mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 25mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "25 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
         "scope": "model"
       }
     ],
@@ -8512,174 +7934,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "变形压缩比",
         "value": "2×",
         "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-32mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 32mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "32 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-35-140mm-zoom-t3-1-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 35-140mm Zoom T3.1",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "35-140 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T3.1",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-40mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 40mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "40 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-50mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 50mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "50 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-65mm-macro-anamorphic-i-t2-6-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 65mm Macro T2.6",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "65 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-cooke-anamorphic-i-prime-75mm-t2-3-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 75mm T2.3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "75 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cooke-scorpio-anamorphic-i-2x-35-140mm-t3-1-镜头": {
-    "name": "库克 Cooke Anamorphic/i S35 Scorpio 2×35-140mm T3.1",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "35-140 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T3.1",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "变形压缩比",
-        "value": "2×",
-        "provenance": "inventory",
         "scope": "model"
       }
     ],
@@ -9256,31 +8510,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-cooke-cooke-s4i-镜头": {
-    "name": "库克 Cooke S4/i",
-    "technicalSpecs": [
-      {
-        "label": "设计画幅",
-        "value": "Super 35",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "最大光圈范围",
-        "value": "T2–T22（300 mm为T2.8–T22）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "焦段范围",
-        "value": "12–300 mm；系列包含多个定焦焦段",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Cooke S4/i",
-    "checkedAt": "2026-10-17"
-  },
   "eq-cooke-cooke-s4-i-prime-100mm-t2-0-镜头": {
     "name": "库克 Cooke S4/i 100mm T2",
     "technicalSpecs": [
@@ -9711,6 +8940,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-cooke-cooke-s4i-镜头": {
+    "name": "库克 Cooke S4/i 基本组",
+    "technicalSpecs": [
+      {
+        "label": "设计画幅",
+        "value": "Super 35",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "最大光圈范围",
+        "value": "T2–T22（300 mm为T2.8–T22）",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "焦段范围",
+        "value": "12–300 mm；系列包含多个定焦焦段",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Cooke S4/i",
     "checkedAt": "2026-10-17"
   },
   "eq-cooke-cooke-s4-i-cxx-zoom-15-40mm-t2-0-镜头": {
@@ -10553,183 +9807,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-leica-leica-0-8m-21mm-t-1-4-镜头": {
-    "name": "徕卡 Leica 0.8M 21mm T1.4",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "21 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.4",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-leica-leica-0-8m-24mm-t-1-4-镜头": {
-    "name": "徕卡 Leica 0.8M 24mm T1.4",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "24 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.4",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-leica-leica-0-8m-28mm-t-1-4-镜头": {
-    "name": "徕卡 Leica 0.8M 28mm T1.4",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "28 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.4",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-leica-leica-0-8m-35mm-t-1-4-镜头": {
-    "name": "徕卡 Leica 0.8M 35mm T1.4",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "35 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.4",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-leica-leica-0-8m-50mm-t-1-4-镜头": {
-    "name": "徕卡 Leica 0.8M 50mm T1.4",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "50 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T1.4",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-leica-leica-0-8m-75mm-t-2-镜头": {
-    "name": "徕卡 Leica 0.8M 75mm T2",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "75 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-leica-leica-0-8m-90mm-t-2-镜头": {
-    "name": "徕卡 Leica 0.8M 90mm T2",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "90 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "像圈",
-        "value": "43.3 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Leitz M 0.8",
-    "checkedAt": "2026-10-17"
-  },
   "eq-leica-leica-280mm-400mm-560mm-镜头": {
-    "name": "徕卡 Leica 280mm/400mm/560mm",
+    "name": "徕卡 Leica 280/400/560mm 组合镜头组",
     "technicalSpecs": [
       {
         "label": "库存焦段",
@@ -10741,7 +9820,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-leica-莱卡60微距-镜头": {
-    "name": "徕卡 Leica 60微距",
+    "name": "徕卡 Leica 60mm 微距镜头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -10770,7 +9849,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-leica-徕卡m0-8电影镜头-21mm-24mm-28mm-35mm-50mm-0-95-75mm-90mm-镜头": {
-    "name": "徕卡 Leica M0.8电影镜头 21mm/24mm/28mm/35mm/50mm(0.95)/75mm/90mm)",
+    "name": "徕卡 Leica M0.8 电影镜头组 21/24/28/35/50(0.95)/75/90mm",
     "technicalSpecs": [
       {
         "label": "库存焦段",
@@ -11821,20 +10900,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "NiSi Athena Prime（库存称调校套组）",
     "checkedAt": "2026-10-17"
   },
-  "eq-nikon-尼康8mm鱼眼-镜头": {
-    "name": "尼康 Nikon 尼康8mm鱼眼",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "8 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-nikon-nikkor-8mm-镜头": {
-    "name": "尼康 Nikon Nikkor 8mm",
+    "name": "尼康 Nikon Nikkor 8mm 鱼眼",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -12136,7 +11203,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "lens-sirui-150-anamorphic-e": {
-    "name": "思锐 SIRUI 150mm 1.6× E口",
+    "name": "思锐 SIRUI 150mm 1.6× 变形镜头（E 口）",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -12445,7 +11512,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 135 mm f/1.8 lens family（型号未注明）",
+    "seriesLabel": "Sony 135 mm f/1.8 lens family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-14mm-镜头": {
@@ -12470,7 +11537,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 14 mm prime family（型号未注明）",
+    "seriesLabel": "Sony 14 mm prime family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-16-35mm-镜头": {
@@ -12495,7 +11562,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 16–35 mm zoom family（型号未注明）",
+    "seriesLabel": "Sony 16–35 mm zoom family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-2-镜头": {
@@ -12550,7 +11617,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 24–70 mm zoom family（型号未注明）",
+    "seriesLabel": "Sony 24–70 mm zoom family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-24mm-70mm-f-2-8-镜头": {
@@ -12599,7 +11666,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 24 mm prime family（型号未注明）",
+    "seriesLabel": "Sony 24 mm prime family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony28-135mm-镜头": {
@@ -12649,7 +11716,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 35 mm prime family（型号未注明）",
+    "seriesLabel": "Sony 35 mm prime family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-50mm-镜头": {
@@ -12674,7 +11741,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 50 mm prime family（型号未注明）",
+    "seriesLabel": "Sony 50 mm prime family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony70-200mm-镜头": {
@@ -12699,7 +11766,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 70–200 mm zoom family（型号未注明）",
+    "seriesLabel": "Sony 70–200 mm zoom family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-85mm-镜头": {
@@ -12724,11 +11791,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Sony 85 mm prime family（型号未注明）",
+    "seriesLabel": "Sony 85 mm prime family",
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-90mm-镜头": {
-    "name": "索尼 SONY 90mm",
+    "name": "索尼 SONY 90mm 微距镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -13099,13 +12166,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-2x-extender-pl-镜头": {
-    "name": "2X Extender - PL",
+  "eq-cooke-cooke-anamorphic-2x-138-405mm-t4-3-镜头": {
+    "name": "天蝎 Scorpio Anamorphic 2× 138-405mm T4.3 变焦镜头",
     "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-猎鹰15mm-镜头": {
-    "name": "猎鹰15mm",
+    "name": "猎鹰 15mm 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -13116,20 +12183,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-猎鹰25mm-镜头": {
-    "name": "猎鹰25mm",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "25 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-猎鹰35mm-镜头": {
-    "name": "猎鹰35mm",
+    "name": "猎鹰 35mm 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -13141,7 +12196,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-猎鹰50mm-镜头": {
-    "name": "猎鹰50mm",
+    "name": "猎鹰 50mm 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -13153,7 +12208,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-猎鹰85mm-镜头": {
-    "name": "猎鹰85mm",
+    "name": "猎鹰 85mm 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -13189,7 +12244,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "lens-teleconverter-2x-pl": {
-    "name": "PL口 2× 增倍镜",
+    "name": "PL 口 2× 增倍镜",
     "technicalSpecs": [
       {
         "label": "库存卡口",
@@ -16399,31 +15454,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Angénieux Type EZ-2 S35",
     "checkedAt": "2026-10-17"
   },
-  "eq-angenieux-安琴22-60-镜头": {
-    "name": "Angénieux 22-60",
-    "technicalSpecs": [
-      {
-        "label": "焦距范围",
-        "value": "22–60 mm",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "最大光圈",
-        "value": "T3.0",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "变焦倍率",
-        "value": "2.7×",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "seriesLabel": "Angénieux Type EZ-2 FF/VV",
-    "checkedAt": "2026-10-17"
-  },
   "eq-angenieux-安琴30-90-镜头": {
     "name": "Angénieux 30-90",
     "technicalSpecs": [
@@ -17363,7 +16393,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-angenieux-angenieux-type-ez-2-22-60mm-t3-0-镜头": {
-    "name": "Angénieux Type EZ-2 22-60mm T3",
+    "name": "安琴 Angénieux Type EZ-2 22-60mm T3（全画幅）",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -17380,30 +16410,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "变焦倍率",
         "value": "2.73×",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-angenieux-angenieux-full-frame-ez-2-22-60mm-t3-镜头": {
-    "name": "Angénieux Type EZ-2 FULL FRAME 22-60mm T3",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "22-60 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "库存画幅",
-        "value": "全画幅",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -17981,7 +16987,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-cine-magic-revolution-9-8-12-16-20-24-32-40-60-镜头": {
-    "name": "Cine Magic Revolution(9.8、12、16、20、24、32、40、60)",
+    "name": "Cine Magic Revolution 探针镜头（9.8/12/16/20/24/32/40/60mm）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -18471,7 +17477,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-140mm-t3-5-hawk-镜头": {
@@ -18496,7 +17502,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-28mm-t2-2-hawk-镜头": {
@@ -18521,7 +17527,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-35mm-t2-2-hawk-镜头": {
@@ -18546,7 +17552,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-45mm-t2-2-hawk-镜头": {
@@ -18571,7 +17577,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-55mm-t2-2-hawk-镜头": {
@@ -18596,7 +17602,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-65mm-t2-2-hawk-镜头": {
@@ -18621,7 +17627,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-lite-80mm-t2-2-hawk-镜头": {
@@ -18646,7 +17652,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Hawk V-Lite（倍率版本未注明）",
+    "seriesLabel": "Hawk V-Lite",
     "checkedAt": "2026-10-17"
   },
   "eq-hawk-hawk-v-plus-zoom-45-90mm-t2-8-hawk-镜头": {
@@ -19426,7 +18432,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-105-t1-9-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 105 T1.9",
+    "name": "KO ARTISTE Vintage Prime N 105mm T1.9",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19438,7 +18444,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-135-t2-1-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 135 T2.1",
+    "name": "KO ARTISTE Vintage Prime N 135mm T2.1",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19450,7 +18456,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-15-t3-6-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 15 T3.6",
+    "name": "KO ARTISTE Vintage Prime N 15mm T3.6",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19462,7 +18468,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-180-t2-9-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 180 T2.9",
+    "name": "KO ARTISTE Vintage Prime N 180mm T2.9",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19474,7 +18480,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-20-t2-9-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 20 T2.9",
+    "name": "KO ARTISTE Vintage Prime N 20mm T2.9",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19486,7 +18492,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-24-t2-1-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 24 T2.1",
+    "name": "KO ARTISTE Vintage Prime N 24mm T2.1",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19498,7 +18504,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-28-t2-1-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 28 T2.1",
+    "name": "KO ARTISTE Vintage Prime N 28mm T2.1",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19510,7 +18516,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-35-t1-5-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 35 T1.5",
+    "name": "KO ARTISTE Vintage Prime N 35mm T1.5",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19522,7 +18528,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-50-t1-3-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 50 T1.3",
+    "name": "KO ARTISTE Vintage Prime N 50mm T1.3",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19534,7 +18540,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-55-t1-3-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 55 T1.3",
+    "name": "KO ARTISTE Vintage Prime N 55mm T1.3",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19546,7 +18552,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-58-t1-3-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 58 T1.3",
+    "name": "KO ARTISTE Vintage Prime N 58mm T1.3",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19558,7 +18564,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-artiste-vintage-prime-n-85-t1-5-镜头": {
-    "name": "KO ARTISTE Vintage Prime N 85 T1.5",
+    "name": "KO ARTISTE Vintage Prime N 85mm T1.5",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -19642,7 +18648,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-optics-artiste-16-28mm-zoom-t2-9-镜头": {
-    "name": "KO Optics ARTISTE 16-28mm zoom T2.9",
+    "name": "KO Optics ARTISTE 16-28mm T2.9 变焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -19809,24 +18815,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "v5-restored-14": {
-    "name": "KO Optics ARTISTE 80mm Lens T2.8",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "80 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T2.8",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-ko-optics-artiste-80mm-t1-9-镜头": {
     "name": "KO Optics ARTISTE 80mm T1.9",
     "technicalSpecs": [
@@ -19839,6 +18827,24 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "光圈",
         "value": "T1.9",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "v5-restored-14": {
+    "name": "KO Optics ARTISTE 80mm T2.8",
+    "technicalSpecs": [
+      {
+        "label": "焦距",
+        "value": "80 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T2.8",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -21686,64 +20692,94 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-luma-tech-18mm-t-13-镜头": {
-    "name": "LUMA TECH 18mm T.13",
+    "name": "LUMA TECH 18mm T1.3 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
-        "value": "18 mm",
+        "value": "18mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T1.3",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-luma-tech-25mm-t-13-镜头": {
-    "name": "LUMA TECH 25mm T.13",
+    "name": "LUMA TECH 25mm T1.3 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
-        "value": "25 mm",
+        "value": "25mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T1.3",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-luma-tech-35mm-t-13-镜头": {
-    "name": "LUMA TECH 35mm T.13",
+    "name": "LUMA TECH 35mm T1.3 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
-        "value": "35 mm",
+        "value": "35mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T1.3",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-luma-tech-50mm-t-13-镜头": {
-    "name": "LUMA TECH 50mm T.13",
+    "name": "LUMA TECH 50mm T1.3 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
-        "value": "50 mm",
+        "value": "50mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T1.3",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-luma-tech-85mm-t-13-镜头": {
-    "name": "LUMA TECH 85mm T.13",
+    "name": "LUMA TECH 85mm T1.3 定焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
-        "value": "85 mm",
+        "value": "85mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光圈",
+        "value": "T1.3",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-mamiya-tls-mamiya-645-107mm-t2-8-镜头": {
     "name": "Mamiya 645 TLS 107mm T2.8",
@@ -21986,7 +21022,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-nipponscope-40-f2-lense-镜头": {
-    "name": "Nipponscope 40 F2 Lense",
+    "name": "Nipponscope 40mm F2 变形定焦镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -21998,7 +21034,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-nipponscope-50-f2-lense-镜头": {
-    "name": "Nipponscope 50 F2 Lense",
+    "name": "Nipponscope 50mm F2 变形定焦镜头",
     "technicalSpecs": [
       {
         "label": "光圈",
@@ -22010,12 +21046,12 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-p-s-p-s-cine-pl-pl-version-镜头": {
-    "name": "P+S Cine PL-PL version",
+    "name": "P+S Cine PL-PL 潜望镜头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-p-s-t-rex-superscope-and-skater-scope-mini-t-rex-镜头": {
-    "name": "P+S T-REX Superscope and Skater Scope MINI T-REX",
+    "name": "P+S Technik 探针镜头（T-REX Superscope / Skater Scope Mini T-REX）",
     "technicalSpecs": [
       {
         "label": "系列光学旋转",
@@ -22430,7 +21466,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-technovision-technovision-1-5x-100mm-t3-lense-镜头": {
-    "name": "Technovision 1.5×100mm T3 Lense",
+    "name": "Technovision 1.5× 100mm T3 变形镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -22454,7 +21490,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-technovision-technovision-1-5x-40-70-mm-t3-2-zoom-镜头": {
-    "name": "Technovision 1.5×40-70mm T3.2 zoom",
+    "name": "Technovision 1.5× 40-70mm T3.2 变形变焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -22478,7 +21514,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-technovision-technovision-1-5x-40mm-t2-2-lense-镜头": {
-    "name": "Technovision 1.5×40mm T2.2 Lense",
+    "name": "Technovision 1.5× 40mm T2.2 变形镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -22502,7 +21538,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-technovision-technovision-1-5x-50mm-t2-2-lense-镜头": {
-    "name": "Technovision 1.5×50mm T2.2 Lense",
+    "name": "Technovision 1.5× 50mm T2.2 变形镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -22526,7 +21562,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-technovision-technovision-1-5x-70-200-mm-t3-5-zoom-镜头": {
-    "name": "Technovision 1.5×70-200mm T3.5 zoom",
+    "name": "Technovision 1.5× 70-200mm T3.5 变形变焦镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -22550,7 +21586,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-technovision-technovision-1-5x-75mm-t3-lense-镜头": {
-    "name": "Technovision 1.5×75mm T3 Lense",
+    "name": "Technovision 1.5× 75mm T3 变形镜头",
     "technicalSpecs": [
       {
         "label": "焦距",
@@ -22567,30 +21603,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "变形压缩比",
         "value": "1.5×",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-tls-50mm-t0-95-镜头": {
-    "name": "TLS 50mm T0.95",
-    "technicalSpecs": [
-      {
-        "label": "焦距",
-        "value": "50 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光圈",
-        "value": "T0.95",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "镜身版本",
-        "value": "TLS 重制（库存标注）",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -22880,7 +21892,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-tokina-图丽百微-镜头": {
-    "name": "Tokina 图丽百微",
+    "name": "图丽 Tokina 100mm 微距镜头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -22993,8 +22005,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-4x5-6-fsnd-3-6-9-1-2-1-5-1-8-2-1-filter-滤镜": {
-    "name": "阿莱 ARRI 4×5.6 FSND.3/.6/.9/1.2/1.5/1.8/2.1 Filter",
+  "v67-arri-fsnd-0p3": {
+    "name": "阿莱 ARRI 4×5.6 FSND 0.3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23003,8 +22015,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9、1.2、1.5、1.8、2.1",
+        "label": "光学密度",
+        "value": "0.3",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -23015,7 +22027,151 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-arri-fsnd-0p6": {
+    "name": "阿莱 ARRI 4×5.6 FSND 0.6",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-arri-fsnd-0p9": {
+    "name": "阿莱 ARRI 4×5.6 FSND 0.9",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.9",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-arri-fsnd-1p2": {
+    "name": "阿莱 ARRI 4×5.6 FSND 1.2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-arri-fsnd-1p5": {
+    "name": "阿莱 ARRI 4×5.6 FSND 1.5",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.5",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-arri-fsnd-1p8": {
+    "name": "阿莱 ARRI 4×5.6 FSND 1.8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-arri-fsnd-2p1": {
+    "name": "阿莱 ARRI 4×5.6 FSND 2.1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "2.1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-arri-arri-4x5-6-pola-rotating-滤镜": {
     "name": "阿莱 ARRI 4×5.6 pola rotating",
@@ -23473,32 +22629,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-138mm-close-up-1-滤镜": {
-    "name": "138mm Close up +1",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "Ø138 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "屈光度",
-        "value": "+1 D",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光学类型",
-        "value": "近摄屈光镜（Close-up）",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-138mm-close-up-1-2-滤镜": {
-    "name": "138mm Close up +1/2",
+    "name": "138mm 普通近摄镜 +0.5 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23521,8 +22653,32 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-138mm-close-up-1-滤镜": {
+    "name": "138mm 普通近摄镜 +1 D",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "Ø138 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+1 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学类型",
+        "value": "近摄屈光镜（Close-up）",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-138mm-close-up-2-滤镜": {
-    "name": "138mm Close up +2",
+    "name": "138mm 普通近摄镜 +2 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23546,7 +22702,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-138mm-close-up-3-滤镜": {
-    "name": "138mm Close up +3",
+    "name": "138mm 普通近摄镜 +3 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23569,93 +22725,9 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-138mm-polarizar-138mm-滤镜": {
-    "name": "138mm Polarizar 138mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "Ø138 mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Polarizing",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-1x-ko-filter-colorful-effect-buddha-light-1-2-3-滤镜": {
-    "name": "1x KO Filter - Colorful Effect - Buddha Light 1,2,3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-1x-ko-filter-colorful-effect-peacock-black-1-2-3-滤镜": {
-    "name": "1x KO Filter - Colorful Effect - Peacock Black 1,2,3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-1x-ko-filter-colorful-effect-peacock-blue-1-2-3-滤镜": {
-    "name": "1x KO Filter - Colorful Effect - Peacock Blue 1,2,3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-1x-ko-filter-colorful-effect-peacock-golden-1-2-3-滤镜": {
-    "name": "1x KO Filter - Colorful Effect - Peacock Golden 1,2,3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-1x-ko-filter-colorful-effect-peacock-green-1-2-3-滤镜": {
-    "name": "1x KO Filter - Colorful Effect - Peacock Green 1,2,3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-red-1x-ko-filter-colorful-effect-peacock-red-1-2-3-滤镜": {
-    "name": "1x KO Filter - Colorful Effect - Peacock Red 1,2,3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-x5-6-antique-suede-1-2-1-4-1-8-1-2-3-滤镜": {
-    "name": "4\"x5.6\" Antique Suede 1/2,1/4,1/8,1,2,3",
-    "technicalSpecs": [
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-4-x5-6-chocolate-1-滤镜": {
     "name": "4\"x5.6\" Chocolate 1",
     "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-x5-6-coral-1-2-3-滤镜": {
-    "name": "4\"x5.6\" coral 1,2,3",
-    "technicalSpecs": [
-      {
-        "label": "滤镜类型",
-        "value": "Coral",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-x5-6-filter-tobacco-1-2-1-4-1-8-1-2-滤镜": {
-    "name": "4\"x5.6\" Filter Tobacco 1/2,1/4,1/8,1,2",
-    "technicalSpecs": [
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-4-x5-6-sepia-filter-1-滤镜": {
@@ -23688,8 +22760,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-4x5-6-fog-filters-1-2-滤镜": {
-    "name": "4×5.6 Fog Filters 1,2",
+  "v67-warm-1of4": {
+    "name": "4×5.6 暖白柔 Warm Pro-Mis 1/4",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23698,40 +22770,22 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
         "label": "滤镜类型",
-        "value": "Fog",
+        "value": "柔化滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-通用-4x5-6-star-filters-2-4-滤镜": {
-    "name": "4×5.6 Star Filters 2,4",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4x5-6-tangore-filters-1-2-3-滤镜": {
-    "name": "4×5.6 TANGORE Filters 1,2,3",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4x5-6-warm-pro-mis-1-8-1-4-filter-滤镜": {
-    "name": "4×5.6 Warm Pro-Mis 1/8,1/4 Filter",
+  "v67-warm-1of8": {
+    "name": "4×5.6 暖白柔 Warm Pro-Mis 1/8",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23744,12 +22798,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "value": "1/8",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-通用-4x5-6-blue-grad-1-2-滤镜": {
-    "name": "4×5.6\" Blue Grad 1,2",
+  "v67-suede-1": {
+    "name": "4×5.6 Antique Suede 1",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -23758,13 +22818,547 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "渐变形式",
-        "value": "Grad",
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-suede-1of2": {
+    "name": "4×5.6 Antique Suede 1/2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-suede-1of4": {
+    "name": "4×5.6 Antique Suede 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-suede-1of8": {
+    "name": "4×5.6 Antique Suede 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-suede-2": {
+    "name": "4×5.6 Antique Suede 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-suede-3": {
+    "name": "4×5.6 Antique Suede 3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-grad-1": {
+    "name": "4×5.6 Blue Grad 蓝渐变 1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-grad-2": {
+    "name": "4×5.6 Blue Grad 蓝渐变 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-coral-1": {
+    "name": "4×5.6 Coral 珊瑚 1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-coral-2": {
+    "name": "4×5.6 Coral 珊瑚 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-coral-3": {
+    "name": "4×5.6 Coral 珊瑚 3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-fog-1": {
+    "name": "4×5.6 Fog 1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-fog-2": {
+    "name": "4×5.6 Fog 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-star-2": {
+    "name": "4×5.6 Star 星光 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-star-4": {
+    "name": "4×5.6 Star 星光 4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-orange-1": {
+    "name": "4×5.6 TANGORE 橘色 1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-orange-2": {
+    "name": "4×5.6 TANGORE 橘色 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-orange-3": {
+    "name": "4×5.6 TANGORE 橘色 3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tobacco-1": {
+    "name": "4×5.6 Tobacco 烟草 1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tobacco-1of2": {
+    "name": "4×5.6 Tobacco 烟草 1/2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tobacco-1of4": {
+    "name": "4×5.6 Tobacco 烟草 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tobacco-1of8": {
+    "name": "4×5.6 Tobacco 烟草 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tobacco-2": {
+    "name": "4×5.6 Tobacco 烟草 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4x5-6-orange-grad-2-滤镜": {
     "name": "4×5.6\" Orange Grad 2",
@@ -23796,228 +23390,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "密度/等级",
         "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clear-satin-1mm-滤镜": {
-    "name": "4×5.65 Clear Satin 1mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "1mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clear-satin-2mm-滤镜": {
-    "name": "4×5.65 Clear Satin 2mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "2mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clear-satin-3mm-滤镜": {
-    "name": "4×5.65 Clear Satin 3mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "3mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clear-satin-4mm-滤镜": {
-    "name": "4×5.65 Clear Satin 4mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "4mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clr-blue-1-滤镜": {
-    "name": "4×5.65 CLR/BLUE 1#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clr-blue-2-滤镜": {
-    "name": "4×5.65 CLR/BLUE 2#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "2#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clr-blue-3-滤镜": {
-    "name": "4×5.65 CLR/BLUE 3#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "3#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clr-sunset-1-滤镜": {
-    "name": "4×5.65 CLR/Sunset 1#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Sunset",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clr-sunset-2-滤镜": {
-    "name": "4×5.65 CLR/Sunset 2#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "2#",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Sunset",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-clr-sunset-3-滤镜": {
-    "name": "4×5.65 CLR/Sunset 3#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "3#",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Sunset",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -24139,40 +23511,58 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-4-5-65-filter-he-3-滤镜": {
-    "name": "4×5.65 Filter HE 3",
+    "name": "4×5.65 硬边灰渐变 HE 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "4×5.65",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-he-6-滤镜": {
-    "name": "4×5.65 Filter HE 6",
+    "name": "4×5.65 硬边灰渐变 HE 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "4×5.65",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "6",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-he-9-滤镜": {
-    "name": "4×5.65 Filter HE 9",
+    "name": "4×5.65 硬边灰渐变 HE 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "4×5.65",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "9",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "v5-restored-16": {
     "name": "4×5.65 Filter IRND 1.2 灰片",
@@ -24223,7 +23613,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "v5-restored-18": {
-    "name": "4×5.65 Filter IRND 3 灰片",
+    "name": "4×5.65 IRND 灰片 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -24232,22 +23622,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "IRND",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "v5-restored-19": {
-    "name": "4×5.65 Filter IRND 6 灰片",
+    "name": "4×5.65 IRND 灰片 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -24256,22 +23640,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "6",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "IRND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "v5-restored-20": {
-    "name": "4×5.65 Filter IRND 9 灰片",
+    "name": "4×5.65 IRND 灰片 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -24280,22 +23658,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "9",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "IRND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "v5-restored-21": {
-    "name": "4×5.65 Filter ND 3 灰片",
+    "name": "4×5.65 ND 灰片 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -24304,22 +23676,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "3",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "v5-restored-22": {
-    "name": "4×5.65 Filter ND 6 灰片",
+    "name": "4×5.65 ND 灰片 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -24328,22 +23694,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "6",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "v5-restored-23": {
-    "name": "4×5.65 Filter ND 9 灰片",
+    "name": "4×5.65 ND 灰片 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -24352,55 +23712,67 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "9",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-se-3-滤镜": {
-    "name": "4×5.65 Filter SE 3",
+    "name": "4×5.65 软边灰渐变 SE 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "4×5.65",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-se-6-滤镜": {
-    "name": "4×5.65 Filter SE 6",
+    "name": "4×5.65 软边灰渐变 SE 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "4×5.65",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "6",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-se-9-滤镜": {
-    "name": "4×5.65 Filter SE 9",
+    "name": "4×5.65 软边灰渐变 SE 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "4×5.65",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "9",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-fog-1-滤镜": {
     "name": "4×5.65 Fog 1",
@@ -24412,13 +23784,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
         "label": "滤镜类型",
         "value": "Fog",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-fog-1-2-滤镜": {
     "name": "4×5.65 Fog 1/2",
@@ -24443,6 +23821,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "checkedAt": "2026-10-17"
+  },
+  "apm-4565-fog-quarter": {
+    "name": "4×5.65 Fog 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Fog",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-fog-1-8-滤镜": {
     "name": "4×5.65 Fog 1/8",
@@ -24480,228 +23882,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "滤镜类型",
         "value": "IRND",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-blue-1mm-滤镜": {
-    "name": "4×5.65 Satin Blue 1mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "1mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-blue-2mm-滤镜": {
-    "name": "4×5.65 Satin Blue 2mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "2mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-blue-3mm-滤镜": {
-    "name": "4×5.65 Satin Blue 3mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "3mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-blue-4mm-滤镜": {
-    "name": "4×5.65 Satin Blue 4mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "4mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-sidelong-1mm-滤镜": {
-    "name": "4×5.65 Satin(Sidelong) 1mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "1mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-sidelong-2mm-滤镜": {
-    "name": "4×5.65 Satin(Sidelong) 2mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "2mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-satin-sidelong-3mm-滤镜": {
-    "name": "4×5.65 Satin(Sidelong) 3mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "3mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-se-hor-1-滤镜": {
-    "name": "4×5.65 SE/HOR 1#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-se-hor-2-滤镜": {
-    "name": "4×5.65 SE/HOR 2#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "2#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-65-se-hor-3-滤镜": {
-    "name": "4×5.65 SE/HOR 3#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "3#",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -24846,228 +24026,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-6-6-6-6-clear-satin-1mm-滤镜": {
-    "name": "6.6×6.6 Clear Satin 1mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "1mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clear-satin-2mm-滤镜": {
-    "name": "6.6×6.6 Clear Satin 2mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "2mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clear-satin-3mm-滤镜": {
-    "name": "6.6×6.6 Clear Satin 3mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "3mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clear-satin-4mm-滤镜": {
-    "name": "6.6×6.6 Clear Satin 4mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "4mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clr-blue-1-滤镜": {
-    "name": "6.6×6.6 CLR/BLUE 1#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clr-blue-2-滤镜": {
-    "name": "6.6×6.6 CLR/BLUE 2#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "2#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clr-blue-3-滤镜": {
-    "name": "6.6×6.6 CLR/BLUE 3#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "3#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clr-sunset-1-滤镜": {
-    "name": "6.6×6.6 CLR/Sunset 1#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Sunset",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clr-sunset-2-滤镜": {
-    "name": "6.6×6.6 CLR/Sunset 2#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "2#",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Sunset",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-clr-sunset-3-滤镜": {
-    "name": "6.6×6.6 CLR/Sunset 3#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "3#",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Sunset",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-6-6-6-6-coral-1-2-滤镜": {
     "name": "6.6×6.6 Coral 1/2",
     "technicalSpecs": [
@@ -25171,40 +24129,58 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-6-6-6-6-filter-he-3-滤镜": {
-    "name": "6.6×6.6 Filter HE 3",
+    "name": "6.6×6.6 硬边灰渐变 HE 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "6.6×6.6",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-he-6-滤镜": {
-    "name": "6.6×6.6 Filter HE 6",
+    "name": "6.6×6.6 硬边灰渐变 HE 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "6.6×6.6",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "6",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-he-9-滤镜": {
-    "name": "6.6×6.6 Filter HE 9",
+    "name": "6.6×6.6 硬边灰渐变 HE 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "6.6×6.6",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "9",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-irnd-1-2-滤镜": {
     "name": "6.6×6.6 Filter IRND 1.2",
@@ -25255,7 +24231,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-6-6-6-6-filter-irnd-3-滤镜": {
-    "name": "6.6×6.6 Filter IRND 3",
+    "name": "6.6×6.6 IRND 灰片 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25264,22 +24240,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "IRND",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-irnd-6-滤镜": {
-    "name": "6.6×6.6 Filter IRND 6",
+    "name": "6.6×6.6 IRND 灰片 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25288,22 +24258,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "6",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "IRND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-irnd-9-滤镜": {
-    "name": "6.6×6.6 Filter IRND 9",
+    "name": "6.6×6.6 IRND 灰片 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25312,22 +24276,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "9",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "IRND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-nd-3-滤镜": {
-    "name": "6.6×6.6 Filter ND 3",
+    "name": "6.6×6.6 ND 灰片 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25336,22 +24294,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "3",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-nd-6-滤镜": {
-    "name": "6.6×6.6 Filter ND 6",
+    "name": "6.6×6.6 ND 灰片 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25360,22 +24312,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "6",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-nd-9-滤镜": {
-    "name": "6.6×6.6 Filter ND 9",
+    "name": "6.6×6.6 ND 灰片 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25384,73 +24330,67 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
+        "label": "原标号",
         "value": "9",
         "provenance": "inventory",
         "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-filter-polarizar-滤镜": {
-    "name": "6.6×6.6 Filter Polarizar",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Polarizing",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-se-3-滤镜": {
-    "name": "6.6×6.6 Filter SE 3",
+    "name": "6.6×6.6 软边灰渐变 SE 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "6.6×6.6",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-se-6-滤镜": {
-    "name": "6.6×6.6 Filter SE 6",
+    "name": "6.6×6.6 软边灰渐变 SE 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "6.6×6.6",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "6",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-filter-se-9-滤镜": {
-    "name": "6.6×6.6 Filter SE 9",
+    "name": "6.6×6.6 软边灰渐变 SE 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
         "value": "6.6×6.6",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "9",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-fog-1-滤镜": {
     "name": "6.6×6.6 Fog 1",
@@ -25536,228 +24476,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "滤镜类型",
         "value": "Fog",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-blue-1mm-滤镜": {
-    "name": "6.6×6.6 Satin Blue 1mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "1mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-blue-2mm-滤镜": {
-    "name": "6.6×6.6 Satin Blue 2mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "2mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-blue-3mm-滤镜": {
-    "name": "6.6×6.6 Satin Blue 3mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "3mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-blue-4mm-滤镜": {
-    "name": "6.6×6.6 Satin Blue 4mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "4mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-sidelong-1mm-滤镜": {
-    "name": "6.6×6.6 Satin(Sidelong) 1mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "1mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-sidelong-2mm-滤镜": {
-    "name": "6.6×6.6 Satin(Sidelong) 2mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "2mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-satin-sidelong-3mm-滤镜": {
-    "name": "6.6×6.6 Satin(Sidelong) 3mm",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜厚度",
-        "value": "3mm",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Satin",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-se-hor-1-滤镜": {
-    "name": "6.6×6.6 SE/HOR 1#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-se-hor-2-滤镜": {
-    "name": "6.6×6.6 SE/HOR 2#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "2#",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-se-hor-3-滤镜": {
-    "name": "6.6×6.6 SE/HOR 3#",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6×6.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "3#",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -25969,7 +24687,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-6x6-nd3-grad-he-滤镜": {
-    "name": "6×6\" ND3 Grad HE",
+    "name": "6×6 硬边灰渐变 HE 原标号 3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -25978,22 +24696,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
-        "value": "ND3",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
+        "label": "原标号",
+        "value": "3",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6x6-nd6-grad-he-滤镜": {
-    "name": "6×6\" ND6 Grad HE",
+    "name": "6×6 硬边灰渐变 HE 原标号 6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26002,22 +24714,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
-        "value": "ND6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
+        "label": "原标号",
+        "value": "6",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6x6-nd9-grad-he-滤镜": {
-    "name": "6×6\" ND9 Grad HE",
+    "name": "6×6 硬边灰渐变 HE 原标号 9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26026,19 +24732,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND库存等级标记",
-        "value": "ND9",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "ND",
+        "label": "原标号",
+        "value": "9",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6x6-sunset-grad-1-滤镜": {
     "name": "6×6\" Sunset Grad 1",
@@ -26088,9 +24788,933 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-4-5-65-se-hor-1-滤镜": {
+    "name": "橙渐变 4×5.65 SE/HOR 1#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-se-hor-2-滤镜": {
+    "name": "橙渐变 4×5.65 SE/HOR 2#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-se-hor-3-滤镜": {
+    "name": "橙渐变 4×5.65 SE/HOR 3#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-se-hor-1-滤镜": {
+    "name": "橙渐变 6.6×6.6 SE/HOR 1#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-se-hor-2-滤镜": {
+    "name": "橙渐变 6.6×6.6 SE/HOR 2#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-se-hor-3-滤镜": {
+    "name": "橙渐变 6.6×6.6 SE/HOR 3#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clear-satin-1mm-滤镜": {
+    "name": "拉丝 4×5.65 Clear Satin 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "1mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clear-satin-2mm-滤镜": {
+    "name": "拉丝 4×5.65 Clear Satin 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "2mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clear-satin-3mm-滤镜": {
+    "name": "拉丝 4×5.65 Clear Satin 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "3mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clear-satin-4mm-滤镜": {
+    "name": "拉丝 4×5.65 Clear Satin 4mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "4mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clear-satin-1mm-滤镜": {
+    "name": "拉丝 6.6×6.6 Clear Satin 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "1mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clear-satin-2mm-滤镜": {
+    "name": "拉丝 6.6×6.6 Clear Satin 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "2mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clear-satin-3mm-滤镜": {
+    "name": "拉丝 6.6×6.6 Clear Satin 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "3mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clear-satin-4mm-滤镜": {
+    "name": "拉丝 6.6×6.6 Clear Satin 4mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "4mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clr-blue-1-滤镜": {
+    "name": "蓝渐变 4×5.65 CLR/BLUE 1#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clr-blue-2-滤镜": {
+    "name": "蓝渐变 4×5.65 CLR/BLUE 2#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clr-blue-3-滤镜": {
+    "name": "蓝渐变 4×5.65 CLR/BLUE 3#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clr-blue-1-滤镜": {
+    "name": "蓝渐变 6.6×6.6 CLR/BLUE 1#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clr-blue-2-滤镜": {
+    "name": "蓝渐变 6.6×6.6 CLR/BLUE 2#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clr-blue-3-滤镜": {
+    "name": "蓝渐变 6.6×6.6 CLR/BLUE 3#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3#",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-blue-1mm-滤镜": {
+    "name": "蓝拉丝 4×5.65 Satin Blue 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "1mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-blue-2mm-滤镜": {
+    "name": "蓝拉丝 4×5.65 Satin Blue 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "2mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-blue-3mm-滤镜": {
+    "name": "蓝拉丝 4×5.65 Satin Blue 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "3mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-blue-4mm-滤镜": {
+    "name": "蓝拉丝 4×5.65 Satin Blue 4mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "4mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-blue-1mm-滤镜": {
+    "name": "蓝拉丝 6.6×6.6 Satin Blue 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "1mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-blue-2mm-滤镜": {
+    "name": "蓝拉丝 6.6×6.6 Satin Blue 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "2mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-blue-3mm-滤镜": {
+    "name": "蓝拉丝 6.6×6.6 Satin Blue 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "3mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-blue-4mm-滤镜": {
+    "name": "蓝拉丝 6.6×6.6 Satin Blue 4mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "4mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-138mm-polarizar-138mm-滤镜": {
+    "name": "偏振镜 138 mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "Ø138 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Polarizing",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-filter-polarizar-滤镜": {
+    "name": "偏振镜 6.6×6.6",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Polarizing",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clr-sunset-1-滤镜": {
+    "name": "日落 4×5.65 CLR/Sunset 1#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1#",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Sunset",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clr-sunset-2-滤镜": {
+    "name": "日落 4×5.65 CLR/Sunset 2#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2#",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Sunset",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-clr-sunset-3-滤镜": {
+    "name": "日落 4×5.65 CLR/Sunset 3#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3#",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Sunset",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clr-sunset-1-滤镜": {
+    "name": "日落 6.6×6.6 CLR/Sunset 1#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1#",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Sunset",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clr-sunset-2-滤镜": {
+    "name": "日落 6.6×6.6 CLR/Sunset 2#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2#",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Sunset",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-clr-sunset-3-滤镜": {
+    "name": "日落 6.6×6.6 CLR/Sunset 3#",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3#",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Sunset",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "filter-kaleidoscope": {
     "name": "万花筒滤镜",
     "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-sidelong-1mm-滤镜": {
+    "name": "斜拉丝 4×5.65 Satin(Sidelong) 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "1mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-sidelong-2mm-滤镜": {
+    "name": "斜拉丝 4×5.65 Satin(Sidelong) 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "2mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-4-5-65-satin-sidelong-3mm-滤镜": {
+    "name": "斜拉丝 4×5.65 Satin(Sidelong) 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "3mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-sidelong-1mm-滤镜": {
+    "name": "斜拉丝 6.6×6.6 Satin(Sidelong) 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "1mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-sidelong-2mm-滤镜": {
+    "name": "斜拉丝 6.6×6.6 Satin(Sidelong) 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "2mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-6-6-6-satin-sidelong-3mm-滤镜": {
+    "name": "斜拉丝 6.6×6.6 Satin(Sidelong) 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6.6×6.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜厚度",
+        "value": "3mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Satin",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "filter-peacock-flare": {
@@ -26103,8 +25727,67 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-ko-colorful-streak-4x5-6-1-2-3mm-滤镜": {
-    "name": "KO Colorful Streak 4×5.6 1,2,3mm",
+  "eq-schneider-schneider-4x5-6-glimmer-glass-1-2-3-filter-滤镜": {
+    "name": "Glimmerglass 微光滤镜",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-buddha-1": {
+    "name": "KO Buddha Light 佛光炫光镜 #1",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-buddha-2": {
+    "name": "KO Buddha Light 佛光炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-buddha-3": {
+    "name": "KO Buddha Light 佛光炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-ko-streak-1": {
+    "name": "KO Colorful Streak 彩色拉丝滤镜 4×5.6 1mm",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26113,122 +25796,645 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
+        "label": "宽度",
+        "value": "1 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
         "label": "滤镜类型",
-        "value": "Streak",
+        "value": "拉丝滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-ko-streak-2": {
+    "name": "KO Colorful Streak 彩色拉丝滤镜 4×5.6 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "2 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-ko-streak-3": {
+    "name": "KO Colorful Streak 彩色拉丝滤镜 4×5.6 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "3 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-ko-filter-colorful-effect-peacock-滤镜": {
     "name": "KO Filter - Colorful Effect - Peacock",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-ko-filter-colorful-effect-peacock-sliver-1-2-3-4-5-6-滤镜": {
-    "name": "KO Filter - Colorful Effect - Peacock Sliver 1,2,3,4,5,6",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-schneider-138mm-schneider-1-滤镜": {
-    "name": "Schneider 138mm 1",
+  "v67-peacock-black-1": {
+    "name": "KO Peacock Black 黑孔雀炫光镜 #1",
     "technicalSpecs": [
       {
-        "label": "滤镜尺寸",
-        "value": "Ø138 mm",
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-black-2": {
+    "name": "KO Peacock Black 黑孔雀炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-black-3": {
+    "name": "KO Peacock Black 黑孔雀炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-blue-1": {
+    "name": "KO Peacock Blue 蓝孔雀炫光镜 #1",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-blue-2": {
+    "name": "KO Peacock Blue 蓝孔雀炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-blue-3": {
+    "name": "KO Peacock Blue 蓝孔雀炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-golden-1": {
+    "name": "KO Peacock Golden 金孔雀炫光镜 #1",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-golden-2": {
+    "name": "KO Peacock Golden 金孔雀炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-golden-3": {
+    "name": "KO Peacock Golden 金孔雀炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-green-1": {
+    "name": "KO Peacock Green 绿孔雀炫光镜 #1",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-green-2": {
+    "name": "KO Peacock Green 绿孔雀炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-green-3": {
+    "name": "KO Peacock Green 绿孔雀炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-red-1": {
+    "name": "KO Peacock Red 红孔雀炫光镜 #1",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-red-2": {
+    "name": "KO Peacock Red 红孔雀炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-red-3": {
+    "name": "KO Peacock Red 红孔雀炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-silver-1": {
+    "name": "KO Peacock Silver 银孔雀炫光镜 #1",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-silver-2": {
+    "name": "KO Peacock Silver 银孔雀炫光镜 #2",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-silver-3": {
+    "name": "KO Peacock Silver 银孔雀炫光镜 #3",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-silver-4": {
+    "name": "KO Peacock Silver 银孔雀炫光镜 #4",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-silver-5": {
+    "name": "KO Peacock Silver 银孔雀炫光镜 #5",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "5",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-peacock-silver-6": {
+    "name": "KO Peacock Silver 银孔雀炫光镜 #6",
+    "technicalSpecs": [
+      {
+        "label": "原标号",
+        "value": "6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "特效滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-schneider-138mm-schneider-1-2-滤镜": {
-    "name": "Schneider 138mm 1/2",
+    "name": "Schneider 138mm 分裂近摄镜 +0.5 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
-        "value": "Ø138 mm",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+0.5 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "分裂近摄镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "eq-schneider-138mm-schneider-1-滤镜": {
+    "name": "Schneider 138mm 分裂近摄镜 +1 D",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+1 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "分裂近摄镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-schneider-138mm-schneider-2-滤镜": {
-    "name": "Schneider 138mm 2",
+    "name": "Schneider 138mm 分裂近摄镜 +2 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
-        "value": "Ø138 mm",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+2 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "分裂近摄镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-schneider-138mm-schneider-3-滤镜": {
-    "name": "Schneider 138mm 3",
+    "name": "Schneider 138mm 分裂近摄镜 +3 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
-        "value": "Ø138 mm",
+        "value": "138mm",
         "provenance": "inventory",
         "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-schneider-schneider-138mm-diopter-1-2-1-2-3-filter-滤镜": {
-    "name": "Schneider 138mm DIOPTER 1/2,1,2,3 Filter",
-    "technicalSpecs": [
+      },
       {
-        "label": "滤镜尺寸",
-        "value": "Ø138 mm",
+        "label": "屈光度",
+        "value": "+3 D",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "近摄屈光镜",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "近摄屈光度档位",
-        "value": "+0.5、+1、+2、+3 D",
+        "value": "分裂近摄镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-schneider-schneider-138mm-diopter-split-1-2-1-2-3-滤镜": {
-    "name": "Schneider 138mm DIOPTER SPLIT 1/2,1,2,3",
+  "v67-close-0p5": {
+    "name": "Schneider 138mm 普通近摄镜 +0.5 D",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
-        "value": "Ø138 mm",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+0.5 D",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "分割近摄屈光镜",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "近摄屈光度档位",
-        "value": "+0.5、+1、+2、+3 D",
+        "value": "近摄与分裂",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-schneider-schneider-4x5-6-streak-blue-1-2-3-4mm-滤镜": {
-    "name": "Schneider 4×5.6 Streak Blue 1/2/3/4mm",
+  "v67-close-1": {
+    "name": "Schneider 138mm 普通近摄镜 +1 D",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+1 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "近摄与分裂",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-close-2": {
+    "name": "Schneider 138mm 普通近摄镜 +2 D",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+2 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "近摄与分裂",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-close-3": {
+    "name": "Schneider 138mm 普通近摄镜 +3 D",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "138mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "屈光度",
+        "value": "+3 D",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "近摄与分裂",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-blue-1": {
+    "name": "Schneider 4×5.6 蓝拉丝 1mm",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26237,22 +26443,124 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "密度/等级",
-        "value": "1/2",
+        "label": "宽度",
+        "value": "1 mm",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "Streak",
+        "value": "拉丝滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-blue-2": {
+    "name": "Schneider 4×5.6 蓝拉丝 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "2 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-blue-3": {
+    "name": "Schneider 4×5.6 蓝拉丝 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "3 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-blue-4": {
+    "name": "Schneider 4×5.6 蓝拉丝 4mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "4 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-schneider-施耐德分裂镜-摄影机附件": {
+    "name": "Schneider 施耐德分裂镜",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-4x5-65-black-frost-1-4-1-8-滤镜": {
-    "name": "Schneider-Kreuznach Black Frost 4×5.65 1/4,1/8",
+  "eq-schneider-施耐德黑魔法柔-摄影机附件": {
+    "name": "Schneider 施耐德黑魔法柔",
+    "technicalSpecs": [
+      {
+        "label": "可选强度",
+        "value": "1/8、1/4、1/2、1、2（片式）",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "片式规格",
+        "value": "4 × 4、4 × 5.65、6.6 × 6.6 in",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "片式玻璃厚度",
+        "value": "4 mm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Schneider-Kreuznach Hollywood Black Magic",
+    "checkedAt": "2026-10-17"
+  },
+  "v67-frost-1of4": {
+    "name": "Schneider-Kreuznach Black Frost 4×5.65 1/4",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26268,12 +26576,36 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "滤镜类型",
-        "value": "Frost",
+        "value": "柔化滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-frost-1of8": {
+    "name": "Schneider-Kreuznach Black Frost 4×5.65 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-classic-soft-1-滤镜": {
     "name": "Schneider-Kreuznach Classic Soft 4×5.65 1",
@@ -26285,20 +26617,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Classic Soft",
+        "label": "密度/等级",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "以微透镜折射形成柔化叠加，保持对比度并柔化高光。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "Classic Soft",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Schneider Classic Soft 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-classic-soft-1-2-滤镜": {
     "name": "Schneider-Kreuznach Classic Soft 4×5.65 1/2",
@@ -26324,8 +26655,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-schneider-schneider-4x5-65-classic-soft-1-2-1-4-1-8-filter-滤镜": {
-    "name": "Schneider-Kreuznach Classic Soft 4×5.65 1/2,1/4,1/8",
+  "apm-4565-filter-classic-soft-quarter": {
+    "name": "Schneider-Kreuznach Classic Soft 4×5.65 1/4",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26335,7 +26666,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "密度/等级",
-        "value": "1/2",
+        "value": "1/4",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -26346,7 +26677,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-classic-soft-1-8-滤镜": {
     "name": "Schneider-Kreuznach Classic Soft 4×5.65 1/8",
@@ -26479,20 +26810,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Hollywood Black Magic",
+        "label": "密度/等级",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "持续柔和晕光，兼具柔化与降低反差并保留黑位和色彩。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "Hollywood Black Magic",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Schneider Hollywood Black Magic 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-hollywood-black-magic-1-2-滤镜": {
     "name": "Schneider-Kreuznach Hollywood Black Magic 4×5.65 1/2",
@@ -26518,8 +26848,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-schneider-schneider-4x5-65-hlywd-blk-magic-1-2-1-4-1-8-滤镜": {
-    "name": "Schneider-Kreuznach Hollywood Black Magic 4×5.65 1/2,1/4,1/8",
+  "apm-4565-hollywood-black-magic-quarter": {
+    "name": "Schneider-Kreuznach Hollywood Black Magic 4×5.65 1/4",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26529,7 +26859,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "密度/等级",
-        "value": "1/2",
+        "value": "1/4",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -26540,7 +26870,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-hollywood-black-magic-1-8-滤镜": {
     "name": "Schneider-Kreuznach Hollywood Black Magic 4×5.65 1/8",
@@ -26663,6 +26993,318 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "v67-streak-white-1": {
+    "name": "Tiffen 4×5.6 水平白拉丝 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "1 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-white-2": {
+    "name": "Tiffen 4×5.6 水平白拉丝 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "2 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-white-3": {
+    "name": "Tiffen 4×5.6 水平白拉丝 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "3 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-white-4": {
+    "name": "Tiffen 4×5.6 水平白拉丝 4mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "4 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-red-1": {
+    "name": "Tiffen 4×5.6 水平红拉丝 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "1 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-red-2": {
+    "name": "Tiffen 4×5.6 水平红拉丝 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "2 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-red-3": {
+    "name": "Tiffen 4×5.6 水平红拉丝 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "3 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-green-1": {
+    "name": "Tiffen 4×5.6 水平绿拉丝 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "1 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-green-2": {
+    "name": "Tiffen 4×5.6 水平绿拉丝 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "2 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-green-3": {
+    "name": "Tiffen 4×5.6 水平绿拉丝 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "3 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-purple-1": {
+    "name": "Tiffen 4×5.6 水平紫拉丝 1mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "1 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-purple-2": {
+    "name": "Tiffen 4×5.6 水平紫拉丝 2mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "2 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-streak-purple-3": {
+    "name": "Tiffen 4×5.6 水平紫拉丝 3mm",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "宽度",
+        "value": "3 mm",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "拉丝滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
   "eq-tiffen-tiffen-4x5-6-cool-day-for-night-滤镜": {
     "name": "Tiffen 4×5.6 cool day for night",
     "technicalSpecs": [
@@ -26675,32 +27317,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-4x5-6-gold-1-2-滤镜": {
-    "name": "Tiffen 4×5.6 Gold 1、 2",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-gold-diffusion1-2-1-2-滤镜": {
-    "name": "Tiffen 4×5.6 Gold diffusion1/2 、1、 2",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-irnd-3-6-9-1-2-1-5-1-8-2-1-filter-滤镜": {
-    "name": "Tiffen 4×5.6 IRND.3/.6/.9/1.2/1.5/1.8/2.1 Filter",
+  "v67-gold-1": {
+    "name": "Tiffen 4×5.6 Gold 金黄 1",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26709,8 +27327,128 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9、1.2、1.5、1.8、2.1",
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-gold-2": {
+    "name": "Tiffen 4×5.6 Gold 金黄 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "调色滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-gold-diff-1": {
+    "name": "Tiffen 4×5.6 Gold Diffusion 金色漫反射 1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-gold-diff-1of2": {
+    "name": "Tiffen 4×5.6 Gold Diffusion 金色漫反射 1/2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-gold-diff-2": {
+    "name": "Tiffen 4×5.6 Gold Diffusion 金色漫反射 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-0p3": {
+    "name": "Tiffen 4×5.6 IRND 0.3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.3",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -26721,7 +27459,151 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-0p6": {
+    "name": "Tiffen 4×5.6 IRND 0.6",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-0p9": {
+    "name": "Tiffen 4×5.6 IRND 0.9",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.9",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-1p2": {
+    "name": "Tiffen 4×5.6 IRND 1.2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-1p5": {
+    "name": "Tiffen 4×5.6 IRND 1.5",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.5",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-1p8": {
+    "name": "Tiffen 4×5.6 IRND 1.8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-irnd-2p1": {
+    "name": "Tiffen 4×5.6 IRND 2.1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "2.1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-tiffen-tiffen-4x5-6-pol-filter-滤镜": {
     "name": "Tiffen 4×5.6 POL Filter",
@@ -26729,102 +27611,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "滤镜尺寸",
         "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-streak-1-2-3-4mm-hor-滤镜": {
-    "name": "Tiffen 4×5.6 streak 1/2/3/4mm HOR",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Streak",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-streak-green-1-2-3mm-hor-滤镜": {
-    "name": "Tiffen 4×5.6 streak green 1/2/3mm HOR",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Streak",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-streak-purple-1-2-3mm-hor-滤镜": {
-    "name": "Tiffen 4×5.6 streak purple 1/2/3mm HOR",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Streak",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-red-tiffen-4x5-6-streak-red-1-2-3mm-hor-滤镜": {
-    "name": "Tiffen 4×5.6 streak red 1/2/3mm HOR",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.6",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Streak",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -26849,8 +27635,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "v5-restored-25": {
-    "name": "Tiffen 4×5.65 ND.3/.6/.9/1.2 Soft Grad Filter",
+  "v67-tif-se-3": {
+    "name": "Tiffen 4×5.65 软边灰渐变 SE #3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26859,22 +27645,22 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9、1.2",
+        "label": "原标号",
+        "value": "3",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "ND",
+        "value": "渐变滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "v5-restored-26": {
-    "name": "Tiffen 4×5.65 ND3,ND6,ND9 Grad HE",
+  "v67-tif-se-6": {
+    "name": "Tiffen 4×5.65 软边灰渐变 SE #6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26883,22 +27669,22 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9",
+        "label": "原标号",
+        "value": "6",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "ND",
+        "value": "渐变滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "v5-restored-24": {
-    "name": "Tiffen 4×5.65 ND3,ND6,ND9 Grad SE",
+  "v67-tif-se-9": {
+    "name": "Tiffen 4×5.65 软边灰渐变 SE #9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26907,19 +27693,259 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9",
+        "label": "原标号",
+        "value": "9",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "ND",
+        "value": "渐变滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-0p3": {
+    "name": "Tiffen 4×5.65 软边渐变 ND 0.3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-0p6": {
+    "name": "Tiffen 4×5.65 软边渐变 ND 0.6",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-0p9": {
+    "name": "Tiffen 4×5.65 软边渐变 ND 0.9",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.9",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-1p2": {
+    "name": "Tiffen 4×5.65 软边渐变 ND 1.2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-he-3": {
+    "name": "Tiffen 4×5.65 硬边灰渐变 HE #3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-he-6": {
+    "name": "Tiffen 4×5.65 硬边灰渐变 HE #6",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-he-9": {
+    "name": "Tiffen 4×5.65 硬边灰渐变 HE #9",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "原标号",
+        "value": "9",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-66-0p3": {
+    "name": "Tiffen 6×6 软边渐变 ND 0.3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-66-0p6": {
+    "name": "Tiffen 6×6 软边渐变 ND 0.6",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-tif-soft-66-0p9": {
+    "name": "Tiffen 6×6 软边渐变 ND 0.9",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "0.9",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "渐变滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-tiffen-tiffen-6x6-clear-filter-滤镜": {
     "name": "Tiffen 6×6 Clear Filter",
@@ -26939,8 +27965,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-6x6-irnd-3-6-9-filter-滤镜": {
-    "name": "Tiffen 6×6 IRND.3/.6/.9 Filter",
+  "v67-irnd-66-0p3": {
+    "name": "Tiffen 6×6 IRND 0.3",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26949,8 +27975,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9",
+        "label": "光学密度",
+        "value": "0.3",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -26961,10 +27987,10 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-tiffen-tiffen-6x6-irnd-3-6-9-1-2-1-5-1-8-2-1-filter-滤镜": {
-    "name": "Tiffen 6×6 IRND.3/.6/.9/1.2/1.5/1.8/2.1 Filter",
+  "v67-irnd-66-0p6": {
+    "name": "Tiffen 6×6 IRND 0.6",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26973,8 +27999,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9、1.2、1.5、1.8、2.1",
+        "label": "光学密度",
+        "value": "0.6",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -26985,10 +28011,10 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-tiffen-tiffen-6x6-nd-3-6-9-soft-grad-filter-滤镜": {
-    "name": "Tiffen 6×6 ND.3/.6/.9 Soft Grad Filter",
+  "v67-irnd-66-0p9": {
+    "name": "Tiffen 6×6 IRND 0.9",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -26997,19 +28023,115 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "ND密度档位",
-        "value": "0.3、0.6、0.9",
+        "label": "光学密度",
+        "value": "0.9",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "ND",
+        "value": "IRND",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-irnd-66-1p2": {
+    "name": "Tiffen 6×6 IRND 1.2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-irnd-66-1p5": {
+    "name": "Tiffen 6×6 IRND 1.5",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.5",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-irnd-66-1p8": {
+    "name": "Tiffen 6×6 IRND 1.8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "1.8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-irnd-66-2p1": {
+    "name": "Tiffen 6×6 IRND 2.1",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "6×6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学密度",
+        "value": "2.1",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "IRND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-tiffen-tiffen-6x6-pol-filter-滤镜": {
     "name": "Tiffen 6×6 POL Filter",
@@ -27043,13 +28165,25 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "v5-restored-15": {
-    "name": "Tiffen 黑柔/白柔",
-    "technicalSpecs": [],
+  "eq-tiffen-tiffen-vnd-滤镜": {
+    "name": "Tiffen 可变 ND（VND）",
+    "technicalSpecs": [
+      {
+        "label": "滤镜类型",
+        "value": "ND",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "v5-tiffen-label-5": {
     "name": "Tiffen 蓝渐变",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "v5-restored-15": {
+    "name": "Tiffen 柔化滤镜（黑柔 / 白柔）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -27081,6 +28215,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-tiffen-circular-polarizing-filters-滤镜": {
+    "name": "Tiffen 圆偏振镜",
+    "technicalSpecs": [
+      {
+        "label": "滤镜类型",
+        "value": "Polarizing",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-4-5-65-black-diffusion-fx-1-滤镜": {
     "name": "Tiffen Black Diffusion/FX 4×5.65 1",
     "technicalSpecs": [
@@ -27091,20 +28237,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Black Diffusion/FX",
+        "label": "密度/等级",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "扩散强光并产生轻柔光晕，减弱细小锐利细节且尽量保留重要细节。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "Black Diffusion/FX",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Tiffen Black Diffusion/FX 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-black-diffusion-fx-1-2-滤镜": {
     "name": "Tiffen Black Diffusion/FX 4×5.65 1/2",
@@ -27130,8 +28275,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-4x5-6-black-diffusion1-2-1-4-1-8-滤镜": {
-    "name": "Tiffen Black Diffusion/FX 4×5.65 1/2,1/4,1/8",
+  "apm-4565-black-diffusion-fx-quarter": {
+    "name": "Tiffen Black Diffusion/FX 4×5.65 1/4",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -27141,7 +28286,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "密度/等级",
-        "value": "1/2",
+        "value": "1/4",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -27152,34 +28297,10 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-black-diffusion-fx-1-8-滤镜": {
     "name": "Tiffen Black Diffusion/FX 4×5.65 1/8",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/8",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Black Diffusion/FX",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-black-diffusion-fx-1-8-1-4-1-2-滤镜": {
-    "name": "Tiffen Black Diffusion/FX 4×5.65 1/8,1/4,1/2",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -27349,8 +28470,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Tiffen Black Diffusion/FX 系列",
     "checkedAt": "2026-10-17"
   },
-  "eq-schneider-schneider-4x5-6-black-glimmer-1-2-1-4-1-8-filter-滤镜": {
-    "name": "Tiffen Black Glimmerglass 4×5.65 1/2,1/4,1/8",
+  "v67-black-glimmer-1of2": {
+    "name": "Tiffen Black Glimmerglass 4×5.65 1/2",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -27366,12 +28487,60 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "滤镜类型",
-        "value": "Glimmerglass",
+        "value": "柔化滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-black-glimmer-1of4": {
+    "name": "Tiffen Black Glimmerglass 4×5.65 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-black-glimmer-1of8": {
+    "name": "Tiffen Black Glimmerglass 4×5.65 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-black-pro-mist-1-滤镜": {
     "name": "Tiffen Black Pro-Mist 4×5.65 1",
@@ -27383,20 +28552,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Black Pro-Mist",
+        "label": "密度/等级",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "降低反差并柔化高光，同时减少阴影提亮，形成柔和光晕。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "Black Pro-Mist",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Tiffen Black Pro-Mist 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-black-pro-mist-1-2-滤镜": {
     "name": "Tiffen Black Pro-Mist 4×5.65 1/2",
@@ -27421,6 +28589,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "checkedAt": "2026-10-17"
+  },
+  "apm-4565-filter-black-pro-mist-quarter": {
+    "name": "Tiffen Black Pro-Mist 4×5.65 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Black Pro-Mist",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-black-pro-mist-1-8-滤镜": {
     "name": "Tiffen Black Pro-Mist 4×5.65 1/8",
@@ -27562,8 +28754,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Tiffen Black Pro-Mist 系列",
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-4-5-65-black-satin-1-2-滤镜": {
-    "name": "Tiffen Black Satin 4×5.65 1/2",
+  "v67-satin-1": {
+    "name": "Tiffen Black Satin 4×5.65 1",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -27573,21 +28765,21 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "密度/等级",
-        "value": "1/2",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
         "label": "滤镜类型",
-        "value": "Black Satin",
+        "value": "柔化滤镜",
         "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-tiffen-tiffen-4x5-6-black-satin-filter-1-2-1-4-1-8-1-2-3-滤镜": {
-    "name": "Tiffen Black Satin 4×5.65 1/2,1/4,1/8, 1,2,3",
+  "eq-通用-4-5-65-black-satin-1-2-滤镜": {
+    "name": "Tiffen Black Satin 4×5.65 1/2",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -27657,6 +28849,54 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "checkedAt": "2026-10-17"
+  },
+  "v67-satin-2": {
+    "name": "Tiffen Black Satin 4×5.65 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-satin-3": {
+    "name": "Tiffen Black Satin 4×5.65 3",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "3",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-6-6-6-6-black-satin-1-2-滤镜": {
     "name": "Tiffen Black Satin 6.6×6.6 1/2",
@@ -27730,18 +28970,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-circular-polarizing-filters-滤镜": {
-    "name": "Tiffen Circular-Polarizing Filters",
-    "technicalSpecs": [
-      {
-        "label": "滤镜类型",
-        "value": "Polarizing",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-4-5-65-digital-diffusion-1-滤镜": {
     "name": "Tiffen Digital Diffusion/FX 4×5.65 1",
     "technicalSpecs": [
@@ -27752,33 +28980,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Digital Diffusion/FX",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "系列光学作用",
-        "value": "柔化细节且尽量避免额外眩光或明显反差损失。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Tiffen Digital Diffusion/FX 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tiffen-tiffen-4x5-6-digital-diffusion-1-1-4-1-2-滤镜": {
-    "name": "Tiffen Digital Diffusion/FX 4×5.65 1,1/4,1/2",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
         "label": "密度/等级",
-        "value": "1/4",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -27789,7 +28992,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-digital-diffusion-1-2-滤镜": {
     "name": "Tiffen Digital Diffusion/FX 4×5.65 1/2",
@@ -27814,6 +29017,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "checkedAt": "2026-10-17"
+  },
+  "apm-4565-digital-diffusion-quarter": {
+    "name": "Tiffen Digital Diffusion/FX 4×5.65 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "Digital Diffusion/FX",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-digital-diffusion-1-8-滤镜": {
     "name": "Tiffen Digital Diffusion/FX 4×5.65 1/8",
@@ -28010,30 +29237,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-schneider-schneider-4x5-6-glimmer-glass-1-2-3-filter-滤镜": {
-    "name": "Tiffen Glimmerglass 4×5.65 1/2/3",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/2",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Glimmerglass",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-4-5-65-filter-glimmer-glass-1-4-滤镜": {
     "name": "Tiffen Glimmerglass 4×5.65 1/4",
     "technicalSpecs": [
@@ -28060,30 +29263,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-4-5-65-filter-glimmer-glass-1-8-滤镜": {
     "name": "Tiffen Glimmerglass 4×5.65 1/8",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "4×5.65",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "密度/等级",
-        "value": "1/8",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜类型",
-        "value": "Glimmerglass",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-schneider-schneider-4x5-6-glimmer-glass-1-8-1-4-1-2-filter-滤镜": {
-    "name": "Tiffen Glimmerglass 4×5.65 1/8,1/4,1/2",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -28197,8 +29376,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Tiffen Glimmerglass 系列",
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-4x5-65-low-contrast-1-2-1-4-1-8-滤镜": {
-    "name": "Tiffen Low Contrast 4×5.65 1/2,1/4,1/8",
+  "v67-low-1of2": {
+    "name": "Tiffen Low Contrast 4×5.65 1/2",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -28211,13 +29390,78 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "value": "1/2",
         "provenance": "inventory",
         "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-low-1of4": {
+    "name": "Tiffen Low Contrast 4×5.65 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-low-1of8": {
+    "name": "Tiffen Low Contrast 4×5.65 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-tiffen-tiffen-nd-gd-pol-摄影机附件": {
+    "name": "Tiffen ND/GD/pol",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-4-x5-6-pearlescent-1-2-1-4-1-8-滤镜": {
-    "name": "Tiffen Pearlescent 4\"x5.6\" 1/2,1/4,1/8",
+  "v67-pearl-1of2": {
+    "name": "Tiffen Pearlescent 4×5.6 1/2",
     "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
       {
         "label": "密度/等级",
         "value": "1/2",
@@ -28225,14 +29469,61 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "产生柔和、浪漫的扩散与高光辉光效果。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Tiffen Pearlescent 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-pearl-1of4": {
+    "name": "Tiffen Pearlescent 4×5.6 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-pearl-1of8": {
+    "name": "Tiffen Pearlescent 4×5.6 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.6",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "filter-pearlescent": {
     "name": "Tiffen Pearlescent 柔化滤镜组",
@@ -28257,20 +29548,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Pro-Mist",
+        "label": "密度/等级",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "降低反差并柔化高光，形成柔和光晕。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "Pro-Mist",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Tiffen Pro-Mist 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-filter-pro-mist-1-2-滤镜": {
     "name": "Tiffen Pro-Mist 4×5.65 1/2",
@@ -28296,8 +29586,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-4-5-65-filter-pro-mist-1-8-滤镜": {
-    "name": "Tiffen Pro-Mist 4×5.65 1/8",
+  "apm-4565-filter-pro-mist-quarter": {
+    "name": "Tiffen Pro-Mist 4×5.65 1/4",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -28307,7 +29597,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "密度/等级",
-        "value": "1/8",
+        "value": "1/4",
         "provenance": "inventory",
         "scope": "model"
       },
@@ -28318,10 +29608,10 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
-  "eq-tiffen-tiffen-4x5-6-pro-mist-1-8-1-4-1-2-filter-滤镜": {
-    "name": "Tiffen Pro-Mist 4×5.65 1/8,1/4,1/2",
+  "eq-通用-4-5-65-filter-pro-mist-1-8-滤镜": {
+    "name": "Tiffen Pro-Mist 4×5.65 1/8",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -28441,8 +29731,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-4-x-5-65-soft-fx-1-2-滤镜": {
-    "name": "Tiffen Soft/FX 4×5.65 1,2",
+  "v67-softfx-1": {
+    "name": "Tiffen Soft/FX 4×5.65 1",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -28451,20 +29741,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "滤镜类型",
-        "value": "Soft/FX",
+        "label": "密度/等级",
+        "value": "1",
         "provenance": "inventory",
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "柔化皮肤与细节，同时保持较多清晰度。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Tiffen Soft/FX 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
   },
   "eq-通用-4-5-65-soft-fx-1-2-滤镜": {
     "name": "Tiffen Soft/FX 4×5.65 1/2",
@@ -28538,6 +29827,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "v67-softfx-2": {
+    "name": "Tiffen Soft/FX 4×5.65 2",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "2",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
   "eq-通用-6-6-6-6-soft-fx-1-2-滤镜": {
     "name": "Tiffen Soft/FX 6.6×6.6 1/2",
     "technicalSpecs": [
@@ -28610,8 +29923,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-4x5-65-ultra-contrast-1-2-1-4-1-8-滤镜": {
-    "name": "Tiffen Ultra Contrast 4×5.65 1/2,1/4,1/8",
+  "v67-ultra-1of2": {
+    "name": "Tiffen Ultra Contrast 4×5.65 1/2",
     "technicalSpecs": [
       {
         "label": "滤镜尺寸",
@@ -28626,14 +29939,61 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       },
       {
-        "label": "系列光学作用",
-        "value": "提升阴影细节并改变整体反差。",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "Tiffen Ultra Contrast 系列",
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-ultra-1of4": {
+    "name": "Tiffen Ultra Contrast 4×5.65 1/4",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/4",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "v67-ultra-1of8": {
+    "name": "Tiffen Ultra Contrast 4×5.65 1/8",
+    "technicalSpecs": [
+      {
+        "label": "滤镜尺寸",
+        "value": "4×5.65",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "密度/等级",
+        "value": "1/8",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "滤镜类型",
+        "value": "柔化滤镜",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-tiffen-tiffen-138mm-matte-box-mountable-vnd-6-2-4-滤镜": {
     "name": "Tiffen Variable ND Matte Box-Mount 138mm ND 0.6-2.4",
@@ -28659,20 +30019,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-vnd-滤镜": {
-    "name": "Tiffen VND",
-    "technicalSpecs": [
-      {
-        "label": "滤镜类型",
-        "value": "ND",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
+  "eq-arri-arri-ff-4-ff-5-follow-focus-kit-摄影机附件": {
+    "name": "阿莱 ARRI 手动跟焦器套件（原单 FF-4 / FF-5）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "eq-arri-alexa-electronic-viewfinder-摄影机附件": {
-    "name": "阿莱 ARRI Alexa Electronic Viewfinder",
+    "name": "阿莱 ARRI ALEXA 电子取景器（SXT Plus 套装）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -28740,7 +30093,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-studio-follow-focus-ff-4-摄影机附件": {
-    "name": "阿莱 ARRI FF-4",
+    "name": "阿莱 ARRI FF-4 手动跟焦器",
     "technicalSpecs": [
       {
         "label": "齿轮传动比",
@@ -28757,30 +30110,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "套装类型",
         "value": "FF-4/FF-5均有不同配置套装",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-ff-4-ff-5-follow-focus-kit-摄影机附件": {
-    "name": "阿莱 ARRI FF-4/FF-5 Follow Focus KIT",
-    "technicalSpecs": [
-      {
-        "label": "齿轮传动比",
-        "value": "2:1（cine lenses）",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "支撑杆规格",
-        "value": "FF-4适配15 mm或19 mm studio support；需对应adapter",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "适用镜头",
-        "value": "cine-style lenses",
         "provenance": "manufacturer",
         "scope": "model"
       }
@@ -28788,7 +30117,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-studio-follow-focus-ff-5-摄影机附件": {
-    "name": "阿莱 ARRI FF-5",
+    "name": "阿莱 ARRI FF-5 手动跟焦器",
     "technicalSpecs": [
       {
         "label": "齿轮传动比",
@@ -28805,30 +30134,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "套装类型",
         "value": "FF-4/FF-5均有不同配置套装",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-head-2-摄影机附件": {
-    "name": "阿莱 ARRI Head 2",
-    "technicalSpecs": [
-      {
-        "label": "Tilt 齿轮传动比",
-        "value": "经典中速档为9.25圈/60°；慢速17.5圈/60°，快速4.75圈/60°。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "Pan 齿轮传动比",
-        "value": "经典中速档为35.5圈/360°；慢速65圈/360°，快速19圈/360°。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "远程控制兼容性",
-        "value": "ARRI DRW-1可通过编程设置ARRI Geared Head 2的经典齿轮比。",
         "provenance": "manufacturer",
         "scope": "model"
       }
@@ -28841,7 +30146,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-wireless-follow-focus-hi-5-摄影机附件": {
-    "name": "阿莱 ARRI Hi-5",
+    "name": "阿莱 ARRI Hi-5 无线跟焦器",
     "technicalSpecs": [
       {
         "label": "显示屏",
@@ -28870,7 +30175,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "accessory-lmb25": {
-    "name": "阿莱 ARRI LMB-25 轻型遮光斗",
+    "name": "阿莱 ARRI LMB-25 4″×5.65″ 轻型遮光斗",
     "technicalSpecs": [
       {
         "label": "滤镜格式",
@@ -28917,30 +30222,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-matte-box-smb-1-arri-摄影机附件": {
-    "name": "阿莱 ARRI Matte Box SMB-1",
-    "technicalSpecs": [
-      {
-        "label": "滤镜格式",
-        "value": "6.6 × 6.6 in",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "滤镜级数",
-        "value": "1级或2级滤镜模块可堆叠",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "倾斜功能",
-        "value": "集成tilt module，可调滤镜角度以控制反射",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-arri-arri-electronic-vieofinder-mvf-2-摄影机附件": {
     "name": "阿莱 ARRI MVF-2",
     "technicalSpecs": [
@@ -28965,81 +30246,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-s-2-shoulder-摄影机附件": {
-    "name": "阿莱 ARRI S-2 Shoulder",
-    "technicalSpecs": [
-      {
-        "label": "适配桥板",
-        "value": "BP-3 与 BP-5。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "组件",
-        "value": "肩垫、左/右手柄。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "运行控制接口",
-        "value": "手柄带运行/停止开关，通过 ARRI 标准 RS 3-pin 接口。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-s-4-shoulder-摄影机附件": {
-    "name": "阿莱 ARRI S-4 Shoulder",
-    "technicalSpecs": [
-      {
-        "label": "适配桥板",
-        "value": "BP-8、BP-9、BP-12、BP-13。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "组件",
-        "value": "肩垫与左右手柄组成肩扛套件。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "装配方式",
-        "value": "可直接装在多款经典ARRI摄影机底部或ARRI桥板底部。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-arri-arri-steadicam-trinity-摄影机附件": {
-    "name": "阿莱 ARRI Steadicam Trinity",
-    "technicalSpecs": [
-      {
-        "label": "稳定结构",
-        "value": "机械稳定与主动电子稳定混合系统，提供五轴控制。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "最大承载",
-        "value": "最高 30 kg。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "摄影机供电",
-        "value": "12 V；可选升级至 24 V。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "ARRI TRINITY 系列",
-    "checkedAt": "2026-10-17"
-  },
   "eq-arri-arri-studio-matte-box-smb-1-6-6-x6-6-摄影机附件": {
-    "name": "阿莱 ARRI Studio Matte Box SMB-1 (6.6\"x6.6\")",
+    "name": "阿莱 ARRI SMB-1 6.6″×6.6″ 遮光斗",
     "technicalSpecs": [
       {
         "label": "滤镜格式",
@@ -29087,7 +30295,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-single-axis-unit-sxu-1-摄影机附件": {
-    "name": "阿莱 ARRI SXU-1",
+    "name": "阿莱 ARRI SXU-1 单轴无线跟焦器",
     "technicalSpecs": [
       {
         "label": "控制轴",
@@ -29111,7 +30319,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-ultrasonic-distance-measure-udm-1-摄影机附件": {
-    "name": "阿莱 ARRI UDM-1",
+    "name": "阿莱 ARRI UDM-1 超声波测距仪",
     "technicalSpecs": [
       {
         "label": "测距范围",
@@ -29135,7 +30343,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "accessory-wcu4": {
-    "name": "阿莱 ARRI WCU-4",
+    "name": "阿莱 ARRI WCU-4 无线跟焦器",
     "technicalSpecs": [
       {
         "label": "重量",
@@ -29159,7 +30367,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-internal-arri-wrs-摄影机附件": {
-    "name": "阿莱 ARRI WRS Internal",
+    "name": "阿莱 ARRI ALEXA SXT Plus 内置无线遥控系统（WRS）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -29235,30 +30443,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-dji-dji-osmo-摄影机附件": {
-    "name": "大疆 DJI OSMO 手持云台",
-    "technicalSpecs": [
-      {
-        "label": "云台型号",
-        "value": "Zenmuse X3",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "云台重量",
-        "value": "221 g",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "可控范围",
-        "value": "俯仰 −35° 至 +135°；平移 ±320°；横滚 ±30°",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "accessory-prossd": {
     "name": "大疆 DJI PROSSD 1TB",
     "technicalSpecs": [
@@ -29277,30 +30461,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "录制能力",
         "value": "支持8K记录；兼容Inspire 3与Ronin 4D",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-dji-dji-ronin-s-摄影机附件": {
-    "name": "大疆 DJI Ronin-S",
-    "technicalSpecs": [
-      {
-        "label": "手持负载（参考值）",
-        "value": "3.6 kg。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "重量",
-        "value": "约 1.86 kg。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "尺寸",
-        "value": "202 × 185 × 486 mm。",
         "provenance": "manufacturer",
         "scope": "model"
       }
@@ -29344,7 +30504,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-lexar-lexar-cf-usb-3-0-摄影机附件": {
-    "name": "雷克沙 Lexar CF USB 3.0",
+    "name": "雷克沙 Lexar CF USB 3.0 读卡器",
     "technicalSpecs": [
       {
         "label": "读卡器类别",
@@ -29369,7 +30529,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-lexar-lexar-codex-lf-摄影机附件": {
-    "name": "雷克沙 Lexar CODEX LF",
+    "name": "雷克沙 Lexar CODEX LF 读卡器（原单品牌）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -29579,6 +30739,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-铁头无线跟焦-摄影机附件": {
+    "name": "铁头 TILTA 无线跟焦器",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-tilta-tilta-max-wireless-focus-2-axis-摄影机附件": {
     "name": "铁头 TILTA MAX Wireless Focus 2-Axis",
     "technicalSpecs": [
@@ -29664,7 +30829,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-11-15"
   },
   "eq-通用-tilta-nucleus-m-摄影机附件": {
-    "name": "铁头 TILTA NUCLEUS-M",
+    "name": "铁头 TILTA NUCLEUS-M 无线跟焦器",
     "technicalSpecs": [
       {
         "label": "马达扭矩",
@@ -29687,18 +30852,20 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-1xfollow-focus-with-long-whip-摄影机附件": {
-    "name": "1xFollow Focus with Long Whip",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-360head-360-摄影机附件": {
-    "name": "360Head 360 云台",
-    "technicalSpecs": [],
+  "eq-通用-4-5-6-lightweight-rain-deflector-监看": {
+    "name": "4″×5.6″ 轻型电动防雨屏（雨刷装置）",
+    "technicalSpecs": [
+      {
+        "label": "规格尺寸",
+        "value": "4″×5.6″",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-4-5-65-rain-deflector-摄影机附件": {
-    "name": "4×5.65 雨刷装置",
+    "name": "4″×5.65″ 电动防雨屏（雨刷装置）",
     "technicalSpecs": [
       {
         "label": "目录名称标注规格",
@@ -29709,33 +30876,20 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-4-5-65-matte-box-lmb-25-摄影机附件": {
-    "name": "4×5.65 遮光斗 LMB-25",
+  "eq-通用-6-6-6-6-rain-deflector-监看": {
+    "name": "6.6″×6.6″ 电动防雨屏（KO 原单）",
     "technicalSpecs": [
       {
-        "label": "滤镜尺寸",
-        "value": "4″×5.65″",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "滤镜容量",
-        "value": "最多3片",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "遮光罩结构",
-        "value": "可拆卸，防脱螺钉",
-        "provenance": "manufacturer",
-        "scope": "series"
+        "label": "规格尺寸",
+        "value": "6.6″×6.6″",
+        "provenance": "inventory",
+        "scope": "model"
       }
     ],
-    "seriesLabel": "ARRI LMB-25系统（库存套装/适配环待确认）",
     "checkedAt": "2026-10-17"
   },
   "eq-通用-6-6-6-6-rain-deflector-摄影机附件": {
-    "name": "6.6×6.6 雨刷装置",
+    "name": "6.6″×6.6″ 电动防雨屏（APM 原单）",
     "technicalSpecs": [
       {
         "label": "目录名称标注规格",
@@ -29746,58 +30900,38 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-6-6-6-6-matte-box-smb-1-摄影机附件": {
-    "name": "6.6×6.6 遮光斗 SMB-1",
-    "technicalSpecs": [
-      {
-        "label": "滤镜尺寸",
-        "value": "6.6″×6.6″",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "滤镜级配置",
-        "value": "单级/双级模块可叠加",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "支撑规格",
-        "value": "15 mm / 19 mm Studio支撑可选",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "ARRI SMB-1系统（具体库存模块待确认）",
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-french-flag-w-arm-摄影机附件": {
     "name": "带臂遮光旗",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-spreader-摄影机附件": {
-    "name": "脚架撑杆",
+  "eq-通用-director-of-the-viewfinder-摄影机附件": {
+    "name": "导演取景器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-莫孚康无线跟焦-摄影机附件": {
-    "name": "莫孚康无线跟焦",
+  "eq-通用-1xfollow-focus-with-long-whip-摄影机附件": {
+    "name": "跟焦长软鞭（马鞭）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-铁头无线跟焦-摄影机附件": {
-    "name": "铁头无线跟焦",
+  "eq-通用-anamorphic-director-of-the-viewfinder-摄影机附件": {
+    "name": "宽银幕导演取景器",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-modular-extension-cable-摄影机附件": {
+    "name": "模块延长线",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-h-d-hat-bowl-base-摄影机附件": {
-    "name": "重型 Hat - Bowl Base",
+    "name": "重型地锅（碗座）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-subjective-helmet-摄影机附件": {
-    "name": "主观镜头摄影头盔",
+    "name": "主观镜头摄影头盔（POV）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -29806,23 +30940,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-anamorphic-director-of-the-viewfinder-摄影机附件": {
-    "name": "Anamorphic Director of the Viewfinder",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-camera-kit-机身套件-摄影机附件": {
     "name": "Camera kit 机身套件",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-director-of-the-viewfinder-摄影机附件": {
-    "name": "Director of the Viewfinder",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-director-s-viewfinder-pl-摄影机附件": {
-    "name": "Director's Viewfinder PL",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -29836,8 +30955,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-modular-extension-cable-摄影机附件": {
-    "name": "Modular extension cable",
+  "eq-通用-director-s-viewfinder-pl-摄影机附件": {
+    "name": "PL 口导演取景器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -29849,121 +30968,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   "eq-通用-split-suit-摄影机附件": {
     "name": "Split suit",
     "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-tango-head-摄影机附件": {
-    "name": "Tango Head",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-atomos-atomos-shogun-inferno-4k-摄影机附件": {
-    "name": "ATOMOS Shogun Inferno 4K",
-    "technicalSpecs": [
-      {
-        "label": "显示亮度",
-        "value": "1500 nit（±10%）。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "显示规格",
-        "value": "7.1 英寸，1920 × 1200。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "视频接口",
-        "value": "HDMI 2.0；SDI 支持单链路最高 12G 或四路 3G。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cartoni-cartoni-air-cushion-head-摄影机附件": {
-    "name": "Cartoni air cushion head",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "150 kg。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "重量",
-        "value": "15.5 kg。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "倾斜范围",
-        "value": "±35°。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Cartoni Airfloater 系列参考",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cartoni-cartoni-c40-dutch-head-摄影机附件": {
-    "name": "Cartoni C40 Dutch Head",
-    "technicalSpecs": [
-      {
-        "label": "侧倾轴功能",
-        "value": "Cartoni Dutch Head系列用于在标准流体云台上增加第三轴，执行Dutch angle侧倾。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "流体阻尼档位",
-        "value": "0档自由状态，另有7档流体阻尼强度。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "平衡机构",
-        "value": "7级弹簧式平衡机构。",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Cartoni Dutch Head 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cartoni-cartoni-c40s-dutch-head-摄影机附件": {
-    "name": "Cartoni C40S Dutch Head",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "45 kg。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "重量",
-        "value": "8 kg。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "倾斜范围",
-        "value": "±65°。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cartoni-cartoni-maxima-40kg-摄影机附件": {
-    "name": "Cartoni MAXIMA 40KG",
-    "technicalSpecs": [
-      {
-        "label": "目录名称标注规格",
-        "value": "40KG",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
     "checkedAt": "2026-10-17"
   },
   "accessory-cinesaddle": {
@@ -30016,6 +31020,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "CineTape Measure 系列参考",
     "checkedAt": "2026-10-17"
   },
+  "eq-cmotion-cmotion-wireless-focus-1-axis-摄影机附件": {
+    "name": "cmotion 单轴无线跟焦器",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-cmotion-cmotion-wireless-focus-2-axis-摄影机附件": {
+    "name": "cmotion 双轴无线跟焦器",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-cmotion-cmotion-compact-one-摄影机附件": {
     "name": "cmotion Compact ONE",
     "technicalSpecs": [
@@ -30041,7 +31055,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cmotion-cmotion-cpro-wireless-focus-4-axis-摄影机附件": {
-    "name": "cmotion cPRO Wireless Focus 4-Axis",
+    "name": "cmotion cPRO 四轴无线跟焦器",
     "technicalSpecs": [
       {
         "label": "控制轴",
@@ -30062,31 +31076,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-cmotion-cpro-wireless-follow-focus-摄影机附件": {
-    "name": "cmotion Cpro Wireless Follow Focus",
-    "technicalSpecs": [
-      {
-        "label": "限位控制",
-        "value": "所有cPRO手持控制器均具备机械硬限位",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "越限操作",
-        "value": "所有cPRO手持控制器均具备Panic Button，可越过机械限位",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "控制界面",
-        "value": "cPRO系列手持控制器使用相同用户界面和高级软件功能",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "cmotion cPRO 系列",
     "checkedAt": "2026-10-17"
   },
   "eq-cmotion-cmotion-pan-bar-zoom-摄影机附件": {
@@ -30111,16 +31100,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cmotion-cmotion-wireless-focus-1-axis-摄影机附件": {
-    "name": "cmotion Wireless Focus 1-Axis",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-cmotion-cmotion-wireless-focus-2-axis-摄影机附件": {
-    "name": "cmotion Wireless Focus 2-Axis",
-    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-cmotion-cmotion-zoom-control-unit-摄影机附件": {
@@ -30174,28 +31153,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-codex-codex-摄影机附件": {
     "name": "CODEX 读卡器",
-    "technicalSpecs": [
-      {
-        "label": "连接接口",
-        "value": "USB-C",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "数据连接速度",
-        "value": "最高8 Gb/s",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "尺寸",
-        "value": "122.5 × 71.5 × 24.5 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "CODEX CompactDrive Reader USB-C 系列参考",
-    "checkedAt": "2026-10-17"
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-codex-codex-reader-摄影机附件": {
+    "name": "CODEX 读盘器（ALEXA SXT Plus 套装）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "eq-codex-codex-cdx-1-2tb-lf-摄影机附件": {
     "name": "CODEX CDX-1.2TB LF",
@@ -30219,31 +31183,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-codex-codex-reader-摄影机附件": {
-    "name": "CODEX reader",
-    "technicalSpecs": [
-      {
-        "label": "连接接口",
-        "value": "USB-C",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "数据连接速度",
-        "value": "最高8 Gb/s",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "尺寸",
-        "value": "122.5 × 71.5 × 24.5 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "CODEX CompactDrive Reader USB-C 系列参考",
     "checkedAt": "2026-10-17"
   },
   "eq-eartec-eartec-摄影机附件": {
@@ -30294,56 +31233,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "seriesLabel": "Eartec The HUB 系列参考",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-easyrig-easyrig-3-850n-摄影机附件": {
-    "name": "Easyrig 3/ 850N",
-    "technicalSpecs": [
-      {
-        "label": "设备重量",
-        "value": "3.5 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "完全伸展悬挂线",
-        "value": "88 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "折叠高度",
-        "value": "60 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Easyrig 3 / Cinema 3 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-easyrig-easyrig-5-900n-摄影机附件": {
-    "name": "Easyrig 5/ 900N",
-    "technicalSpecs": [
-      {
-        "label": "设备重量",
-        "value": "4.7–5.5 kg（随背心配置不同）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "完全伸展悬挂线",
-        "value": "90 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "安装高度",
-        "value": "97–114 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Easyrig Vario 5 系列",
     "checkedAt": "2026-10-17"
   },
   "v63-2269": {
@@ -30466,7 +31355,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-magliner-magliner-trolley-摄影机附件": {
-    "name": "Magliner Trolley",
+    "name": "Magliner Trolley 器材车",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -30480,23 +31369,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-nikon-movcam-steadicam-摄影机附件": {
-    "name": "MOVCAM Steadicam (",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-nikon-movcam-steadicam-d204-摄影机附件": {
-    "name": "MOVCAM Steadicam (D204)",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-movcam-movcam-wireless-focus-1-axis-摄影机附件": {
-    "name": "MOVCAM Wireless Focus 1-Axis",
+    "name": "MOVCAM 单轴无线跟焦器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-movcam-movcam-wireless-focus-3-axis-摄影机附件": {
-    "name": "MOVCAM Wireless Focus 3-Axis",
+    "name": "MOVCAM 三轴无线跟焦器",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-莫孚康无线跟焦-摄影机附件": {
+    "name": "MOVCAM 无线跟焦器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -30529,30 +31413,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-oconnor-o-connor-120ex-摄影机附件": {
-    "name": "OConnor 120EX",
-    "technicalSpecs": [
-      {
-        "label": "承载能力（±90°）",
-        "value": "120 lb / 54 kg（8 in重心高）",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "承载能力（±60°扩展模式）",
-        "value": "240 lb / 109 kg（8 in重心高）",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "重量",
-        "value": "34.1 lb / 15.5 kg",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-preston-preston-microforce-zoom-control-w-heden-motor-摄影机附件": {
     "name": "Preston Microforce Zoom Control w/ Heden Motor",
     "technicalSpecs": [
@@ -30576,31 +31436,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "seriesLabel": "Preston Micro Force 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-dji-ready-rig-摄影机附件": {
-    "name": "Ready Rig Camera Support Vest",
-    "technicalSpecs": [
-      {
-        "label": "负载范围",
-        "value": "1–40 lb",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "伸缩臂长度",
-        "value": "23–37 in",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "整套重量",
-        "value": "14 lb",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Ready Rig GS + ProArms 系列参考",
     "checkedAt": "2026-10-17"
   },
   "eq-red-red-dragon-card-reader-摄影机附件": {
@@ -30633,152 +31468,12 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-red-red-usb-3-0-摄影机附件": {
-    "name": "RED USB 3.0",
+    "name": "RED USB 3.0 读卡器",
     "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-ronford-baker-h-d-short-bowl-base-ronford-摄影机附件": {
-    "name": "Ronford-Baker H/D Short - Bowl Base Ronford",
-    "technicalSpecs": [
-      {
-        "label": "标准高度（含撑架）",
-        "value": "25–85 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "标准重量",
-        "value": "8.18 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "脚管材质",
-        "value": "HE30TF铝合金",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-ronford-baker-ronford-h-d-short-tripod-摄影机附件": {
-    "name": "Ronford-Baker H/D Short tripod",
-    "technicalSpecs": [
-      {
-        "label": "标准高度（含撑架）",
-        "value": "25–85 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "标准重量",
-        "value": "8.18 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "脚管材质",
-        "value": "HE30TF铝合金",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-ronford-baker-h-d-tall-bowl-base-ronford-摄影机附件": {
-    "name": "Ronford-Baker H/D Tall - Bowl Base Ronford",
-    "technicalSpecs": [
-      {
-        "label": "标准高度（含撑架）",
-        "value": "89–173 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "标准重量",
-        "value": "10 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "脚管材质",
-        "value": "HE30TF铝合金",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-ronford-baker-ronford-h-d-tall-tripod-摄影机附件": {
-    "name": "Ronford-Baker H/D Tall tripod",
-    "technicalSpecs": [
-      {
-        "label": "标准高度（含撑架）",
-        "value": "89–173 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "标准重量",
-        "value": "10 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "脚管材质",
-        "value": "HE30TF铝合金",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-ronford-baker-ronford-roller-spreader-摄影机附件": {
-    "name": "Ronford-Baker Roller Spreader",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-schneider-施耐德分裂镜-摄影机附件": {
-    "name": "Schneider 施耐德分裂镜",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-schneider-施耐德黑魔法柔-摄影机附件": {
-    "name": "Schneider 施耐德黑魔法柔",
-    "technicalSpecs": [
-      {
-        "label": "可选强度",
-        "value": "1/8、1/4、1/2、1、2（片式）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "片式规格",
-        "value": "4 × 4、4 × 5.65、6.6 × 6.6 in",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "片式玻璃厚度",
-        "value": "4 mm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Schneider-Kreuznach Hollywood Black Magic",
     "checkedAt": "2026-10-17"
   },
   "eq-scorpio-scorpio-wireless-compact-unit-3-axis-摄影机附件": {
     "name": "Scorpio Wireless Compact Unit 3-Axis",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-sounddevices-sounddevices-摄影机附件": {
-    "name": "SOUNDDEVICES 录音机",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -30797,13 +31492,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-tiffen-tiffen-nd-gd-pol-摄影机附件": {
-    "name": "Tiffen ND/GD/pol",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "video-dji-monitor": {
-    "name": "大疆 DJI High-Bright Remote Monitor",
+    "name": "大疆 DJI High-Bright Remote Monitor 7″ 图传高亮监视器",
     "technicalSpecs": [
       {
         "label": "屏幕",
@@ -30828,7 +31518,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "video-dji-transmission": {
-    "name": "大疆 DJI Transmission",
+    "name": "大疆 DJI Transmission 无线图传",
     "technicalSpecs": [
       {
         "label": "视频传输",
@@ -30876,13 +31566,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-sony-sony-17-monitor-stand-监看": {
-    "name": "索尼 SONY 17\"Monitor stand",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-sony-sony-17-monitor-监看": {
-    "name": "索尼 SONY 17′′Monitor",
+    "name": "索尼 SONY 17″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -30893,8 +31578,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-sony-sony-17-monitor-stand-监看": {
+    "name": "索尼 SONY 17″ 监视器支架",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-sony-sony-24-monitor-监看": {
-    "name": "索尼 SONY 24′′Monitor",
+    "name": "索尼 SONY 24″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -30906,7 +31596,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-25-monitor-监看": {
-    "name": "索尼 SONY 25′′Monitor",
+    "name": "索尼 SONY 25″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -30923,7 +31613,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-pvm-a170-17-hd-oled-monitor-监看": {
-    "name": "索尼 SONY PVM-A170 17′′",
+    "name": "索尼 SONY PVM-A170 17″ 监视器",
     "technicalSpecs": [
       {
         "label": "面板/尺寸",
@@ -30947,7 +31637,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-sony-sony-pvm-a250-25-hd-oled-monitor-监看": {
-    "name": "索尼 SONY PVM-A250 25′′",
+    "name": "索尼 SONY PVM-A250 25″ 监视器",
     "technicalSpecs": [
       {
         "label": "面板/尺寸",
@@ -30965,18 +31655,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "面板驱动",
         "value": "RGB 10-bit",
         "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-4-5-6-lightweight-rain-deflector-监看": {
-    "name": "4′′×5.6′′Lightweight 雨刷装置",
-    "technicalSpecs": [
-      {
-        "label": "规格尺寸",
-        "value": "4″×5.6″",
-        "provenance": "inventory",
         "scope": "model"
       }
     ],
@@ -31000,18 +31678,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "HDMI输入",
         "value": "支持",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-6-6-6-rain-deflector-监看": {
-    "name": "6.6′′×6.6′′雨刷装置",
-    "technicalSpecs": [
-      {
-        "label": "规格尺寸",
-        "value": "6.6″×6.6″",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -31042,43 +31708,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-阿童木小监-监看": {
-    "name": "ATOMOS 机顶监视器（阿童木小监）",
-    "technicalSpecs": [
-      {
-        "label": "对焦辅助",
-        "value": "峰值、画面放大",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "曝光监看",
-        "value": "波形、伪色、斑马纹",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "色彩预览",
-        "value": "3D LUT",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "ATOMOS Ninja / Shinobi机顶监视器系列",
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-director-s-chair-监看": {
     "name": "导演椅",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-dust-cover-监看": {
-    "name": "防尘罩",
+    "name": "监视器防尘罩",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-rian-cover-监看": {
-    "name": "防雨罩",
+    "name": "监视器防雨罩",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -31093,17 +31734,12 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-teleprompter-监看": {
-    "name": "题字器",
+    "name": "提词器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-尊正大监视器-监看": {
-    "name": "尊正大监视器",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-interphone-监看": {
-    "name": "Interphone",
+  "eq-通用-video-emhancer-aja-3g-hd-监看": {
+    "name": "AJA 3G HD 视频增强器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -31114,11 +31750,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-ko-monitor-car-监看": {
     "name": "KO Monitor car",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-video-emhancer-aja-3g-hd-监看": {
-    "name": "Video Emhancer AJA 3G HD",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -31133,31 +31764,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-vaxis-vaxis-2000-wireless-transmitter-监看": {
-    "name": "威固 Vaxis 2000 Wireless Transmitter",
+    "name": "威固 Vaxis 2000 无线图传发射器（TX）",
     "technicalSpecs": [
       {
-        "label": "发射接口",
-        "value": "SDI输入/环出、HDMI输入",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "接收输出",
-        "value": "2×SDI、HDMI",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "传输延迟",
-        "value": "0 s（厂商标称）",
-        "provenance": "manufacturer",
+        "label": "设备端别",
+        "value": "发射端 TX",
+        "provenance": "inventory",
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
+    "checkedAt": "2026-12-19"
+  },
+  "v67-vaxis-2000-rx": {
+    "name": "威固 Vaxis 2000 无线图传接收器（RX）",
+    "technicalSpecs": [
+      {
+        "label": "设备端别",
+        "value": "接收端 RX",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   },
   "eq-vaxis-vaxis-5-6-wireless-monitor-监看": {
-    "name": "威固 Vaxis 5.6\" Wireless Monitor",
+    "name": "威固 Vaxis 5.6″ 无线监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -31169,7 +31800,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-vaxis-vaxis-7-wireless-monitor-监看": {
-    "name": "威固 Vaxis 7\" Wireless Monitor",
+    "name": "威固 Vaxis 7″ 无线监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -31297,6 +31928,40 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "other-nbox-unspecified": {
+    "name": "阅流 NBOX 云监看",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-阅流nbox-pro2-其他": {
+    "name": "阅流 NBOX PRO2 云监看",
+    "technicalSpecs": [
+      {
+        "label": "视频接口",
+        "value": "SDI、HDMI输入与环出",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "代理素材编码",
+        "value": "HEVC，最高32 Mbps",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "内置存储",
+        "value": "128 GB",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-尊正大监视器-监看": {
+    "name": "尊正 Zunzheng 大监视器",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-zunzheng-fsi-lcd-am210-21-监看": {
     "name": "尊正 Zunzheng AM210",
     "technicalSpecs": [
@@ -31393,6 +32058,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-阿童木小监-监看": {
+    "name": "ATOMOS 机顶监视器",
+    "technicalSpecs": [
+      {
+        "label": "对焦辅助",
+        "value": "峰值、画面放大",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "曝光监看",
+        "value": "波形、伪色、斑马纹",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "色彩预览",
+        "value": "3D LUT",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "ATOMOS Ninja / Shinobi机顶监视器系列",
+    "checkedAt": "2026-10-17"
+  },
   "video-atomos-ninja-v": {
     "name": "ATOMOS Ninja V 5′′",
     "technicalSpecs": [
@@ -31442,7 +32132,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-atomos-shogun-4k-recorder-监看": {
-    "name": "ATOMOS shogun 4K recorder",
+    "name": "ATOMOS Shogun 4K 监视记录仪",
     "technicalSpecs": [
       {
         "label": "视频输入",
@@ -31467,7 +32157,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-atomos-atomos-shogun-flame-19-监看": {
-    "name": "ATOMOS Shogun Flame 7′′",
+    "name": "ATOMOS Shogun Flame 7″ 监视记录仪",
     "technicalSpecs": [
       {
         "label": "屏幕尺寸",
@@ -31484,6 +32174,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "屏幕亮度",
         "value": "1500 nit（±10%）",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-atomos-atomos-shogun-inferno-4k-摄影机附件": {
+    "name": "ATOMOS Shogun Inferno 4K",
+    "technicalSpecs": [
+      {
+        "label": "显示亮度",
+        "value": "1500 nit（±10%）。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "显示规格",
+        "value": "7.1 英寸，1920 × 1200。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "视频接口",
+        "value": "HDMI 2.0；SDI 支持单链路最高 12G 或四路 3G。",
         "provenance": "manufacturer",
         "scope": "model"
       }
@@ -31514,11 +32228,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-eartec-real-time-walkie-talkie-监看": {
-    "name": "Eartec Real-time walkie-talkie",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "video-dm240": {
     "name": "Flanders Scientific DM240 24′′",
     "technicalSpecs": [
@@ -31543,13 +32252,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-hme-real-time-walkie-talkie-监看": {
-    "name": "HME Real-time walkie-talkie",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-magliner-trolley-监看": {
-    "name": "Magliner Trolley",
+    "name": "Magliner Trolley 器材车",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -31572,6 +32276,42 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "屏幕/规格尺寸",
         "value": "7″（库存名称）",
         "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-smallhd-small-hd-17-monitor-17-监看": {
+    "name": "SmallHD 17″ 监视器",
+    "technicalSpecs": [
+      {
+        "label": "屏幕/规格尺寸",
+        "value": "17″（库存名称）",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-smallhd-small-hd-503-monitor-5-监看": {
+    "name": "SmallHD 503 5″ 监视器",
+    "technicalSpecs": [
+      {
+        "label": "屏幕",
+        "value": "5″ IPS LCD，1920×1080",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "亮度",
+        "value": "最高2200 nits",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "色域/位深",
+        "value": "100% Rec.709；10-bit Color Intelligence Engine",
+        "provenance": "manufacturer",
         "scope": "model"
       }
     ],
@@ -31601,49 +32341,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "video-smallhd-unspecified": {
-    "name": "SmallHD 小监视器",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-smallhd-small-hd-17-monitor-17-监看": {
-    "name": "SmallHD Small HD 17′′ Monitor 17",
-    "technicalSpecs": [
-      {
-        "label": "屏幕/规格尺寸",
-        "value": "17″（库存名称）",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-smallhd-small-hd-503-monitor-5-监看": {
-    "name": "SmallHD Small HD 503 Monitor 5",
-    "technicalSpecs": [
-      {
-        "label": "屏幕",
-        "value": "5″ IPS LCD，1920×1080",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "亮度",
-        "value": "最高2200 nits",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "色域/位深",
-        "value": "100% Rec.709；10-bit Color Intelligence Engine",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-smallhd-small-hd-703-bright-daylight-touch-monitor-监看": {
-    "name": "SmallHD Small HD 703 Bright daylight touch Monitor",
+    "name": "SmallHD 703 7″ 高亮监视器",
     "technicalSpecs": [
       {
         "label": "屏幕",
@@ -31666,28 +32365,9 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-smallhd-small-hd-703-monitor-7-监看": {
-    "name": "SmallHD Small HD 703 Monitor 7",
-    "technicalSpecs": [
-      {
-        "label": "屏幕",
-        "value": "7.02″ LTPS LCD，1920×1080",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "亮度",
-        "value": "最高2200 nits",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "色域/位深",
-        "value": "100% Rec.709；10-bit Color Intelligence Engine",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
+  "video-smallhd-unspecified": {
+    "name": "SmallHD 机头监视器",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-transvideo-transvideo-starlite-hd-5-5-监看": {
@@ -31714,8 +32394,20 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-tvlogic-tvlogic-5-8-hd-monitor-058a-5-监看": {
+    "name": "TVLogic 058A 监视器（原单 5.8″）",
+    "technicalSpecs": [
+      {
+        "label": "屏幕/规格尺寸",
+        "value": "5.8″（库存名称）",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-tvlogic-tvlogic-17-monitor-17-监看": {
-    "name": "TVLogic 17′′Monitor 17",
+    "name": "TVLogic 17″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -31727,7 +32419,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-tvlogic-tvlogic-18-2-monitor-18-监看": {
-    "name": "TVLogic 18.2′′ Monitor 18",
+    "name": "TVLogic 18.2″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -31739,7 +32431,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-tvlogic-tvlogic-24-6-monitor-25-监看": {
-    "name": "TVLogic 24.6′′ Monitor 25",
+    "name": "TVLogic 24.6″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕/规格尺寸",
@@ -31750,20 +32442,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-tvlogic-tvlogic-5-8-hd-monitor-058a-5-监看": {
-    "name": "TVLogic 5.8′′HD Monitor(058A)5",
-    "technicalSpecs": [
-      {
-        "label": "屏幕/规格尺寸",
-        "value": "5.8″（库存名称）",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
+  "eq-tvlogic-tvlogic-监看": {
+    "name": "TVLogic 大监视器",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-tvlogic-tvlogic-7-5-hd-monitor-f-7h-7-监看": {
-    "name": "TVLogic 7.5′′HD Monitor(F-7H)7",
+    "name": "TVLogic F-7H 7.5″ HD 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕",
@@ -31784,11 +32469,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tvlogic-tvlogic-监看": {
-    "name": "TVLogic 大监视器",
-    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-tvlogic-tvlogic-7-5-hd-monitor-075a-7-监看": {
@@ -31888,55 +32568,12 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-tv-logic-vfm-058-5-6-lcd-monitor-监看": {
-    "name": "TVLogic VFM-058 5.6\" LCD MONITOR",
-    "technicalSpecs": [
-      {
-        "label": "屏幕",
-        "value": "5.5″ FHD 1920×1080",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "亮度",
-        "value": "450 cd/m²",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "对比度",
-        "value": "1000:1",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-tvlogic-tvlogic058-监看": {
-    "name": "TVLogic VFM-058W",
-    "technicalSpecs": [
-      {
-        "label": "屏幕尺寸",
-        "value": "5.5″",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "面板分辨率",
-        "value": "1920×1080",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "屏幕亮度",
-        "value": "450 cd/m²",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
+    "name": "TVLogic VFM-058 监视器（原单 5.6″）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "eq-tvlogic-tvlogic-5-8-hd-monitor-058w-5-监看": {
-    "name": "TVLogic VFM-058W 5.5′′",
+    "name": "TVLogic VFM-058W 5.5″ 监视器",
     "technicalSpecs": [
       {
         "label": "屏幕",
@@ -32008,7 +32645,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-gear-head-2-移动器材": {
-    "name": "阿莱 ARRI GEAR HEAD 2",
+    "name": "阿莱 ARRI Head 2 船型齿轮云台",
     "technicalSpecs": [
       {
         "label": "Tilt 齿轮传动比",
@@ -32079,32 +32716,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-remote-head-srh-3-移动器材": {
-    "name": "阿莱 ARRI Remote Head SRH-3",
-    "technicalSpecs": [
-      {
-        "label": "稳定轴",
-        "value": "3轴：Pan、Tilt、Roll。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "最大承载",
-        "value": "30 kg。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "设备重量",
-        "value": "9 kg。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-arri-arri-s2-shoulder-mount-移动器材": {
-    "name": "阿莱 ARRI S2 Shoulder Mount",
+    "name": "阿莱 ARRI S-2 肩扛套件",
     "technicalSpecs": [
       {
         "label": "适配桥板",
@@ -32121,6 +32734,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "运行控制接口",
         "value": "手柄带运行/停止开关，通过 ARRI 标准 RS 3-pin 接口。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-arri-arri-s4-shoulder-mount-移动器材": {
+    "name": "阿莱 ARRI S-4 肩扛套件",
+    "technicalSpecs": [
+      {
+        "label": "适配桥板",
+        "value": "BP-8、BP-9、BP-12、BP-13。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "组件",
+        "value": "肩垫与左右手柄组成肩扛套件。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "装配方式",
+        "value": "可直接装在多款经典ARRI摄影机底部或ARRI桥板底部。",
         "provenance": "manufacturer",
         "scope": "model"
       }
@@ -32151,32 +32788,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-s4-shoulder-mount-移动器材": {
-    "name": "阿莱 ARRI S4 Shoulder Mount",
-    "technicalSpecs": [
-      {
-        "label": "适配桥板",
-        "value": "BP-8、BP-9、BP-12、BP-13。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "组件",
-        "value": "肩垫与左右手柄组成肩扛套件。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "装配方式",
-        "value": "可直接装在多款经典ARRI摄影机底部或ARRI桥板底部。",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-arri-arri-srh-3-stabilized-remote-head-移动器材": {
-    "name": "阿莱 ARRI SRH-3 Stabilized Remote Head",
+    "name": "阿莱 ARRI SRH-3 三轴稳定遥控头",
     "technicalSpecs": [
       {
         "label": "最大载荷",
@@ -32199,8 +32812,33 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-arri-arri-steadicam-trinity-摄影机附件": {
+    "name": "ARRI TRINITY 稳定器（APM 原单）",
+    "technicalSpecs": [
+      {
+        "label": "稳定结构",
+        "value": "机械稳定与主动电子稳定混合系统，提供五轴控制。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "最大承载",
+        "value": "最高 30 kg。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "摄影机供电",
+        "value": "12 V；可选升级至 24 V。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "ARRI TRINITY 系列",
+    "checkedAt": "2026-10-17"
+  },
   "eq-nikon-trinity-移动器材": {
-    "name": "阿莱 ARRI Trinity",
+    "name": "ARRI TRINITY 稳定器（KO 原单）",
     "technicalSpecs": [
       {
         "label": "稳定结构",
@@ -32296,9 +32934,28 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-dji-大疆readyrig-移动器材": {
-    "name": "大疆 DJI readyrig",
-    "technicalSpecs": [],
+  "eq-dji-dji-osmo-摄影机附件": {
+    "name": "大疆 DJI OSMO 手持云台",
+    "technicalSpecs": [
+      {
+        "label": "云台型号",
+        "value": "Zenmuse X3",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "云台重量",
+        "value": "221 g",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "可控范围",
+        "value": "俯仰 −35° 至 +135°；平移 ±320°；横滚 ±30°",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "grip-ronin2": {
@@ -32319,6 +32976,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "云台重量",
         "value": "约 5.0 kg（不含手柄）；含手柄约 6.3 kg",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-dji-dji-ronin-s-摄影机附件": {
+    "name": "大疆 DJI Ronin-S",
+    "technicalSpecs": [
+      {
+        "label": "手持负载（参考值）",
+        "value": "3.6 kg。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "重量",
+        "value": "约 1.86 kg。",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "尺寸",
+        "value": "202 × 185 × 486 mm。",
         "provenance": "manufacturer",
         "scope": "model"
       }
@@ -32409,6 +33090,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-nikon-movcam-steadicam-摄影机附件": {
+    "name": "莫孚康 MOVCAM 大师级斯坦尼康",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-nikon-movcam-先锋t-移动器材": {
+    "name": "莫孚康 MOVCAM 先锋 T 斯坦尼康",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "grip-qingfeng-15": {
     "name": "青峰 15尺伸缩炮",
     "technicalSpecs": [],
@@ -32429,8 +33120,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-青峰7700小摇臂-移动器材": {
+    "name": "青峰 QF-7700 小摇臂",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-青牛地轨-移动器材": {
+    "name": "青牛 地轨",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "grip-qingniu-motor-slider": {
     "name": "青牛 电动滑轨",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-青牛滑轨-移动器材": {
+    "name": "青牛 滑轨",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32458,8 +33164,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-鲨鱼滑轨-移动器材": {
+    "name": "鲨鱼 滑轨",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "grip-shark-light-jib": {
     "name": "鲨鱼 轻型小摇臂",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-鲨鱼三轴电动轨-移动器材": {
+    "name": "鲨鱼 三轴电动轨",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32586,18 +33302,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Tilta 15mm Dovetail Shoulder Mount System 系列参考",
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-2-4m-slder-移动器材": {
-    "name": "2.4m slder",
-    "technicalSpecs": [
-      {
-        "label": "目录名称标注规格",
-        "value": "2.4m",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-25cm-leveling-head-flat-25cm-移动器材": {
     "name": "25cm Leveling head (Flat) 25cm",
     "technicalSpecs": [
@@ -32642,8 +33346,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-360head-360-摄影机附件": {
+    "name": "360Head 360 云台",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "grip-45-tilt-plate": {
-    "name": "45度翘板",
+    "name": "45° 摄影翘板",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-camera-wedge-plate-45-degrees-45-移动器材": {
+    "name": "45° 摄影翘板（国产或 GFM）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32694,7 +33408,12 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-车载吸盘-车载侧挂-移动器材": {
-    "name": "车载吸盘/车载侧挂",
+    "name": "车拍支撑（吸盘或侧挂）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-pwer-grip-移动器材": {
+    "name": "车载吸盘（库存名 Pwer Grip）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32708,6 +33427,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-low-angle-pan-tilt-head-移动器材": {
+    "name": "低角度云台",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-hi-hat-移动器材": {
     "name": "低脚架",
     "technicalSpecs": [],
@@ -32715,6 +33439,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-hi-hat-mitchell-base-移动器材": {
     "name": "低脚架 (Mitchell Base)",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-automatic-slider-移动器材": {
+    "name": "电动滑轨",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32735,8 +33464,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-fs-t6-移动器材": {
+    "name": "飞猫 FS-T6",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-凤头鱼钩-移动器材": {
     "name": "凤头鱼钩",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-speed-rail-cart-移动器材": {
+    "name": "钢管运输车",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-low-shot-rig-移动器材": {
+    "name": "国产超低角度云台",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32788,6 +33532,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-2-4m-slder-移动器材": {
+    "name": "滑轨 2.4 m",
+    "technicalSpecs": [
+      {
+        "label": "目录名称标注规格",
+        "value": "2.4m",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-黄包车-移动器材": {
     "name": "黄包车",
     "technicalSpecs": [],
@@ -32803,6 +33559,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-spreader-摄影机附件": {
+    "name": "脚架撑杆",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-adjustable-gas-riser-移动器材": {
     "name": "可调气压立柱",
     "technicalSpecs": [],
@@ -32814,7 +33575,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-aluminum-tube-移动器材": {
-    "name": "铝管",
+    "name": "铝管（移动用，原单标米）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32838,6 +33599,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-tripod-tall-flat-base-移动器材": {
+    "name": "平底高脚架",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-tripod-short-flat-base-移动器材": {
+    "name": "平底中脚架",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-flat-bowl-adapter-移动器材": {
     "name": "平底转碗口转接头",
     "technicalSpecs": [],
@@ -32853,18 +33624,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-青峰7700小摇臂-移动器材": {
-    "name": "青峰7700小摇臂",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-青牛地轨-移动器材": {
-    "name": "青牛地轨",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-青牛滑轨-移动器材": {
-    "name": "青牛滑轨",
+  "eq-通用-skateboarder-wheels-made-in-china-移动器材": {
+    "name": "千足虫轨道轮组（国产）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32910,12 +33671,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-轻型轨道一套4直3弯-移动器材": {
-    "name": "轻型轨道一套4直3弯",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-轻型脚架-独脚架-移动器材": {
-    "name": "轻型脚架/独脚架",
+    "name": "轻型轨道套装（4 直 3 弯）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -32953,18 +33709,25 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-鲨鱼滑轨-移动器材": {
-    "name": "鲨鱼滑轨",
+  "eq-通用-active-head-移动器材": {
+    "name": "三轴减震遥控头（Active Head）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-鲨鱼三轴电动轨-移动器材": {
-    "name": "鲨鱼三轴电动轨",
-    "technicalSpecs": [],
+  "eq-通用-walk-up-scaffold-1m-1m1m-1m-移动器材": {
+    "name": "摄影高台（1 × 1 m 移动脚手架）",
+    "technicalSpecs": [
+      {
+        "label": "目录名称标注规格",
+        "value": "1M",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-camera-wedge-plate-45-degrees-45-移动器材": {
-    "name": "摄影翘板 45 Degrees 45",
+  "eq-通用-轻型脚架-独脚架-移动器材": {
+    "name": "摄影支撑（轻型脚架或独脚架）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33014,20 +33777,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-walk-up-scaffolds-移动器材": {
-    "name": "移动脚手架",
+    "name": "移动脚手架（摄影用，一米台）",
     "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-walk-up-scaffold-1m-1m1m-1m-移动器材": {
-    "name": "移动脚手架 1M×1M",
-    "technicalSpecs": [
-      {
-        "label": "目录名称标注规格",
-        "value": "1M",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-印迹小摇臂-移动器材": {
@@ -33258,7 +34009,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-重型轨道一套4直3弯-移动器材": {
-    "name": "重型轨道一套4直3弯",
+    "name": "重型轨道套装（4 直 3 弯）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33268,22 +34019,12 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-helmet-camera-rig-for-pov-shot-移动器材": {
-    "name": "主观镜头摄影头盔支架",
+    "name": "主观镜头头盔支架（POV）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-adapter-移动器材": {
     "name": "转接头",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-active-head-移动器材": {
-    "name": "Active Head",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-automatic-slider-移动器材": {
-    "name": "AutoMatic Slider",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33293,7 +34034,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-centipede-of-2-移动器材": {
-    "name": "Centipede of 2",
+    "name": "Centipede 千足虫板车（2 件套）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33323,22 +34064,22 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-f7-l25-移动器材": {
-    "name": "F7 L25",
+    "name": "F7 L25 三轴云台",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-f7-l50-移动器材": {
-    "name": "F7 L50",
+    "name": "F7 L50 三轴云台",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-apex-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD APEX Stabilized 3-Axis Remote Head",
+    "name": "FLIGHT HEAD APEX 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-cl-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD CL Stabilized 3-Axis Remote Head",
+    "name": "FLIGHT HEAD CL 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33353,32 +34094,27 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-mini-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD MINI Stabilized 3-Axis Remote Head",
+    "name": "FLIGHT HEAD MINI 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-xl-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD XL Stabilized 3-Axis Remote Head",
+    "name": "FLIGHT HEAD XL 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-5s-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD-5S Stabilized 3-Axis Remote Head",
+    "name": "FLIGHT HEAD-5S 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-6-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD-6 Stabilized 3-Axis Remote Head",
+    "name": "FLIGHT HEAD-6 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-flight-head-6r-stabilized-3-axis-remote-head-移动器材": {
-    "name": "FLIGHT HEAD-6R Stabilized 3-Axis Remote Head",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-fs-t6-移动器材": {
-    "name": "FS-T6",
+    "name": "FLIGHT HEAD-6R 三轴减震遥控头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33494,7 +34230,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-ko-8800-jib-arm-移动器材": {
-    "name": "KO-8800 Jib Arm",
+    "name": "KO-8800 小摇臂",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33510,58 +34246,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-low-angle-pan-tilt-head-移动器材": {
-    "name": "Low Angle Pan/Tilt Head",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-low-angle-rock-移动器材": {
     "name": "Low Angle Rock",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-low-shot-rig-移动器材": {
-    "name": "Low Shot Rig",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-moviebrid-45-移动器材": {
-    "name": "MovieBrid 45'",
-    "technicalSpecs": [
-      {
-        "label": "最大机头载荷",
-        "value": "25 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "最大工作高度",
-        "value": "12 m",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "最大伸展长度",
-        "value": "15.7 m",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "MovieBird MB45 系列参考",
-    "checkedAt": "2026-10-17"
+    "name": "MovieBrid 45 英尺伸缩摇臂",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
-  "eq-通用-n2空气减震臂-移动器材": {
-    "name": "N2空气减震臂",
+  "eq-通用-skateboarder-wheels-mse-移动器材": {
+    "name": "MSE 千足虫轨道轮组",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-n2mini-移动器材": {
-    "name": "N2mini",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-of-bassco-block-移动器材": {
-    "name": "of Bassco Block",
+    "name": "N2mini 空气减震车拍系统",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33611,11 +34312,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-pwer-grip-移动器材": {
-    "name": "Pwer Grip",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-qf-daiweisen-qfa1500-mini-jib-移动器材": {
     "name": "QF Daiweisen QFA1500 Mini-Jib",
     "technicalSpecs": [],
@@ -33627,7 +34323,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-qf-12m-12-移动器材": {
-    "name": "QF-12M 12",
+    "name": "QF-12M 电子炮（12 m）",
     "technicalSpecs": [
       {
         "label": "目录名称标注规格",
@@ -33639,22 +34335,17 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-qf-7500-jib-arm-7500-移动器材": {
-    "name": "QF-7500 Jib Arm 7500",
+    "name": "QF-7500 小摇臂",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-qf-7700-jib-arm-7700-移动器材": {
-    "name": "QF-7700 Jib Arm 7700",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-ready-rig-移动器材": {
-    "name": "Ready Rig",
+  "eq-dji-大疆readyrig-移动器材": {
+    "name": "Ready Rig 支撑装置（库存称大疆）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-rt-mini-jib-arm-移动器材": {
-    "name": "RT-Mini Jib Arm",
+    "name": "RT-Mini 小摇臂",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33663,28 +34354,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-skateboarder-wheels-made-in-china-移动器材": {
-    "name": "skateboarder Wheels (Made In China)",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-skateboarder-wheels-mse-移动器材": {
-    "name": "skateboarder Wheels(MSE)",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-skater-mini-dolly-移动器材": {
-    "name": "Skater Mini Dolly",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-speed-rail-cart-移动器材": {
-    "name": "Speed rail cart",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-tango-swing-head-移动器材": {
-    "name": "Tango Swing Head",
+    "name": "Tango Swing Head 横向摇摆云台",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -33705,23 +34376,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-tripod-short-flat-base-移动器材": {
-    "name": "Tripod Short-Flat Base",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-tripod-tall-flat-base-移动器材": {
-    "name": "Tripod Tall-Flat Base",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-twister-betz-tools-wave-1-移动器材": {
     "name": "Twister+Betz-Tools Wave 1",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-u-bangi-移动器材": {
-    "name": "U-Bangi",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -34194,8 +34850,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-11-15"
   },
-  "eq-bassco-bassco-blocks-移动器材": {
-    "name": "Bassco Blocks",
+  "eq-通用-of-bassco-block-移动器材": {
+    "name": "Bassco 垫板组（串板）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -34228,8 +34884,58 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-cartoni-cartoni-c40s-munchen-dutch-head-移动器材": {
-    "name": "Cartoni C40S munchen dutch head",
+  "eq-cartoni-cartoni-air-cushion-head-摄影机附件": {
+    "name": "Cartoni air cushion head",
+    "technicalSpecs": [
+      {
+        "label": "最大承载",
+        "value": "150 kg。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "重量",
+        "value": "15.5 kg。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "倾斜范围",
+        "value": "±35°。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Cartoni Airfloater 系列参考",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-cartoni-cartoni-c40-dutch-head-摄影机附件": {
+    "name": "Cartoni C40 Dutch Head",
+    "technicalSpecs": [
+      {
+        "label": "侧倾轴功能",
+        "value": "Cartoni Dutch Head系列用于在标准流体云台上增加第三轴，执行Dutch angle侧倾。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "流体阻尼档位",
+        "value": "0档自由状态，另有7档流体阻尼强度。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "平衡机构",
+        "value": "7级弹簧式平衡机构。",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Cartoni Dutch Head 系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-cartoni-cartoni-c40s-dutch-head-摄影机附件": {
+    "name": "Cartoni C40S Dutch Head 横向云台",
     "technicalSpecs": [
       {
         "label": "最大承载",
@@ -34348,6 +35054,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-cartoni-cartoni-maxima-40kg-摄影机附件": {
+    "name": "Cartoni MAXIMA 40KG",
+    "technicalSpecs": [
+      {
+        "label": "目录名称标注规格",
+        "value": "40KG",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-cartoni-cartoni-the-third-axis-移动器材": {
     "name": "Cartoni The Third Axis",
     "technicalSpecs": [
@@ -34397,33 +35115,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-chapman-chapman-peewee-iv-dolly-移动器材": {
-    "name": "Chapman PEEWEE IV Dolly",
-    "technicalSpecs": [
-      {
-        "label": "最大载荷",
-        "value": "350 lb",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "整车重量",
-        "value": "295 lb",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "转向模式",
-        "value": "常规 / 蟹行 / 圆周转向",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Chapman Super PeeWee IV 系列参考",
-    "checkedAt": "2026-10-17"
-  },
   "eq-chapman-chapman-super-peewee-dolly-iv-移动器材": {
-    "name": "Chapman Super PeeWee IV",
+    "name": "查普曼 Chapman Super PeeWee IV 液压升降车",
     "technicalSpecs": [
       {
         "label": "最大载荷",
@@ -34448,7 +35141,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-cineped-rotational-slider-移动器材": {
-    "name": "Cineped /Rotational Slider",
+    "name": "Cineped 旋转滑轨（KO 原单）",
     "technicalSpecs": [
       {
         "label": "官方3.5 ft型号长度",
@@ -34473,7 +35166,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-cineped-cineped-rotary-slide-移动器材": {
-    "name": "Cineped Rotary slide",
+    "name": "Cineped 旋转滑轨（APM 原单）",
     "technicalSpecs": [
       {
         "label": "官方3.5 ft型号长度",
@@ -34555,8 +35248,33 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-easyrig-easyrig-3-850n-摄影机附件": {
+    "name": "Easyrig 3/ 850N",
+    "technicalSpecs": [
+      {
+        "label": "设备重量",
+        "value": "3.5 kg",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "完全伸展悬挂线",
+        "value": "88 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "折叠高度",
+        "value": "60 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Easyrig 3 / Cinema 3 系列",
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-easyrig-5-不要凤头-移动器材": {
-    "name": "Easyrig 5(不要凤头)",
+    "name": "Easyrig 5（不含凤头）",
     "technicalSpecs": [
       {
         "label": "标准型负载范围",
@@ -34573,6 +35291,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "悬挂线",
         "value": "90 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Easyrig Vario 5 系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-easyrig-easyrig-5-900n-摄影机附件": {
+    "name": "Easyrig 5/ 900N",
+    "technicalSpecs": [
+      {
+        "label": "设备重量",
+        "value": "4.7–5.5 kg（随背心配置不同）",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "完全伸展悬挂线",
+        "value": "90 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "安装高度",
+        "value": "97–114 cm",
         "provenance": "manufacturer",
         "scope": "series"
       }
@@ -34695,54 +35438,79 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Flowcine 2-Axis Puppeteer",
     "checkedAt": "2026-10-17"
   },
-  "eq-gfm-gfm7500-移动器材": {
-    "name": "GFM 7500",
+  "eq-gfm-gf-stee-dolly-track-curve-620mm-gf-移动器材": {
+    "name": "GFM 620mm 重型弯轨",
     "technicalSpecs": [
       {
-        "label": "最大伸展距离",
-        "value": "156 cm",
+        "label": "轨距",
+        "value": "标准62 cm或100 cm；当前库存名称620 mm对应62 cm",
         "provenance": "manufacturer",
         "scope": "series"
       },
       {
-        "label": "最大承载",
-        "value": "45 kg（伸缩回收时）；延伸时 30 kg",
+        "label": "材料",
+        "value": "挤压不锈钢轨道",
         "provenance": "manufacturer",
         "scope": "series"
       },
       {
-        "label": "升降行程",
-        "value": "143 cm（回收）；230 cm（延伸）",
+        "label": "结构与兼容性",
+        "value": "固定或可折叠直轨，配可更换端头；兼容GFM轨道系统",
         "provenance": "manufacturer",
         "scope": "series"
       }
     ],
-    "seriesLabel": "GF-Tele Jib 系列",
+    "seriesLabel": "GFM GF-Steel Track 系列",
     "checkedAt": "2026-10-17"
   },
-  "eq-gfm-gfm7800-移动器材": {
-    "name": "GFM 7800",
+  "eq-gfm-gf-stee-dolly-track-straight-620mm-6ft-gf-移动器材": {
+    "name": "GFM 620mm 重型直轨 6 ft",
     "technicalSpecs": [
       {
-        "label": "最大伸展距离",
-        "value": "188 cm",
+        "label": "轨距",
+        "value": "标准62 cm或100 cm；当前库存名称620 mm对应62 cm",
         "provenance": "manufacturer",
         "scope": "series"
       },
       {
-        "label": "最大承载",
-        "value": "60 kg（回收）；40 kg（全伸展）",
+        "label": "材料",
+        "value": "挤压不锈钢轨道",
         "provenance": "manufacturer",
         "scope": "series"
       },
       {
-        "label": "升降行程",
-        "value": "227 cm",
+        "label": "结构与兼容性",
+        "value": "固定或可折叠直轨，配可更换端头；兼容GFM轨道系统",
         "provenance": "manufacturer",
         "scope": "series"
       }
     ],
-    "seriesLabel": "GF-Jib 系列",
+    "seriesLabel": "GFM GF-Steel Track 系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-gfm-gf-stee-dolly-track-straight-620mm-8ft-gf-移动器材": {
+    "name": "GFM 620mm 重型直轨 8 ft",
+    "technicalSpecs": [
+      {
+        "label": "轨距",
+        "value": "标准62 cm或100 cm；当前库存名称620 mm对应62 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "材料",
+        "value": "挤压不锈钢轨道",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "结构与兼容性",
+        "value": "固定或可折叠直轨，配可更换端头；兼容GFM轨道系统",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "GFM GF-Steel Track 系列",
     "checkedAt": "2026-10-17"
   },
   "eq-gfm-gfm滑轨-移动器材": {
@@ -34920,7 +35688,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-gfm-gfm-gf-16-16m-gf-16-移动器材": {
-    "name": "GFM GF-16 16M",
+    "name": "GFM GF-16 大型摇臂（库存标注 16 m）",
     "technicalSpecs": [
       {
         "label": "最大承载",
@@ -34970,7 +35738,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-gfm-gfm-gf-7500-jib-arm-7500-移动器材": {
-    "name": "GFM GF-7500 Jib Arm 7500",
+    "name": "GFM GF-7500 小摇臂",
     "technicalSpecs": [
       {
         "label": "最大伸展距离",
@@ -35019,32 +35787,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "grip-jib": {
-    "name": "GFM GF-7800 小摇臂",
-    "technicalSpecs": [
-      {
-        "label": "最大伸展距离",
-        "value": "188 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "最大承载",
-        "value": "60 kg（回收）；40 kg（全伸展）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "升降行程",
-        "value": "227 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GF-Jib 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-gfm-gf-7800-jib-arm-移动器材": {
-    "name": "GFM GF-7800 Jib Arm",
+    "name": "GFM GF-7800 小摇臂（Jib Arm）",
     "technicalSpecs": [
       {
         "label": "最大伸展距离",
@@ -35069,7 +35812,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "v61-gfm-gf-8": {
-    "name": "GFM GF-8",
+    "name": "GFM GF-8 标准模块化摇臂",
     "technicalSpecs": [
       {
         "label": "最大遥控高度",
@@ -35079,7 +35822,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "遥控载荷",
-        "value": "最高 50 kg；按组装长度核对",
+        "value": "最高 50 kg（取决于组装长度）",
         "provenance": "manufacturer",
         "scope": "model"
       },
@@ -35092,8 +35835,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-11-04"
   },
+  "eq-gfm-gf8炮-移动器材": {
+    "name": "GFM GF-8 摇臂",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
   "eq-gfm-gfm-gf-8-xten-11m-gf-8-移动器材": {
-    "name": "GFM GF-8 Xten 11M",
+    "name": "GFM GF-8 Xten 摇臂（库存标注 11 m）",
     "technicalSpecs": [
       {
         "label": "最大承载",
@@ -35191,137 +35939,17 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "GF-Mini Jib 系列",
     "checkedAt": "2026-10-17"
   },
-  "eq-gfm-gf-primo-dolly-移动器材": {
-    "name": "GFM GF-Primo Dolly",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "250 kg（当前GF-Column Dolly参数；老Primo具体版本未逐一对应）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "立柱升降行程",
-        "value": "72–142 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "升降时间",
-        "value": "全程约2.5秒",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GFM 立柱摄影车系列",
-    "checkedAt": "2026-10-17"
-  },
   "eq-gfm-gf-primo-dollyprimo-移动器材": {
-    "name": "GFM GF-Primo Dolly",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "250 kg（当前GF-Column Dolly参数；老Primo具体版本未逐一对应）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "立柱升降行程",
-        "value": "72–142 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "升降时间",
-        "value": "全程约2.5秒",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GFM 立柱摄影车系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-gfm-gf-stee-dolly-track-curve-620mm-gf-移动器材": {
-    "name": "GFM GF-Stee Dolly Track-Curve 620mm GF-",
-    "technicalSpecs": [
-      {
-        "label": "轨距",
-        "value": "标准62 cm或100 cm；当前库存名称620 mm对应62 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "材料",
-        "value": "挤压不锈钢轨道",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "结构与兼容性",
-        "value": "固定或可折叠直轨，配可更换端头；兼容GFM轨道系统",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GFM GF-Steel Track 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-gfm-gf-stee-dolly-track-straight-620mm-6ft-gf-移动器材": {
-    "name": "GFM GF-Stee Dolly Track-Straight 620mm/6ft GF-",
-    "technicalSpecs": [
-      {
-        "label": "轨距",
-        "value": "标准62 cm或100 cm；当前库存名称620 mm对应62 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "材料",
-        "value": "挤压不锈钢轨道",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "结构与兼容性",
-        "value": "固定或可折叠直轨，配可更换端头；兼容GFM轨道系统",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GFM GF-Steel Track 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-gfm-gf-stee-dolly-track-straight-620mm-8ft-gf-移动器材": {
-    "name": "GFM GF-Stee Dolly Track-Straight 620mm/8ft GF-",
-    "technicalSpecs": [
-      {
-        "label": "轨距",
-        "value": "标准62 cm或100 cm；当前库存名称620 mm对应62 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "材料",
-        "value": "挤压不锈钢轨道",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "结构与兼容性",
-        "value": "固定或可折叠直轨，配可更换端头；兼容GFM轨道系统",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GFM GF-Steel Track 系列",
-    "checkedAt": "2026-10-17"
+    "name": "GFM GF-Primo Dolly 电动升降车",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "v61-gfm-gf-tripod": {
     "name": "GFM GF-Tripod GF-9200",
     "technicalSpecs": [
       {
         "label": "额定载荷",
-        "value": "最高400 kg（按安装配置核对）",
+        "value": "最高 400 kg（取决于安装配置）",
         "provenance": "manufacturer",
         "scope": "model"
       },
@@ -35339,81 +35967,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "checkedAt": "2026-11-04"
-  },
-  "eq-gfm-gf8炮-移动器材": {
-    "name": "GFM GF8炮",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "50 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "系列最高高度",
-        "value": "GF-8 9.3 m；GF-8 Xten 10.6 m",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "运行模式",
-        "value": "支持乘坐平台或遥控配置",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GF-8 / GF-8 Xten 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-gfm-grip-factory-gf-8-xten-crane-移动器材": {
-    "name": "GFM Grip Factory GF-8 Xten Crane",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "50 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "系列最高高度",
-        "value": "GF-8 9.3 m；GF-8 Xten 10.6 m",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "运行模式",
-        "value": "支持乘坐平台或遥控配置",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GF-8 / GF-8 Xten 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-gfm-grip-factory-munich-crane-gf-16-移动器材": {
-    "name": "GFM Grip Factory Munich Crane GF-16",
-    "technicalSpecs": [
-      {
-        "label": "最大承载",
-        "value": "85 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "遥控最高高度",
-        "value": "15.3 m（60 kg负载）；13 m（85 kg负载）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "平台最高高度",
-        "value": "11.3 m（单人）",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "GF-16 系列",
-    "checkedAt": "2026-10-17"
   },
   "eq-gfm-gfm-low-shot-rig-gfm-移动器材": {
     "name": "GFM Low Shot Rig",
@@ -35441,7 +35994,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-gfm-gfm-u-bangi-u-bangi-移动器材": {
-    "name": "GFM U-Bangi",
+    "name": "GFM U-Bangi 滑轨",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -35475,8 +36028,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-nikon-movcam-先锋t-移动器材": {
-    "name": "MOVCAM 先锋T",
+  "eq-nikon-movcam-steadicam-d204-摄影机附件": {
+    "name": "MOVCAM Steadicam D204 稳定器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -35656,54 +36209,9 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-movietech-movietech-magnum-移动器材": {
-    "name": "Movietech magnum",
-    "technicalSpecs": [
-      {
-        "label": "最大载荷",
-        "value": "250 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "升降行程",
-        "value": "75–144 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "无线控制距离",
-        "value": "室内约20 m；开阔地约200 m",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "MovieTech Magnum Dolly #V",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-movietech-magnum-dolly-移动器材": {
-    "name": "Movietech Magnum Dolly",
-    "technicalSpecs": [
-      {
-        "label": "最大载荷",
-        "value": "250 kg",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "升降行程",
-        "value": "75–144 cm",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "无线控制距离",
-        "value": "室内约20 m；开阔地约200 m",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "MovieTech Magnum Dolly #V",
-    "checkedAt": "2026-10-17"
+    "name": "MovieTech Magnum Dolly 马格南电动升降车",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "eq-movietech-movietech-mt-400-移动器材": {
     "name": "Movietech MT-400",
@@ -35727,23 +36235,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-movmax-movmax-slider-4-移动器材": {
+    "name": "MOVMAX 摄影滑轨 4 尺",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-movmax-movmax-slider-6-移动器材": {
+    "name": "MOVMAX 摄影滑轨 6 尺",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "v5-movmax-suction-label": {
     "name": "MOVMAX 吸盘",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-movmax-movmax-n2-arm-移动器材": {
-    "name": "MOVMAX N2 ARM",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-movmax-movmax-slider-4-移动器材": {
-    "name": "MOVMAX Slider 4",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-movmax-movmax-slider-6-移动器材": {
-    "name": "MOVMAX Slider 6",
+    "name": "MOVMAX N2 Air Arm 空气减震臂",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -35760,6 +36268,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   "eq-通用-ninebot-9-移动器材": {
     "name": "Ninebot 9",
     "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-oconnor-o-connor-120ex-摄影机附件": {
+    "name": "OConnor 120EX",
+    "technicalSpecs": [
+      {
+        "label": "承载能力（±90°）",
+        "value": "120 lb / 54 kg（8 in重心高）",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "承载能力（±60°扩展模式）",
+        "value": "240 lb / 109 kg（8 in重心高）",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "重量",
+        "value": "34.1 lb / 15.5 kg",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "eq-oconnor-o-connor-2560-fluid-head-摄影机附件": {
@@ -35811,7 +36343,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-p-s-p-s-skater-mini-移动器材": {
-    "name": "P+S Skater Mini",
+    "name": "P+S Technik SKATER Mini 微型移动车（滑行者）",
     "technicalSpecs": [
       {
         "label": "最大载荷",
@@ -35888,6 +36420,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Panther Foxy Pro",
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-ready-rig-移动器材": {
+    "name": "Ready Rig 承重背心",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-dji-ready-rig-摄影机附件": {
+    "name": "Ready Rig 如影减震背钩",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
   "eq-red-shaking-reducing-movie-移动器材": {
     "name": "RED Shaking reducing Movie",
     "technicalSpecs": [],
@@ -35945,6 +36487,106 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-ronford-baker-h-d-short-bowl-base-ronford-摄影机附件": {
+    "name": "Ronford-Baker H/D Short - Bowl Base Ronford",
+    "technicalSpecs": [
+      {
+        "label": "标准高度（含撑架）",
+        "value": "25–85 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "标准重量",
+        "value": "8.18 kg",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "脚管材质",
+        "value": "HE30TF铝合金",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-ronford-baker-ronford-h-d-short-tripod-摄影机附件": {
+    "name": "Ronford-Baker H/D Short tripod",
+    "technicalSpecs": [
+      {
+        "label": "标准高度（含撑架）",
+        "value": "25–85 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "标准重量",
+        "value": "8.18 kg",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "脚管材质",
+        "value": "HE30TF铝合金",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-ronford-baker-h-d-tall-bowl-base-ronford-摄影机附件": {
+    "name": "Ronford-Baker H/D Tall - Bowl Base Ronford",
+    "technicalSpecs": [
+      {
+        "label": "标准高度（含撑架）",
+        "value": "89–173 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "标准重量",
+        "value": "10 kg",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "脚管材质",
+        "value": "HE30TF铝合金",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-ronford-baker-ronford-h-d-tall-tripod-摄影机附件": {
+    "name": "Ronford-Baker H/D Tall tripod",
+    "technicalSpecs": [
+      {
+        "label": "标准高度（含撑架）",
+        "value": "89–173 cm",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "标准重量",
+        "value": "10 kg",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "脚管材质",
+        "value": "HE30TF铝合金",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
+    "checkedAt": "2026-10-17"
+  },
   "eq-ronford-baker-ronford-baker-heavy-duty-baby-legs-移动器材": {
     "name": "Ronford-Baker Heavy Duty baby Legs",
     "technicalSpecs": [
@@ -35967,7 +36609,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
     "checkedAt": "2026-10-17"
   },
   "eq-ronford-baker-ronford-baker-heavy-duty-mid-legs-移动器材": {
@@ -35992,7 +36634,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
     "checkedAt": "2026-10-17"
   },
   "eq-ronford-baker-ronford-baker-heavy-duty-mid-legs-mitchell-base-移动器材": {
@@ -36017,7 +36659,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
     "checkedAt": "2026-10-17"
   },
   "eq-ronford-baker-ronford-baker-heavy-duty-tall-legs-移动器材": {
@@ -36042,7 +36684,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
     "checkedAt": "2026-10-17"
   },
   "eq-ronford-baker-ronford-baker-heavy-duty-tall-legs-mitchell-base-移动器材": {
@@ -36067,11 +36709,16 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列（库存定制高度/接口待确认）",
+    "seriesLabel": "Ronford-Baker Heavy Duty原厂标准系列",
+    "checkedAt": "2026-10-17"
+  },
+  "eq-ronford-baker-ronford-roller-spreader-摄影机附件": {
+    "name": "Ronford-Baker 脚架滑轮撑杆（APM 原单）",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-ronford-baker-ronford-rolling-spreader-移动器材": {
-    "name": "Ronford-Baker Rolling Spreader",
+    "name": "Ronford-Baker 脚架滑轮撑杆（KO 原单）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -36626,11 +37273,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-nikon-斯坦尼康-先锋t-移动器材": {
-    "name": "Steadicam 斯坦尼康 先锋T",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-nikon-斯坦尼康d200-移动器材": {
     "name": "Steadicam 斯坦尼康D200",
     "technicalSpecs": [],
@@ -36702,7 +37344,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI STUDIO T12（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI STUDIO T12",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-150w-fresnel-灯光器材": {
@@ -36727,7 +37369,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI 150（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI 150",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-18-12kw-hmi-fresnel-灯光器材": {
@@ -36752,7 +37394,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI Daylight 18/12（库存代际未明，光功率与官方型号作系列参考）",
+    "seriesLabel": "ARRI Daylight 18/12",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-1kw-fresnel-灯光器材": {
@@ -36777,7 +37419,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI True Blue T1（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI True Blue T1",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-2-5kw-hmi-fresnel-灯光器材": {
@@ -36804,31 +37446,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-arri-24kw-fresnel-灯光器材": {
-    "name": "阿莱 ARRI 24KW Fresnel",
-    "technicalSpecs": [
-      {
-        "label": "标称功率",
-        "value": "24KW",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光学形式",
-        "value": "Fresnel（菲涅尔）",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光束角",
-        "value": "14°–55°",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "ARRI STUDIO T24（库存代际未明，官方型号作系列参考）",
-    "checkedAt": "2026-10-17"
-  },
   "eq-arri-arri-2kw-fresnel-灯光器材": {
     "name": "阿莱 ARRI 2KW Fresnel",
     "technicalSpecs": [
@@ -36851,7 +37468,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI True Blue T2（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI True Blue T2",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-2kw-open-face-灯光器材": {
@@ -36876,7 +37493,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRILITE 2000 Plus（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRILITE 2000 Plus",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-300w-fresnel-灯光器材": {
@@ -36901,7 +37518,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI Junior / ARRI 300 Plus（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI Junior / ARRI 300 Plus",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-4kw-hmi-fresnel-灯光器材": {
@@ -36950,7 +37567,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI True Blue T5（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI True Blue T5",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-650w-fresnel-灯光器材": {
@@ -36975,7 +37592,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRI Junior / ARRI 650 Plus（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRI Junior / ARRI 650 Plus",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-6kw-hmi-fresnel-灯光器材": {
@@ -37024,7 +37641,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "ARRILITE 750 Plus（库存代际未明，官方型号作系列参考）",
+    "seriesLabel": "ARRILITE 750 Plus",
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-max-18-12kw-hmi-灯光器材": {
@@ -37340,7 +37957,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-skypanel-s120-c-灯光器材": {
-    "name": "阿莱 ARRI Skypanel S120-C",
+    "name": "阿莱 ARRI SkyPanel S120-C",
     "technicalSpecs": [
       {
         "label": "最大功耗",
@@ -37364,7 +37981,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-skypanel-s30-c-灯光器材": {
-    "name": "阿莱 ARRI Skypanel S30-C",
+    "name": "阿莱 ARRI SkyPanel S30-C",
     "technicalSpecs": [
       {
         "label": "最大功耗",
@@ -37388,7 +38005,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-skypanel-s360-c-灯光器材": {
-    "name": "阿莱 ARRI Skypanel S360-C",
+    "name": "阿莱 ARRI SkyPanel S360-C",
     "technicalSpecs": [
       {
         "label": "最大功耗",
@@ -37436,7 +38053,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-arri-arri-skypanel-s60-c-灯光器材": {
-    "name": "阿莱 ARRI Skypanel S60-C",
+    "name": "阿莱 ARRI SkyPanel S60-C",
     "technicalSpecs": [
       {
         "label": "最大功耗",
@@ -37529,6 +38146,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "model"
       }
     ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-arri-arri-24kw-fresnel-灯光器材": {
+    "name": "阿莱 ARRI T24 24 kW 菲涅尔钨丝灯",
+    "technicalSpecs": [
+      {
+        "label": "标称功率",
+        "value": "24KW",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光学形式",
+        "value": "Fresnel（菲涅尔）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "光束角",
+        "value": "14°–55°",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "ARRI STUDIO T24",
     "checkedAt": "2026-10-17"
   },
   "light-amaran300c": {
@@ -38111,7 +38753,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "v5-aputure-mc-12-kit": {
-    "name": "爱图仕 Aputure MC 12-Light Production Kit",
+    "name": "爱图仕 Aputure MC 12 灯套装",
     "technicalSpecs": [
       {
         "label": "套装灯具数量",
@@ -38375,7 +39017,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "v51-lightstar-luxbeam-12": {
-    "name": "莱斯达 Lightstar LUXBEAM 12",
+    "name": "莱斯达 Lightstar LUXBEAM 12 双色温 LED 聚光灯",
     "technicalSpecs": [
       {
         "label": "额定功率",
@@ -38445,6 +39087,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "checkedAt": "2026-10-17"
+  },
+  "eq-通用-led-lite-灯光器材": {
+    "name": "利帅 LED LITE S30-C 荧光板",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-nanlite-nanlite-led-720b-灯光器材": {
+    "name": "南光 NANLITE 720B LED 灯套装",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
   },
   "v51-nanlite-fc-500c": {
     "name": "南光 NANLITE FC 500C",
@@ -38661,7 +39320,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "NANLITE Forza 500 日光系列（库存未注明代际）",
+    "seriesLabel": "NANLITE Forza 500 日光系列",
     "checkedAt": "2026-10-17"
   },
   "eq-nanlite-nanlite-led-60b-灯光器材": {
@@ -38686,32 +39345,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "NANLITE Forza 60B 系列（库存未注明代际）",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-nanlite-nanlite-led-720b-灯光器材": {
-    "name": "南光 NANLITE LED 720B",
-    "technicalSpecs": [
-      {
-        "label": "额定功率",
-        "value": "800 W",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "色温范围",
-        "value": "2700–6500 K",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "显色/控制",
-        "value": "CRI 96、TLCI 97；机身、蓝牙应用、2.4G及DMX/RDM控制",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "NANLITE Forza 720B 系列（库存未注明具体版本）",
+    "seriesLabel": "NANLITE Forza 60B 系列",
     "checkedAt": "2026-10-17"
   },
   "eq-nanlite-led-mixpanel150-灯光器材": {
@@ -38833,6 +39467,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-锐鹰18td小布灯-灯光器材": {
+    "name": "锐鹰 Falcon Eyes 18TD 小布灯",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "v51-falcon-eyes-rollflex-iii-rx-120tdx-iii": {
     "name": "锐鹰 Falcon Eyes ROLLFLEX III RX-120TDX III",
     "technicalSpecs": [
@@ -38881,6 +39520,54 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-led-rx-12td-灯光器材": {
+    "name": "锐鹰 Falcon Eyes RX-12TD LED 布灯",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-led-rx-18tdx-灯光器材": {
+    "name": "锐鹰 Falcon Eyes RX-18TDX LED 布灯",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-led-rx-24tdx-灯光器材": {
+    "name": "锐鹰 Falcon Eyes RX-24TDX LED 布灯",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-led-rx-36tdx-灯光器材": {
+    "name": "锐鹰 Falcon Eyes RX-36TDX LED 布灯",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-04腿-灯光器材": {
     "name": "04腿",
     "technicalSpecs": [],
@@ -38892,6 +39579,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "额定电流",
         "value": "200A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-12-x-12-unbleached-bleached-muslin-灯光器材": {
+    "name": "12 × 12 英尺棉布（原色或漂白）",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "12’x12",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -39162,44 +39861,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-12-x-12-unbleached-bleached-muslin-灯光器材": {
-    "name": "12’x 12’原色/漂白棉布",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "12’x12",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-12-x-12-mathflector-gold-灯光器材": {
-    "name": "12’x 12’Mathflector Gold",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "12’x12",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-12-x-12-mathflector-silver-灯光器材": {
-    "name": "12’x 12’Mathflector Silver",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "12’x12",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-12k-hmi-par-12k-灯光器材": {
-    "name": "12K HMI Par 12K",
+    "name": "12K HMI PAR 灯（含效果镜）",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -39221,44 +39884,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-16a-power-cable-16a-灯光器材": {
-    "name": "16A 电源线 16A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "16A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-16a-adapter-16a-灯光器材": {
-    "name": "16A 转接头 16A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "16A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-16a-threefer-wall-plug-16a-灯光器材": {
-    "name": "16A Threefer Wall-plug 16A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "16A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-16a-to-16ax2-pigtail-16a-灯光器材": {
-    "name": "16A to 16Ax2 分接线 16A(",
+    "name": "16 A 墙插（Threefer）",
     "technicalSpecs": [
       {
         "label": "额定电流",
@@ -39270,7 +39897,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-16a-to-16ax3-pigtail-16a-灯光器材": {
-    "name": "16A to 16Ax3 分接线 16A",
+    "name": "16 A 转 3 路 16 A 分接线",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "16A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-16a-adapter-16a-灯光器材": {
+    "name": "16 A 转接头",
     "technicalSpecs": [
       {
         "label": "额定电流",
@@ -39288,23 +39927,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-180-umbrella-light-灯光器材": {
     "name": "180 Umbrella Light",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-180a-dist-box-3-phase-180a-灯光器材": {
-    "name": "180A 三相配电箱 180A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "180A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-2-sec-steel-stand-2-灯光器材": {
-    "name": "2-Sec. 钢制灯架 2",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -39422,6 +40044,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "布料/附件类型",
         "value": "双层减光纱",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-20-x-20-unbleached-bleached-muslin-灯光器材": {
+    "name": "20 × 20 英尺棉布（原色或漂白）",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "20’x20",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -39608,70 +40242,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-20-x-20-unbleached-bleached-muslin-灯光器材": {
-    "name": "20’x 20’原色/漂白棉布",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "20’x20",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-20-x-20-mathflector-gold-灯光器材": {
-    "name": "20’x 20’Mathflector Gold",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "20’x20",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-20-x-20-mathflector-silver-灯光器材": {
-    "name": "20’x 20’Mathflector Silver",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "20’x20",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-20-magic-arm-灯光器材": {
     "name": "20\" 魔术臂",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-3-sec-steel-stand-3-灯光器材": {
-    "name": "3-Sec. 钢制灯架 3",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-300a-dist-box-3-phase-300a-灯光器材": {
-    "name": "300A 三相配电箱 300A",
+  "eq-arri-lightstar-arri-24kw-fresnel-灯光器材": {
+    "name": "24 kW 菲涅尔钨丝灯（Lightstar 或 ARRI）",
     "technicalSpecs": [
       {
-        "label": "额定电流",
-        "value": "300A",
+        "label": "标称功率",
+        "value": "24kW",
         "provenance": "inventory",
         "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-32a-power-cable-32a-灯光器材": {
-    "name": "32A 电源线 32A",
-    "technicalSpecs": [
+      },
       {
-        "label": "额定电流",
-        "value": "32A",
+        "label": "光学形式",
+        "value": "Fresnel（菲涅尔）",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -39680,30 +40267,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-32a-split-box-4-灯光器材": {
     "name": "32A Split Box 4",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "32A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-32a-to-16ax2-pigtail-32a-灯光器材": {
-    "name": "32A to 16Ax2 分接线 32A(",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "32A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-32a-to-32ax2-pigtail-32a-灯光器材": {
-    "name": "32A to 32Ax2 分接线 32A(",
     "technicalSpecs": [
       {
         "label": "额定电流",
@@ -39856,7 +40419,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-4k-hmi-par-4k-灯光器材": {
-    "name": "4K HMI Par 4K",
+    "name": "4K HMI PAR 灯（含效果镜）",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -39885,6 +40448,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "光源类型",
         "value": "HMI（镝灯）",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-x-6-unbleached-bleached-muslin-灯光器材": {
+    "name": "6 × 6 英尺棉布（原色或漂白）",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "6’x6",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -40071,42 +40646,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-6-x-6-unbleached-bleached-muslin-灯光器材": {
-    "name": "6’x 6’原色/漂白棉布",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "6’x6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-x-6-mathflector-gold-灯光器材": {
-    "name": "6’x 6’Mathflector Gold",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "6’x6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-6-x-6-mathflector-silver-灯光器材": {
-    "name": "6’x 6’Mathflector Silver",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "6’x6",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-6-baby-nail-on-plate-灯光器材": {
     "name": "6\" 16mm接口钉板",
     "technicalSpecs": [],
@@ -40117,56 +40656,13 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-600a-dist-box-3-phase-600a-灯光器材": {
-    "name": "600A 三相配电箱 600A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "600A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-600a-dist-box-3-phase-l-600a-灯光器材": {
-    "name": "600A 三相配电箱(L) 600A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "600A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-63a-power-cable-63a-灯光器材": {
-    "name": "63A 电源线 63A",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "63A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-63a-to-32ax2-pigtail-63a-灯光器材": {
-    "name": "63A to 32Ax2 分接线 63A(",
-    "technicalSpecs": [
-      {
-        "label": "额定电流",
-        "value": "63A",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
+  "eq-通用-6k-lingthing-lamp-灯光器材": {
+    "name": "6K 闪电灯",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-6k-hmi-par-6k-灯光器材": {
-    "name": "6K HMI Par 6K",
+    "name": "6K HMI PAR 灯（含效果镜）",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -40183,11 +40679,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-6k-lingthing-lamp-灯光器材": {
-    "name": "6K Lingthing Lamp",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-6kw-x-lite-hmi-灯光器材": {
     "name": "6KW X-Lite HMI",
     "technicalSpecs": [
@@ -40200,6 +40691,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       {
         "label": "光源类型",
         "value": "HMI（镝灯）",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-8-x-8-unbleached-bleached-muslin-灯光器材": {
+    "name": "8 × 8 英尺棉布（原色或漂白）",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "8’x8",
         "provenance": "inventory",
         "scope": "model"
       }
@@ -40458,42 +40961,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-8-x-8-unbleached-bleached-muslin-灯光器材": {
-    "name": "8’x 8’原色/漂白棉布",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "8’x8",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-8-x-8-mathflector-gold-灯光器材": {
-    "name": "8’x 8’Mathflector Gold",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "8’x8",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-8-x-8-mathflector-silver-灯光器材": {
-    "name": "8’x 8’Mathflector Silver",
-    "technicalSpecs": [
-      {
-        "label": "框架尺寸",
-        "value": "8’x8",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-9-baby-nail-on-plate-灯光器材": {
     "name": "9\" 16mm接口钉板",
     "technicalSpecs": [],
@@ -40501,6 +40968,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-90-cheeseboro-clamp-021-3810-90-灯光器材": {
     "name": "90° Cheeseboro Clamp #021-3810 90",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-low-boy-combo-stand-a1020-灯光器材": {
+    "name": "矮脚虎腿 A1020（小钢炮）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40577,8 +41049,33 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-pipe-flange-base-for-1-1-2-012-2218-灯光器材": {
+    "name": "垂直管通底座 1-1/2\" #012-2218",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-lr-offset-arm-灯光器材": {
+    "name": "大侧臂（拐臂）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-mega-boom-灯光器材": {
+    "name": "大钓鱼竿（Mega Boom）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-mafer-clamp-灯光器材": {
     "name": "大力夹",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-triple-header-019-3405-灯光器材": {
+    "name": "大三头灯支架",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-通用-pipe-frame-corner-for-1-1-2-w-brace-010-2032-灯光器材": {
+    "name": "带撑管架拐角 1-1/2\" #010-2032",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40590,6 +41087,47 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   "eq-通用-lighting-console-灯光器材": {
     "name": "灯光控制台",
     "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-黑旗-白旗-灯光器材": {
+    "name": "灯光旗板（黑旗或白旗）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-16a-power-cable-16a-灯光器材": {
+    "name": "电源线 16 A",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "16A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-32a-power-cable-32a-灯光器材": {
+    "name": "电源线 32 A",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "32A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-63a-power-cable-63a-灯光器材": {
+    "name": "电源线 63 A",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "63A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-electronic-dimmer-12kw-灯光器材": {
@@ -40628,6 +41166,21 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-pipe-boom-kit-comp-1-1-4-015-2805-灯光器材": {
+    "name": "吊臂套件 1-1/4\" #015-2805",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-pipe-tee-receiver-bracket-1-1-2-015-2840-灯光器材": {
+    "name": "丁字管通 1-1/2\" #015-2840",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-pipe-vertical-truss-corner-bracket-for-1-1-2-014-2640-灯光器材": {
+    "name": "顶部三角管通支架 1-1/2\" #014-2640",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-generator-3kw-灯光器材": {
     "name": "发电机 3KW",
     "technicalSpecs": [
@@ -40652,8 +41205,124 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-16a-to-16ax2-pigtail-16a-灯光器材": {
+    "name": "分接线 16A（蓝）转 16A（蓝）×2",
+    "technicalSpecs": [
+      {
+        "label": "输入标记",
+        "value": "16A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "输出标记",
+        "value": "16A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "分支",
+        "value": "1 分 2",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-通用-32a-to-16ax2-pigtail-32a-灯光器材": {
+    "name": "分接线 32A（蓝）转 16A（蓝）×2",
+    "technicalSpecs": [
+      {
+        "label": "输入标记",
+        "value": "32A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "输出标记",
+        "value": "16A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "分支",
+        "value": "1 分 2",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-通用-32a-to-32ax2-pigtail-32a-灯光器材": {
+    "name": "分接线 32A（蓝）转 32A（蓝）×2",
+    "technicalSpecs": [
+      {
+        "label": "输入标记",
+        "value": "32A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "输出标记",
+        "value": "32A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "分支",
+        "value": "1 分 2",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-通用-63a-to-32ax2-pigtail-63a-灯光器材": {
+    "name": "分接线 63A（蓝）转 32A（蓝）×2",
+    "technicalSpecs": [
+      {
+        "label": "输入标记",
+        "value": "63A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "输出标记",
+        "value": "32A（蓝）",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "分支",
+        "value": "1 分 2",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-通用-2-sec-steel-stand-2-灯光器材": {
+    "name": "钢制灯架 2 节",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-3-sec-steel-stand-3-灯光器材": {
+    "name": "钢制灯架 3 节",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-steel-stand-cart-灯光器材": {
-    "name": "钢制灯架 Cart",
+    "name": "钢制灯架推车（钢腿车）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-pipe-frame-corner-for-1-1-2-010-2028-灯光器材": {
+    "name": "管架拐角 1-1/2\" #010-2028",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-pipe-frame-sleeve-for-1-1-2-010-2030-灯光器材": {
+    "name": "管架直通 1-1/2\" #010-2030",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40664,11 +41333,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-pipe-frame-ear-for-1-1-2-010-2029-灯光器材": {
     "name": "管制框耳 for 1-1/2\" #010-2029",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-黑旗-白旗-灯光器材": {
-    "name": "黑旗/白旗",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40685,6 +41349,54 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   "eq-通用-grip-head-4-1-2-灯光器材": {
     "name": "夹头 4-1/2“",
     "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-12-x-12-mathflector-gold-灯光器材": {
+    "name": "金色反光布 12×12 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "12’x12",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-20-x-20-mathflector-gold-灯光器材": {
+    "name": "金色反光布 20×20 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "20’x20",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-x-6-mathflector-gold-灯光器材": {
+    "name": "金色反光布 6×6 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "6’x6",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-8-x-8-mathflector-gold-灯光器材": {
+    "name": "金色反光布 8×8 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "8’x8",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-silicon-dimmer-pack-12x6kw-灯光器材": {
@@ -40752,7 +41464,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-aluminum-pipe-灯光器材": {
-    "name": "铝管",
+    "name": "铝管（灯光用）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40766,13 +41478,61 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-锐鹰18td小布灯-灯光器材": {
-    "name": "锐鹰18TD小布灯",
-    "technicalSpecs": [],
+  "eq-通用-cutter-cart-灯光器材": {
+    "name": "旗板推车",
+    "technicalSpecs": [
+      {
+        "label": "布料/附件类型",
+        "value": "遮光旗",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-180a-dist-box-3-phase-180a-灯光器材": {
+    "name": "三相配电箱 180 A",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "180A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-300a-dist-box-3-phase-300a-灯光器材": {
+    "name": "三相配电箱 300 A",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "300A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-600a-dist-box-3-phase-600a-灯光器材": {
+    "name": "三相配电箱 600 A",
+    "technicalSpecs": [
+      {
+        "label": "额定电流",
+        "value": "600A",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-600a-dist-box-3-phase-l-600a-灯光器材": {
+    "name": "三相配电箱 600 A（大号）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-12-19"
+  },
   "eq-通用-gel-frame-ear-extensions-of-3-灯光器材": {
-    "name": "色纸框耳延长杆 of 3",
+    "name": "色纸框耳延长杆（3 件套，猪耙）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40796,8 +41556,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-pipe-cross-bracket-for-1-1-2-012-2230-灯光器材": {
+    "name": "十字管通 1-1/2\" #012-2230",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-束光筒-灯光器材": {
     "name": "束光筒",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-over-under-pipe-bracket-1-1-2-012-2238-灯光器材": {
+    "name": "双向管通 1-1/2\" #012-2238",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40831,18 +41601,81 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-baby-triple-header-019-3405-灯光器材": {
+    "name": "小三头灯支架（Baby #019-3405）",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-mini-safe-stand-hb120-灯光器材": {
+    "name": "小型重型摇腿 HB120",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-swivelling-clamp-灯光器材": {
     "name": "旋转夹",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-walk-up-scaffold-灯光器材": {
-    "name": "移动脚手架",
+    "name": "移动脚手架（灯光用，高台）",
     "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-12-x-12-mathflector-silver-灯光器材": {
+    "name": "银色反光布 12×12 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "12’x12",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-20-x-20-mathflector-silver-灯光器材": {
+    "name": "银色反光布 20×20 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "20’x20",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-6-x-6-mathflector-silver-灯光器材": {
+    "name": "银色反光布 6×6 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "6’x6",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-8-x-8-mathflector-silver-灯光器材": {
+    "name": "银色反光布 8×8 尺",
+    "technicalSpecs": [
+      {
+        "label": "框架尺寸",
+        "value": "8’x8",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-hanging-clamp-heavy-duty-灯光器材": {
     "name": "重型悬挂夹",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-pipe-wall-spreader-kit-for-1-1-2-016-4060-灯光器材": {
+    "name": "组合墙撑器（适配 1½ 英寸管，#016-4060）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40852,12 +41685,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-baby-drop-down-pin-灯光器材": {
-    "name": "Baby Drop Down Pin",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-baby-triple-header-019-3405-灯光器材": {
-    "name": "Baby Triple Header #019-3405",
+    "name": "Baby 多角度转接头",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40876,30 +41704,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-cutter-cart-灯光器材": {
-    "name": "Cutter Cart",
-    "technicalSpecs": [
-      {
-        "label": "布料/附件类型",
-        "value": "遮光旗",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-diy-hanging-cage-灯光器材": {
     "name": "DIY Hanging Cage",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-dmx512-5-pin-signal-wire-5-灯光器材": {
-    "name": "DMX512 5-pin signal wire 5",
+    "name": "DMX512 五针信号线",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-通用-dmx512-distributor-灯光器材": {
-    "name": "DMX512 Distributor",
+    "name": "DMX512 信号分配器",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40931,7 +41747,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-junior-drop-down-pin-灯光器材": {
-    "name": "Junior Drop Down Pin",
+    "name": "Junior 多角度转接头（母头）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -40940,20 +41756,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-led-55cm-灯光器材": {
-    "name": "LED 55cm",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-led-air-column-lamp-4-灯光器材": {
-    "name": "LED Air Column Lamp 4",
+    "name": "LED 气柱灯 4 尺",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -40965,7 +41769,19 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-led-air-column-lamp-8-灯光器材": {
-    "name": "LED Air Column Lamp 8",
+    "name": "LED 气柱灯 8 尺",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-led-55cm-灯光器材": {
+    "name": "LED 圆灯（55 cm）",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -41000,20 +41816,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-led-lite-灯光器材": {
-    "name": "LED LITE 利帅 S30-C 荧光板",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-led-rgb-4ft-4-灯光器材": {
-    "name": "LED RGB 4ft 4",
+    "name": "LED RGB 灯管 4 英尺",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -41025,55 +41829,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-led-rgb-8ft-8-灯光器材": {
-    "name": "LED RGB 8ft 8",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-led-rx-12td-灯光器材": {
-    "name": "LED RX-12TD",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-led-rx-18tdx-灯光器材": {
-    "name": "LED RX-18TDX",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-led-rx-24tdx-灯光器材": {
-    "name": "LED RX-24TDX",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-led-rx-36tdx-灯光器材": {
-    "name": "LED RX-36TDX",
+    "name": "LED RGB 灯管 8 英尺",
     "technicalSpecs": [
       {
         "label": "光源类型",
@@ -41108,96 +41864,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-arri-lightstar-arri-24kw-fresnel-灯光器材": {
-    "name": "Lightstar / ARRI 24kW Fresnel",
-    "technicalSpecs": [
-      {
-        "label": "标称功率",
-        "value": "24kW",
-        "provenance": "inventory",
-        "scope": "model"
-      },
-      {
-        "label": "光学形式",
-        "value": "Fresnel（菲涅尔）",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-low-boy-combo-stand-a1020-灯光器材": {
-    "name": "Low Boy Combo Stand #A1020",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-lr-offset-arm-灯光器材": {
-    "name": "Lr. Offset Arm",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-mega-boom-灯光器材": {
-    "name": "Mega Boom",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-mini-safe-stand-hb120-灯光器材": {
-    "name": "Mini Safe Stand #HB120",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-moon-light-灯光器材": {
     "name": "Moon Light 月亮灯架套件",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-over-under-pipe-bracket-1-1-2-012-2238-灯光器材": {
-    "name": "Over & Under Pipe Bracket 1-1/2\" #012-2238",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-frame-corner-for-1-1-2-010-2028-灯光器材": {
-    "name": "Pipe 框架 Corner for 1-1/2\" #010-2028",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-frame-corner-for-1-1-2-w-brace-010-2032-灯光器材": {
-    "name": "Pipe 框架 Corner for 1-1/2\" w/Brace #010-2032",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-frame-sleeve-for-1-1-2-010-2030-灯光器材": {
-    "name": "Pipe 框架 Sleeve for 1-1/2\" #010-2030",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-boom-kit-comp-1-1-4-015-2805-灯光器材": {
-    "name": "Pipe Boom Kit Comp 1-1/4\" #015-2805",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-cross-bracket-for-1-1-2-012-2230-灯光器材": {
-    "name": "Pipe Cross Bracket for 1-1/2\" #012-2230",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-flange-base-for-1-1-2-012-2218-灯光器材": {
-    "name": "Pipe Flange Base For 1-1/2\" #012-2218",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-tee-receiver-bracket-1-1-2-015-2840-灯光器材": {
-    "name": "Pipe Tee Receiver Bracket 1-1/2\" #015-2840",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-vertical-truss-corner-bracket-for-1-1-2-014-2640-灯光器材": {
-    "name": "Pipe Vertical 桁架 Corner Bracket For 1-1/2\" #014-2640",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-pipe-wall-spreader-kit-for-1-1-2-016-4060-灯光器材": {
-    "name": "Pipe Wall 脚架撑杆 Kit for 1/1-2\" #016-4060",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -41218,11 +41886,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-swivel-cheeseboro-clamp-021-3800-灯光器材": {
     "name": "Swivel Cheeseboro Clamp #021-3800",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-triple-header-019-3405-灯光器材": {
-    "name": "Triple Header #019-3405",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -41264,6 +41927,65 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
   },
   "eq-通用-vise-grip-b-board-holder-026-4820-灯光器材": {
     "name": "Vise Grip B-Board Holder #026-4820",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-astera-astera-titan-2ft-tube-灯光器材": {
+    "name": "Astera 灯管 2 ft（8 支装）",
+    "technicalSpecs": [
+      {
+        "label": "灯管长度",
+        "value": "2 ft",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "套装数量",
+        "value": "8 支",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-astera-astera-titan-4ft-tube-灯光器材": {
+    "name": "Astera 灯管 4 ft（8 支装）",
+    "technicalSpecs": [
+      {
+        "label": "灯管长度",
+        "value": "4 ft",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "套装数量",
+        "value": "8 支",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-astera-astera-titan-8ft-tube-灯光器材": {
+    "name": "Astera 灯管 8 ft（4 支装）",
+    "technicalSpecs": [
+      {
+        "label": "灯管长度",
+        "value": "8 ft",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "套装数量",
+        "value": "4 支",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  "eq-astera-astera-wireless-system-灯光器材": {
+    "name": "Astera 无线控制盒（库存称泰坦）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -41363,21 +42085,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-astera-astera-titan-2ft-tube-灯光器材": {
-    "name": "Astera TITAN 2FT TUBE(",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-astera-astera-titan-4ft-tube-灯光器材": {
-    "name": "Astera TITAN 4FT TUBE(",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-astera-astera-titan-8ft-tube-灯光器材": {
-    "name": "Astera TITAN 8FT TUBE(",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "v51-astera-fp1": {
     "name": "Astera Titan Tube",
     "technicalSpecs": [
@@ -41402,28 +42109,23 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-astera-astera-wireless-system-灯光器材": {
-    "name": "Astera WIRELESS SYSTEM",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-cardellini-cardellini-clamp-灯光器材": {
     "name": "Cardellini Clamp",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-century-century-stand-20-灯光器材": {
-    "name": "Century Stand 20\"",
+    "name": "魔术腿 Century Stand 20″",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-century-century-stand-40-灯光器材": {
-    "name": "Century Stand 40\"",
+    "name": "魔术腿 Century Stand 40″",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
   "eq-century-century-stand-cart-灯光器材": {
-    "name": "Century Stand Cart",
+    "name": "C 型灯架推车（魔术腿车）",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -41681,8 +42383,33 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "JEM BALL",
     "checkedAt": "2026-10-17"
   },
+  "eq-kino-flo-kino-flo-2-single-2-灯光器材": {
+    "name": "Kino Flo 荧光灯 2尺1排（配高低色温管）",
+    "technicalSpecs": [
+      {
+        "label": "荧光灯管规格",
+        "value": "2ft Kino True Match灯管",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "灯管配置",
+        "value": "单管Single",
+        "provenance": "manufacturer",
+        "scope": "series"
+      },
+      {
+        "label": "镇流器/供电",
+        "value": "使用独立Select电子镇流器；支持120 VAC或230 VAC版本",
+        "provenance": "manufacturer",
+        "scope": "series"
+      }
+    ],
+    "seriesLabel": "Kino Flo 2ft Select 单管Single 荧光灯具系统",
+    "checkedAt": "2026-10-17"
+  },
   "eq-kino-flo-kino-flo-2-2-bank-2-灯光器材": {
-    "name": "Kino Flo 2’2 Bank 2",
+    "name": "Kino Flo 荧光灯 2尺2排（配高低色温管）",
     "technicalSpecs": [
       {
         "label": "荧光灯管规格",
@@ -41707,7 +42434,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-kino-flo-kino-flo-2-4-bank-2-灯光器材": {
-    "name": "Kino Flo 2’4 Bank 2",
+    "name": "Kino Flo 荧光灯 2尺4排（配高低色温管）",
     "technicalSpecs": [
       {
         "label": "荧光灯管规格",
@@ -41731,33 +42458,8 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Kino Flo 2ft Select 4管4Bank 荧光灯具系统",
     "checkedAt": "2026-10-17"
   },
-  "eq-kino-flo-kino-flo-2-single-2-灯光器材": {
-    "name": "Kino Flo 2’Single 2",
-    "technicalSpecs": [
-      {
-        "label": "荧光灯管规格",
-        "value": "2ft Kino True Match灯管",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "灯管配置",
-        "value": "单管Single",
-        "provenance": "manufacturer",
-        "scope": "series"
-      },
-      {
-        "label": "镇流器/供电",
-        "value": "使用独立Select电子镇流器；支持120 VAC或230 VAC版本",
-        "provenance": "manufacturer",
-        "scope": "series"
-      }
-    ],
-    "seriesLabel": "Kino Flo 2ft Select 单管Single 荧光灯具系统",
-    "checkedAt": "2026-10-17"
-  },
   "eq-kino-flo-kino-flo-4-single-4-灯光器材": {
-    "name": "Kino Flo 4’ Single 4",
+    "name": "Kino Flo 荧光灯 4尺1排（配高低色温管）",
     "technicalSpecs": [
       {
         "label": "荧光灯管规格",
@@ -41781,8 +42483,32 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "seriesLabel": "Kino Flo 4ft Select 单管Single 荧光灯具系统",
     "checkedAt": "2026-10-17"
   },
+  "apm-kino-flo-4ft-2bank": {
+    "name": "Kino Flo 荧光灯 4尺2排（配高低色温管）",
+    "technicalSpecs": [
+      {
+        "label": "灯管长度",
+        "value": "4 ft",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "灯管配置",
+        "value": "2 排",
+        "provenance": "inventory",
+        "scope": "model"
+      },
+      {
+        "label": "配管",
+        "value": "高低色温管",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
   "eq-kino-flo-kino-flo-4-4-bank-4-灯光器材": {
-    "name": "Kino Flo 4’4 Bank 4",
+    "name": "Kino Flo 荧光灯 4尺4排（配高低色温管）",
     "technicalSpecs": [
       {
         "label": "荧光灯管规格",
@@ -41900,7 +42626,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Kino Flo FreeStyle LED 系列参考（库存子型号标记待核）",
+    "seriesLabel": "Kino Flo FreeStyle LED 系列参考",
     "checkedAt": "2026-10-17"
   },
   "eq-freefly-kino-freestyle-led-c450q-kinoled-450-灯光器材": {
@@ -41925,7 +42651,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Kino Flo FreeStyle LED 系列参考（库存子型号标记待核）",
+    "seriesLabel": "Kino Flo FreeStyle LED 系列参考",
     "checkedAt": "2026-10-17"
   },
   "eq-freefly-kino-freestyle-led-c850q-kinoled-850-灯光器材": {
@@ -41950,7 +42676,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Kino Flo FreeStyle LED 系列参考（库存子型号标记待核）",
+    "seriesLabel": "Kino Flo FreeStyle LED 系列参考",
     "checkedAt": "2026-10-17"
   },
   "eq-freefly-kino-freestyle-led-s301-kinoled-310-灯光器材": {
@@ -41975,7 +42701,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Kino Flo FreeStyle LED 系列参考（库存子型号标记待核）",
+    "seriesLabel": "Kino Flo FreeStyle LED 系列参考",
     "checkedAt": "2026-10-17"
   },
   "v51-kino-flo-mimik-120": {
@@ -42024,7 +42750,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "Lightstar Airlite Balloon 系列参考（库存误记LIGHTMAN且颜色版本未注明）",
+    "seriesLabel": "Lightstar Airlite Balloon 系列参考",
     "checkedAt": "2026-10-17"
   },
   "eq-lightman-lightman-airlite-1000-rgb-lantern-灯光器材": {
@@ -42100,7 +42826,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-lightstar-lightstar-luxbeam-p12-灯光器材": {
-    "name": "Lightstar - LUXBEAM-P12",
+    "name": "莱斯达 Lightstar LUXBEAM P12 LED 聚光灯（套装）",
     "technicalSpecs": [
       {
         "label": "系列色彩控制",
@@ -42122,115 +42848,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       }
     ],
     "seriesLabel": "Lightstar LUXBEAM 系列",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-lightstar-lightstar-luxed-1-led-灯光器材": {
-    "name": "Lightstar - LUXED 1 LED",
-    "technicalSpecs": [
-      {
-        "label": "光源类型",
-        "value": "LED",
-        "provenance": "inventory",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-lightstar-lightstar-luxed-12-led-12-灯光器材": {
-    "name": "Lightstar - LUXED 12 LED 12",
-    "technicalSpecs": [
-      {
-        "label": "额定功耗",
-        "value": "2160 W",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "色温范围",
-        "value": "2800–6500 K",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "显色指标",
-        "value": "CRI >95；TLCI >95",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-lightstar-lightstar-luxed-2-led-2-灯光器材": {
-    "name": "Lightstar - LUXED 2 LED 2",
-    "technicalSpecs": [
-      {
-        "label": "额定功率",
-        "value": "360 W",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "色温范围",
-        "value": "2800–6500 K",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "显色指标",
-        "value": "CRI 95；TLCI >96",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "seriesLabel": "Lightstar LUXED-2",
-    "checkedAt": "2026-10-17"
-  },
-  "eq-lightstar-lightstar-luxed-4-led-4-灯光器材": {
-    "name": "Lightstar - LUXED 4 LED 4",
-    "technicalSpecs": [
-      {
-        "label": "额定功耗",
-        "value": "720 W",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "色温范围",
-        "value": "2800–6500 K",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "显色指标",
-        "value": "CRI >95；TLCI >95",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-lightstar-lightstar-luxed-9-led-9-灯光器材": {
-    "name": "Lightstar - LUXED 9 LED 9",
-    "technicalSpecs": [
-      {
-        "label": "额定功耗",
-        "value": "1620 W",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "色温范围",
-        "value": "2800–6500 K",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "显色指标",
-        "value": "CRI >95；TLCI >95",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
     "checkedAt": "2026-10-17"
   },
   "eq-lightstar-lightstar-keylite-200w-hmi-par-灯光器材": {
@@ -42515,11 +43132,6 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
-  "eq-lightstar-lightstar-4-8-bank-4-灯光器材": {
-    "name": "Lightstar 4’ 8 Bank 4",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-lightstar-lightstar-5kw-fresnel-灯光器材": {
     "name": "Lightstar 5KW Fresnel",
     "technicalSpecs": [
@@ -42568,6 +43180,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-lightstar-lightstar-4-8-bank-4-灯光器材": {
+    "name": "Lightstar 排灯 4 尺 8 排",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-lightstar-lightstar-jem-ball-19-灯光器材": {
     "name": "Lightstar Jem Ball(19”)",
     "technicalSpecs": [],
@@ -42583,6 +43200,18 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
+  "eq-lightstar-lightstar-luxed-1-led-灯光器材": {
+    "name": "Lightstar LUXED 1 LED",
+    "technicalSpecs": [
+      {
+        "label": "光源类型",
+        "value": "LED",
+        "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-lightstar-lightstar-luxed-1-rbg-led-灯光器材": {
     "name": "Lightstar LUXED 1 RGB LED",
     "technicalSpecs": [
@@ -42590,6 +43219,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "光源类型",
         "value": "LED",
         "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-lightstar-lightstar-luxed-12-led-12-灯光器材": {
+    "name": "Lightstar LUXED 12 LED",
+    "technicalSpecs": [
+      {
+        "label": "额定功耗",
+        "value": "2160 W",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "色温范围",
+        "value": "2800–6500 K",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "显色指标",
+        "value": "CRI >95；TLCI >95",
+        "provenance": "manufacturer",
         "scope": "model"
       }
     ],
@@ -42607,6 +43260,31 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-lightstar-lightstar-luxed-2-led-2-灯光器材": {
+    "name": "Lightstar LUXED 2 LED",
+    "technicalSpecs": [
+      {
+        "label": "额定功率",
+        "value": "360 W",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "色温范围",
+        "value": "2800–6500 K",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "显色指标",
+        "value": "CRI 95；TLCI >96",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "seriesLabel": "Lightstar LUXED-2",
+    "checkedAt": "2026-10-17"
+  },
   "eq-lightstar-lightstar-luxed-3-rbg-led-灯光器材": {
     "name": "Lightstar LUXED 3 RGB LED",
     "technicalSpecs": [
@@ -42619,6 +43297,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-lightstar-lightstar-luxed-4-led-4-灯光器材": {
+    "name": "Lightstar LUXED 4 LED",
+    "technicalSpecs": [
+      {
+        "label": "额定功耗",
+        "value": "720 W",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "色温范围",
+        "value": "2800–6500 K",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "显色指标",
+        "value": "CRI >95；TLCI >95",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "eq-lightstar-lightstar-luxed-4-rbg-led-灯光器材": {
     "name": "Lightstar LUXED 4 RGB LED",
     "technicalSpecs": [
@@ -42626,6 +43328,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "label": "光源类型",
         "value": "LED",
         "provenance": "inventory",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-lightstar-lightstar-luxed-9-led-9-灯光器材": {
+    "name": "Lightstar LUXED 9 LED",
+    "technicalSpecs": [
+      {
+        "label": "额定功耗",
+        "value": "1620 W",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "色温范围",
+        "value": "2800–6500 K",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "显色指标",
+        "value": "CRI >95；TLCI >95",
+        "provenance": "manufacturer",
         "scope": "model"
       }
     ],
@@ -42803,7 +43529,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-rosco-rosco-dmg-maxi-switch-dmg-灯光器材": {
-    "name": "Rosco DMG Maxi Switch(DMG",
+    "name": "Rosco DMG Maxi Switch 柔光灯",
     "technicalSpecs": [
       {
         "label": "色温范围",
@@ -42828,7 +43554,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-rosco-rosco-dmg-mini-switch-mix-dmg-灯光器材": {
-    "name": "Rosco DMG Mini Switch MIX(DMG",
+    "name": "Rosco DMG Mini Switch MIX 柔光灯",
     "technicalSpecs": [
       {
         "label": "色温范围",
@@ -42853,7 +43579,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-rosco-rosco-dmg-sl1-mix-dmg-灯光器材": {
-    "name": "Rosco DMG SL1 MIX(DMG",
+    "name": "Rosco DMG SL1 MIX 柔光灯",
     "technicalSpecs": [
       {
         "label": "色温范围",
@@ -43289,6 +44015,30 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-通用-森海塞尔-416话筒-挑杆-录音器材": {
+    "name": "森海塞尔 Sennheiser 416 话筒",
+    "technicalSpecs": [
+      {
+        "label": "频响",
+        "value": "40 Hz–20 kHz",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "灵敏度",
+        "value": "25 mV/Pa ±1 dB（1 kHz）",
+        "provenance": "manufacturer",
+        "scope": "model"
+      },
+      {
+        "label": "最大声压级",
+        "value": "130 dB SPL",
+        "provenance": "manufacturer",
+        "scope": "model"
+      }
+    ],
+    "checkedAt": "2026-10-17"
+  },
   "v61-audio-sennheiser-ewdp-eng-s4-7": {
     "name": "森海塞尔 Sennheiser EW-DP ENG SET (S4-7)",
     "technicalSpecs": [
@@ -43465,7 +44215,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
         "scope": "series"
       }
     ],
-    "seriesLabel": "SONY UWP / UWP-D领夹系统（库存代际未定）",
+    "seriesLabel": "SONY UWP / UWP-D领夹系统",
     "checkedAt": "2026-10-17"
   },
   "v61-audio-sony-ecm-l1": {
@@ -43629,49 +44379,20 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
       },
       {
         "label": "无线系统",
-        "value": "UHF；地区频段按实物核对",
+        "value": "UHF（地区频段按实物版本区分）",
         "provenance": "manufacturer",
         "scope": "model"
       }
     ],
     "checkedAt": "2026-11-04"
   },
-  "eq-通用-录音机-h6n-录音器材": {
-    "name": "录音机 · H6N",
+  "eq-sony-索尼-罗德机头麦-录音器材": {
+    "name": "机头麦克风（原单标注索尼 / 罗德）",
     "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-通用-森海塞尔-416话筒-挑杆-录音器材": {
-    "name": "森海塞尔 416话筒/挑杆",
-    "technicalSpecs": [
-      {
-        "label": "频响",
-        "value": "40 Hz–20 kHz",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "灵敏度",
-        "value": "25 mV/Pa ±1 dB（1 kHz）",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "最大声压级",
-        "value": "130 dB SPL",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
     "checkedAt": "2026-10-17"
   },
   "audio-timecode-unspecified": {
     "name": "时码器",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
-  "eq-sony-索尼-罗德机头麦-录音器材": {
-    "name": "索尼 / 罗德机头麦",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
@@ -43704,6 +44425,11 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     ],
     "checkedAt": "2026-10-17"
   },
+  "eq-sounddevices-sounddevices-摄影机附件": {
+    "name": "Sound Devices 录音机",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
   "eq-通用-f8录音机-录音器材": {
     "name": "ZOOM F8",
     "technicalSpecs": [
@@ -43729,7 +44455,7 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "checkedAt": "2026-10-17"
   },
   "eq-通用-h6录音机-录音器材": {
-    "name": "ZOOM H6",
+    "name": "ZOOM H6 便携录音机",
     "technicalSpecs": [
       {
         "label": "最大同时录音轨数",
@@ -43877,42 +44603,28 @@ export const equipmentCardData: Record<string, CatalogCardRecord> = {
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-小米对讲机-其他": {
-    "name": "小米对讲机",
-    "technicalSpecs": [],
-    "checkedAt": "2026-10-17"
-  },
   "eq-通用-烟机-其他": {
     "name": "烟机",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "eq-通用-阅流nbox-pro2-其他": {
-    "name": "阅流NBOX PRO2",
-    "technicalSpecs": [
-      {
-        "label": "视频接口",
-        "value": "SDI、HDMI输入与环出",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "代理素材编码",
-        "value": "HEVC，最高32 Mbps",
-        "provenance": "manufacturer",
-        "scope": "model"
-      },
-      {
-        "label": "内置存储",
-        "value": "128 GB",
-        "provenance": "manufacturer",
-        "scope": "model"
-      }
-    ],
+  "eq-通用-interphone-监看": {
+    "name": "Interphone",
+    "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   },
-  "other-nbox-unspecified": {
-    "name": "阅流 NBOX 云监看",
+  "eq-通用-小米对讲机-其他": {
+    "name": "小米 对讲机",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-eartec-real-time-walkie-talkie-监看": {
+    "name": "Eartec Real-time walkie-talkie",
+    "technicalSpecs": [],
+    "checkedAt": "2026-10-17"
+  },
+  "eq-通用-hme-real-time-walkie-talkie-监看": {
+    "name": "HME Real-time walkie-talkie",
     "technicalSpecs": [],
     "checkedAt": "2026-10-17"
   }

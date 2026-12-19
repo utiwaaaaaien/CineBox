@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { suggestEquipment, type SuggestionEquipment } from "./equipment-suggestions";
+import { usePanelPosition } from "./use-panel-position";
 
 export function EquipmentNameInput<T extends SuggestionEquipment>({ id, label, value, category, catalog, onChange, onSelect, required = false, autoFocus = false }: {
   id?: string; label: string; value: string; category: string; catalog: readonly T[];
@@ -15,6 +16,7 @@ export function EquipmentNameInput<T extends SuggestionEquipment>({ id, label, v
   const revealActive = useRef(false);
   const options = useMemo(() => suggestEquipment(catalog, category, value), [catalog, category, value]);
   const expanded = open && options.length > 0;
+  usePanelPosition(listRef, expanded, "left");
   const choose = (item: T) => { setOpen(false); setActive(-1); onSelect(item); };
 
   useEffect(() => {

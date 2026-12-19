@@ -132,17 +132,19 @@ test("release eligibility keeps useful identities independently of manufacturer 
 
 test("known products with small specification conflicts are corrected and selectable", () => {
   const expected = [
-    [/Master Anamorphic 2×180mm T2.8/, /180mm T1.9/],
+    [/Master Anamorphic 2× 180mm T2.8/, /180mm T1.9/],
     [/Supreme Prime 200mm T2.2/, /200mm T2.1/],
     [/FF High Speed Prime 14mm T2$/, /14mm T1.5/],
-    [/Anamorphic\/i FF 1.8×100mm T2.3/, /2[x×].*100mm/],
+    [/Anamorphic\/i FF 1.8× 100mm T2.3/, /2[x×].*100mm/],
     [/CN-E 50mm T1.3 FP X/, /CN-E 50mm T1.5 FP X/],
     [/CN-E 85mm T1.3 FP X/, /CN-E 85mm T1.5 FP X/],
   ];
   for (const [name, oldName] of expected) {
     const row = rows.find(row => name.test(row.name));
     assert.ok(row, String(name)); assert.equal(row.published, true); assert.equal(row.verified, true);
-    assert.ok(row.aliases.some(alias => oldName.test(alias)), row.name);
+    if (row.name.includes("Anamorphic/i FF 1.8×")) {
+      assert.ok(!row.aliases.some(alias => oldName.test(alias)), row.name);
+    } else assert.ok(row.aliases.some(alias => oldName.test(alias)), row.name);
     assert.ok(row.reviewCorrections.some(correction => oldName.test(correction.originalName) && correction.source.startsWith('https://')));
   }
   const master = applyReleaseReview(normalizeEquipment(sample('master-conflict','ARRI Master Anamorphic 180mm T1.9')));

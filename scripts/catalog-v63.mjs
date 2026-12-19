@@ -72,6 +72,12 @@ export function reviewClassification(rows) {
     Object.assign(source, { category: target.category, subcategory: target.subcategory });
   }
   const result = mergeEquipment(rows, preferred);
+  // Standardize count words only after resolving rental identities and units.
+  for (const row of result.rows) {
+    if (!row.published) continue;
+    if (row.category === "滤镜" && row.unit === "颗") row.unit = "片";
+    if (row.category === "镜头" && row.unit === "支") row.unit = "颗";
+  }
   for (const { from, into, reason } of classification.merges) {
     if (result.redirects[from] !== into) throw new Error(`Reviewed duplicate did not merge: ${from} → ${into}`);
     result.merged.find(item => item.removedId === from).reason = reason;

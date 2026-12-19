@@ -1,5 +1,16 @@
 import { isValidDateOnly } from "./project-state.ts";
-import type { CellObject, SheetData, SheetOptions } from "write-excel-file/browser";
+import type { CellObject, SheetOptions } from "write-excel-file/browser";
+
+export const equipmentFont = { fontFamily: "Arial", fontSize: 10 };
+export const equipmentColumnWidths = [18, 52, 9, 10, 38];
+// Landscape A4 in points. Match the margins emitted by write-excel-file
+// and the printed width of these columns with the default Arial 10 font.
+export const equipmentPrint = {
+  width: 841.89, height: 595.28,
+  marginX: 0.7 * 72, marginY: 0.75 * 72,
+  columns: equipmentColumnWidths.map(width => width * 5.56),
+};
+type EquipmentRow = (CellObject | null)[];
 
 export type ExcelExportProject = {
   name: string;
@@ -72,8 +83,33 @@ function cell(value: CellObject["value"], overrides: CellObject = {}): CellObjec
   };
 }
 
-function mergedRow(value: string, overrides: CellObject = {}): SheetData[number] {
+function mergedRow(value: string, overrides: CellObject = {}): EquipmentRow {
   return [cell(value, { columnSpan: 5, ...overrides }), null, null, null, null];
+}
+
+// Excel does not auto-fit merged cells, or rows with an explicit height.
+// Estimate in digit widths, counting wide characters and explicit line breaks.
+function fitRow(row: EquipmentRow) {
+  let height = 0;
+  row.forEach((cell, column) => {
+    if (!cell) return;
+    height = Math.max(height, cell.height ?? 0);
+    if (!cell.wrap || !cell.value) return;
+    const width = equipmentColumnWidths.slice(column, column + (cell.columnSpan ?? 1))
+      .reduce((sum, w) => sum + w, 0) - 2;
+    const lines = String(cell.value).split(/\r\n?|\n/).reduce((sum, paragraph) => {
+      let units = 0;
+      for (const char of paragraph) {
+        if (/[WM@]/.test(char)) units += 1.6;
+        else if (/[ ilI.,:]/.test(char)) units += 0.6;
+        else units += /[\u0020-\u007e]/.test(char) ? 1 : 2;
+      }
+      return sum + Math.max(1, Math.ceil(units / width));
+    }, 0);
+    height = Math.max(height, 5 + lines * 15);
+  });
+  const first = row.find(cell => cell !== null);
+  if (first) first.height = Math.min(height, 409); // Excel's row height limit.
 }
 
 function formatDate(date: Date) {
@@ -128,7 +164,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
       ? `升格 ${project.highSpeedFps}fps`
       : "",
   ].filter(Boolean).join(" · ");
-  const rows: SheetData = [
+  const rows: EquipmentRow[] = [
     mergedRow("Camera Equipment List", {
       fontWeight: "bold",
       fontSize: 18,
@@ -141,6 +177,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
       cell(`摄影指导：${project.dop || "待定"}    TEL：${project.contact || "—"}`, {
         columnSpan: 4,
         fontWeight: "bold",
+        wrap: true,
         height: 22,
         format: "@",
       }),
@@ -148,6 +185,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
       null,
       null,
       cell(`拍摄时间：${formatShootRange(project.shootDate, project.days)}`, {
+        wrap: true,
         height: 22,
         format: "@",
       }),
@@ -155,6 +193,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
     [
       cell(`项目：${project.name || "未命名项目"}    类型：${project.type || "—"}`, {
         columnSpan: 4,
+        wrap: true,
         backgroundColor: "#F3F3F3",
         height: 21,
       }),
@@ -178,7 +217,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
   if (hasShootingSpecs) {
     rows.splice(3, 0, [
       cell("拍摄规格", { backgroundColor: "#F3F3F3", fontWeight: "bold", height: 21 }),
-      cell(shootingSpecs, { columnSpan: 4, backgroundColor: "#F3F3F3", height: 21 }),
+      cell(shootingSpecs, { columnSpan: 4, backgroundColor: "#F3F3F3", height: 21, wrap: true }),
       null,
       null,
       null,
@@ -207,7 +246,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
           : null,
         cell(item.name, { fontWeight: "bold", wrap: true, height: 20 }),
         cell(item.qty, { type: Number, align: "center" }),
-        cell(item.unit, { align: "center" }),
+        cell(item.unit, { align: "center", wrap: true }),
         cell(item.note || "", { wrap: true }),
       ]);
     });
@@ -220,8 +259,7 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
       height: 22,
     }),
     cell(
-      project.notes ||
-        "请在发单前完成机身、镜头、供电、存储、监看及线材接口兼容性检查。",
+      project.notes?.trim() ? project.notes : "请在发单前完成机身、镜头、供电、存储、监看及线材接口兼容性检查。",
       {
         columnSpan: 4,
         wrap: true,
@@ -232,13 +270,14 @@ export function buildEquipmentWorkbook(project: ExcelExportProject, groups: Exce
     null,
   ]);
 
+  rows.forEach(fitRow);
   const sheetOptions: SheetOptions<Blob> = {
     sheet: "器材单",
     orientation: "landscape",
     showGridLines: false,
     stickyRowsCount: hasShootingSpecs ? 5 : 4,
     zoomScale: 1.1,
-    columns: [{ width: 18 }, { width: 52 }, { width: 9 }, { width: 10 }, { width: 38 }],
+    columns: equipmentColumnWidths.map(width => ({ width })),
   };
 
   return {

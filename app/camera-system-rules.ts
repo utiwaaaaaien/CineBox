@@ -179,8 +179,8 @@ export function buildCameraSystemChecks(
     }
     if (miniLfUnits > 0) {
       mediaSpecs.push(
-        { id: "eq-codex-codex-960gb-mini-lf-摄影机附件", qty: mediaSets * miniLfUnits, note: project.manualSelection ? `按 ${project.resolution ?? "4K"} / ${project.baseFps ?? 25}fps 核对实际码率与容量，数量在测试日确认` : `按 ${project.resolution ?? "4K"} / ${project.recordingFormat ?? "高质量母版"} / ${shootingRatio}:1 估算并在测试日复核`, label: "CODEX 960GB MINI LF", match: /codex\s*960gb|mini\s*lf\s*codex/i },
-        { id: "eq-codex-codex-reader-摄影机附件", qty: 1, note: "确认雷电/数据接口", label: "CODEX Reader", match: /codex\s*reader/i },
+        { id: "eq-codex-codex-960gb-mini-lf-摄影机附件", qty: mediaSets * miniLfUnits, note: project.manualSelection ? `按 ${project.resolution ?? "4K"} / ${project.baseFps ?? 25}fps 核对实际码率与容量，数量在测试日确认` : `按 ${project.resolution ?? "4K"} / ${project.recordingFormat ?? "高质量母版"} / ${shootingRatio}:1 估算并在测试日复核`, label: "CODEX 960GB MINI LF", match: /codex\s*960gb|mini\s*lf\s*codex(?!\s*(读卡器|reader))/i },
+        { id: "eq-通用-mini-lf-codex-摄影机附件", qty: 1, note: "确认雷电/数据接口", label: "Mini LF CODEX Reader", match: /mini\s*lf\s*codex\s*(读卡器|reader)/i },
       );
     }
     if (cameraUnits > roninUnits + miniLfUnits) {
